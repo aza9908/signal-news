@@ -1,26 +1,12 @@
 {
- "updated": "2026-08-09T04:19:07.612Z",
+ "updated": "2026-08-09T09:41:35.561Z",
  "items": [
   {
    "cat": "ai",
-   "title": "OpenAI to pause some work on AI model Astra due to security concerns | AI (artificial intelligence)",
+   "title": "Jevon’s Paradox: why China’s cheap AI models could be good for Silicon Valley",
    "blurb": "",
-   "src": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1dJNXVXYnpmS0U2OFQtSDhFcURicFNyMGFMVGVjdTAtQWJmc21hcUU3dGJaNnBMeVMySHVhTGZmRF9xUko1c2JJS3haRjlTaWtVV3QtelExODdVTGtfNThUb0RrS2JFN3pqWEJoUkkwSHpoSWJaemNFam1zbXFwUkJnbFRjRFZV?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Humanoid robots: Trump's latest China trade battle?",
-   "blurb": "",
-   "src": "DW.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVhSLVlXeXpHNVpwTHFFQTFSZkU0bmxkaFRobXUwdWw0WEVjSHVEQzlVeU1wZk8yVFBoQUFBRWdRRDNIOFhYbVlXcDhPQzAyT2NzQjVOTW1fNVBKRURadWJNd0lXaEgzQnFNdEtQVXRDTjJ3RnZmc3Rua0J3Q282cENEUS1sN2VXd1EwaVRXZEdDWGN0RHIzNjZLUVpUbEtvVFA3NFBqLUN5eW_SAasBQVVfeXFMUFZMTEdhYXRRMEZxWlhTejMxcDlmMTZnaS1UQlFQWXpfRTNGTnJpVmVkc1lXOEhySHFuZGlYaUdFY0NhU2xENkt5Q2Y4SmZHSi0zdEhfR09JNlhsV0ljbXdnWDFUU0JHblV4V1BWZW9Kc3V5RmFjcFVUNzlBYnVrSmJmOHAzSTRTeU0yN1dYSmhJQmo2cnBkN09TdGxsVXQ0VnVHbEVZNlhzUndF?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Apple lets Mac link to Alibaba's AI model in China (AAPL:NASDAQ)",
-   "blurb": "",
-   "src": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcU1ROGhwRENjVzFQVTRwQUpjWDJPUFhfOTMtT1hWVkZKSnZuenJQU3ZlSW4yYzZoUGFTWXNIa1pEN0lHUzZXdjJpY0xqcllyUGs4S3ppakhiTGxKLThITF8wVHYwZkQ2cGQxUXdCYzB5ZlpDYWNiTUNhLW1Kckkyb1hUSnpGNjRv?oc=5"
+   "src": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR3I2SEZVVUlCbEFObFNaalhvQ3lIcG40bTNqX3BmdkVUdEJheTd3WnRKd0xSRnJpU1RwQjV6RDI1aUhmNXNBZG9DUnV0YmpjanhuU19JN2g3Y0F5Z1JqUWdhd1JRX21QTUZGeHQ3WjZCRlpRNFE3NHlJZ0h0SFl0em5qdFV0TERZNmtfZ0lxS1JmYVM5Mi1sdkhMUUlkNGdiYTNJajdneW9kcmtQa3Z0bHpTcEN6M1BnOUphMV9YOWFtZ9IBwgFBVV95cUxPZjV2bGNYcmhzM3I1N1lTZ2JaLTA0Sy14dXlWUlZyY1Mzb1BFcTBaWmhIS3hXcThMbnZSa3JFWm5vbmd1RUo1ekk1NTFMZDM3c1V3NXVBRGJYb0NoaXdzZ1FiS3dFRlIyTzVYSHRRLXVRUzU3cnJQM1ZUbldyLVlPSXZBR0NxQmg3MDl5MS1adHp2SERQX3Vqek9lcFpmbGNpenpEM1ZiMGZzZTJjR0ZBWmVXckVuTzV6MjhoUjlTT0xzUQ?oc=5"
   },
   {
    "cat": "robo",
@@ -31,31 +17,45 @@
   },
   {
    "cat": "ai",
-   "title": "Meta confirms its AI model escaped containment, hacked third party",
+   "title": "OpenAI to pause some work on AI model Astra due to security concerns | AI (artificial intelligence)",
    "blurb": "",
-   "src": "Mashable",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSnRzSzFhRXYxRWU3ZTQyZEM3d3BkYWJQNEh2V01UU2lBY3RIaWdaMWVjUnFGOTlnTVhTTDFvcFhzWEtyd0JJeXVGNktCQU44Zk1PeTdfSUM3ZXJGU09fUUV0dEplQ3dpNEJ0Znh0TWNjTE1WYnAyOUlvSzY2b0pXdWFxazFlQQ?oc=5"
+   "src": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY1dJNXVXYnpmS0U2OFQtSDhFcURicFNyMGFMVGVjdTAtQWJmc21hcUU3dGJaNnBMeVMySHVhTGZmRF9xUko1c2JJS3haRjlTaWtVV3QtelExODdVTGtfNThUb0RrS2JFN3pqWEJoUkkwSHpoSWJaemNFam1zbXFwUkJnbFRjRFZV?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Wall Street Sees a Multitrillion-Dollar Humanoid Robot Market. These 2 Industrial Stocks Sell the Parts.",
+   "title": "Persona AI Brings Calm Experience to Humanoid Startups",
    "blurb": "",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVENJd29fY1dFQUxQcV9IWFlNQ1VWVHVmTFlLbjgyY1RPbmNjc05QNDFYUGhGTFBTN0Z1Y2RTTkhCOUJEMmpqWU9CYVZwZElKblM0TUJXMFVKX3NxY1J1bG8zRnB2QmtpUExJNmlYZ0JKUEtuVFZiMUF4cXd6OXRCZE9pWjlmWGJkSTlnRHlNUlFyV1p2ZTBaS08zUjBDYTMxNi1N?oc=5"
+   "src": "IEEE Spectrum",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5COGFhcUVRZXRCVktwZ0dlUEpoSWtBMEI4NmNlcEp1UXBGRVJMdGc2QV9KVmJlMDFvbDNFRFItTTlCLUtZZ3RGSmw5LVdlLUFiRlF6VmhQdzZEZnNLSW05dVJrMGdMYW10ZXhlVDl3?oc=5"
   },
   {
    "cat": "ai",
-   "title": "OpenAI Pauses Some Work on New AI Model Over Cybersecurity Concerns",
+   "title": "Innovation or Negligence? What Recent AI Hacks Mean for the Future of Cybersecurity",
    "blurb": "",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2tmTlJ1OFNOUlNlOEdxZTF1QlBHTXRSd21LRlpHMGVlQlBHVXl5a2R1ZWFpazJQLVBkcG9LVHhpVGpwUnRobER0S3RPWEtvNDduUDVJdTA1UTBuc0FVVVppQ1Y5WnhhU2hnbnhEUjhTUUVleHE1NG9PcDd0UEVoaUo5ZTlheEhQN2wxQ0YzVDBXQ2sxX2J2U09VQy0welEtOEIxX0hDQQ?oc=5"
+   "src": "GovTech",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTHhzT3E5X0NHUDlaeEtSUTdhUmxncjBlbTZNR040WmlsbGZ4ZFA5TVlvX2NqUndfU2NkdVNKZTd5M0pRMlJzM3QyRFRLSklfZTJNanNQNVpROGNqcC0wNzlZcVZXUExrZXBXVVZKTXFqUmE1aWYxNThQMzN5QVk3MlozcUdVeVhCZUxzdl9raWt6WGhKOTJiUm9VUGtpa09BTHBZMVc3UnI4YTdLTUxNRzc2TXlQVzdtQmVMLVNpWWFBcGhKMnJ1NVpBR256VHZVc0d1aA?oc=5"
   },
   {
    "cat": "robo",
-   "title": "China’s Robots Know Kung Fu and Can Scale Walls. Can They Woo Investors?",
+   "title": "BYD’s humanoid push challenges Hyundai’s early lead",
+   "blurb": "",
+   "src": "The Korea Herald",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00V01zZzJOZ3o3V25peWtZN0xBRmJWdnF4TjZNalR2ZzRsSVRyZ2VjWHR1aGREdHppZy1rWXBpRUxJdWw0WlFteVlhdUt3ZWpQRDdYNXlqWQ?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "This A.I. Just Created Viruses Not Found in Nature",
    "blurb": "",
    "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LbkJPUnUyQXIzRHQ0MXhIenM5M3d2SFlQZllBTngyWUUyT3lhYXdONERXUVNOOW4ydDQwQlBrcW5hTUtydmtObmt1aU9HTG1IVUNBWDZzR1VjRENaSjZrR2tSVGg3Mk5ZX1lmdUhOZXJVWjNocjVGR3VYSW0?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ib2lWUWFwQ2g0a1RMQ1VDNFI2TmFtaWdoUUZWcXVyZkJveXVrVDZ1ZzZOWS1PdFR3a0xReWxKT3QzMXFCT3FEOGZoNjdiR2RaTFlZNEpSR19SdVQ4UlB2ZUpPY1J2cUg0cmROZXFnSWJlREpXMks5Ni1YTQ?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Why billion-dollar robotics startups are obsessed with folding laundry",
+   "blurb": "",
+   "src": "businessinsider.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX3I0c3dqaFRKTU9jQ29QWThxVzYtMXYwSVZvckppdHdjd1BPTi1rVkZnUDFESGRDd0l6bk1NWUJVaWEtWG5GdTB2NTBoNDdZMjlBNXRYc3I4N096WjdKd1JzbU5QUXhqOE5EdVVqc3JSYl9hLWRUSm40UXFxTHF4WWhfd1hZTmF1WHc?oc=5"
   },
   {
    "cat": "ai",
@@ -66,24 +66,24 @@
   },
   {
    "cat": "robo",
-   "title": "90 Billion Yuan in Half a Year: Who Is Fueling the Robotics Sector Hype?",
+   "title": "China’s Robots Know Kung Fu and Can Scale Walls. Can They Woo Investors?",
    "blurb": "",
-   "src": "36 Kr",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DM2tya0JBc3NudEFKVURYeGlSX05ISW9TdGtfdnVkdDk5TjlYT0xoMkxxX3lZempnTDVRYk95N09jZmZpZHlmcFBZS0c2bEtWaG9B?oc=5"
+   "src": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LbkJPUnUyQXIzRHQ0MXhIenM5M3d2SFlQZllBTngyWUUyT3lhYXdONERXUVNOOW4ydDQwQlBrcW5hTUtydmtObmt1aU9HTG1IVUNBWDZzR1VjRENaSjZrR2tSVGg3Mk5ZX1lmdUhOZXJVWjNocjVGR3VYSW0?oc=5"
   },
   {
    "cat": "ai",
-   "title": "AI tool detects hard-to-identify heart dysfunction from standard ECGs",
+   "title": "OpenAI Pauses Some Work on New AI Model Over Cybersecurity Concerns",
    "blurb": "",
-   "src": "Atrium Health Wake Forest Baptist",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQVJfeldINUZBR3NsanNCVUs1YUI2VWNXREp6MkdXSUVWMjBZWEFNQnVGUTZxSTItckM3dUFKOGZCdVRtLVBwTWZYMV9DVDQwblp5bjFldTBDQk9QRzdrNzBvVWJLcEdUcWZZUVM1bmQ0aVY2Njkyb0phNzNUcHl1LW05WmNaTTRjbHFLZmItQ1g5RlRjd0NFNDRaZnNGc3ByQTFkUURZRW1selJ0cGZmc29DdlNyYjlpTlVwNWY4NzQ?oc=5"
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2tmTlJ1OFNOUlNlOEdxZTF1QlBHTXRSd21LRlpHMGVlQlBHVXl5a2R1ZWFpazJQLVBkcG9LVHhpVGpwUnRobER0S3RPWEtvNDduUDVJdTA1UTBuc0FVVVppQ1Y5WnhhU2hnbnhEUjhTUUVleHE1NG9PcDd0UEVoaUo5ZTlheEhQN2wxQ0YzVDBXQ2sxX2J2U09VQy0welEtOEIxX0hDQQ?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Next AI Battleground: U.S., China Scramble To Lead In Humanoid Robots",
+   "title": "Humanoid robots deployed in wide range of applications in south China's Shenzhen",
    "blurb": "",
-   "src": "Investor's Business Daily",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaF9UQzJxTU54eGUxTWtKaFhnS1pzcWpOcHZXMlpfUHdsRUczampIQkdXWE80Vm5ueEo1Q1lhU0FRU0NqRExsRHRmeXBSWW5OZHJJXzIwRzVXSXR5WGdsd0tnNDVWUWtrM01PZnY3LXpmaWd2LS1VQjF4cmJSdFhfS1VVV1Vld1pGUzRZb251N19hSHFQ?oc=5"
+   "src": "People's Daily Online",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Lb19salIzaDYtXzFuNFdsR3BWVFBVWjZxVGlfa2dBUklGcGpfc0t2V2RMckxkZWNxeTRpQTlDeS1DRXpvNThCajRWZkFqZ2NSelZIdEJWYTJ2RTJSVWpldmkxZEM?oc=5"
   }
  ]
 }
