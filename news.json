@@ -1,12 +1,40 @@
 {
- "updated": "2026-08-10T04:40:01.650Z",
+ "updated": "2026-08-10T10:18:36.391Z",
  "items": [
   {
    "cat": "ai",
-   "title": "AI models used fake identities to trick humans in cyberattack: Officials",
+   "title": "Meta Unveils ‘Open Source’ Version of Its Most Powerful A.I. Model",
    "blurb": "",
-   "src": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkVvbk9ob3JSTkNGZERRNjQzWnpZc2c2VUVDbUZuT0xnNG14Wmx0MlBrYWVhLVMyUFp1Y3NfaXlYQWpuM0lIWGE1bzVnSVZrdUdGSWZFbWlzX1Rnd1RrN0R2ZmpLc0xzZlRmNWd4cXNsczBuT19kaTRMVDVXOF9pX3ZrTmp5UGVIN2k3WmhrcXFkMzAyX0RrUTgtVHBTNFJYRElscTh1c201UXRD0gGyAUFVX3lxTE4zUHUxRHVEdnB4QzRMSmY0RW9Yckl2bUFtRHE0UnU2S1Z2UW5oNE5pRF9EVUhzMENiSnJPcC1EVk5tdksxUXltYVpVTFhhbnpDT1dDR251UktWV1N5am5peVBkRnpmR2ZMT0lYeUhMZEpkTHpRVjRNWGhHb3VLWHVjTzhIbjMtbWVtSlRQTjBJdUxERjI5RzdBQ0NUa24yN01LMUxMYXdCMEhERUxvNlhCQ1E?oc=5"
+   "src": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05SWpuNEpobjJKLVlscEY3SkRCLV95X3hSUDRydzFoejg0NjlITkg2N2szcFUxcnI0V202S1dNOWRXeTdGSjEyYldVV3FMSmZjRmhyWmRmUUpjWEZrZ1R3ZzFxNHAwU1lEUzVxaXJyQkNRN19tTWdjSHF3?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "What is Unitree and why are China’s humanoid robot makers racing to list?",
+   "blurb": "",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWjB2dzNKb3VmRVFmUlhoXzMyTFBwQ2p0V3JhX3N0TWV2Mkcza2pfR09rNUdYQXJzX25MV3V6eXJBdXdqdjVXMnJPQldxRFp5M0ZUNVVrSWVhODB4SF9BdXVXNVUzTVJWYnFqS2F4bWV5VW1zdlZxMGFzUGwtbEh4Y0VULWVxTE9mUVRXa3huQ1ZnNGVxYndWbWVhcDJ4OWI5bXJxWUg5emIyYU9mUlVEQzJjNXA1S0FaNFhF?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "OpenAI's Next AI Model Astra Shows Cyber Performance Strong Enough to Trigger Pause",
+   "blurb": "",
+   "src": "The Hacker News",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUk1TmNlQ3lxLVljTnlXM1BSYWpNZTNpRjFBRXVNYkJ4M1VqMmREeW5xUnNyUU9pa0JRWHhoZ1lJb0k3OUJ2MW9OdGI3aG1tMmh6ZkRfMzM2YU01U1BoWjdjSlhTNlB6ck1vYUZTYVozSTRCei1CVzBrblpEQW1lbzc0ZjY?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Unitree Robotics opens IPO subscription, set to become China's first humanoid robot stock",
+   "blurb": "",
+   "src": "news.cgtn.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMjZDT3RXcW4tMlRzal9vQTMxanQ3X1FzN1VLV3FIVm5yQS1pMDJmbWhCZzlkZDdVaVNOSVlqak16c1dub2FoWk96UnJtQXh4S25tV2J2Z3hINm9jXzU4dFp2WDdPR3VCWExtUVVBYlBJUmpFMnJyYzJwUU5FX1M4aUJHVUFzY0hoQ0ZNT1pISHdTdVdyMFlBa0toYlhKOTh5WFBHRTUzc3U0cHZvaFNjZGJFb1BIQkJvakI1djFQbG1mUWZyV2loUQ?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Meta launches new AI model as Zuckerberg champions open-weight push",
+   "blurb": "",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR21CNUV6bEJhdkl2SU1sOTRiM0N2MnVJTjhJV3YyY20wcFdHUmNOUW1lWUlVcnZLeGpnNlhYQkZCTGhpR0ZIOEp0U0VZWDlQLVdZZFFqQ196X241R1hLVXpXMU5Xclo3SFBxWHRRY1pFeTFHeEFEVDlCbDdwbWpRQUhROTFKRGFZSGE2QkhZSjdLVmJqVGdUWmFRT2R3WjhxZXptdEt3UG1KNVVqRWZOZUpR?oc=5"
   },
   {
    "cat": "robo",
@@ -17,10 +45,38 @@
   },
   {
    "cat": "ai",
-   "title": "OpenAI Halts New Model Rollout Due to Security Worries",
+   "title": "Meta Releases Scaled-Down AI Model Consumers Can Use at Home",
    "blurb": "",
-   "src": "pymnts.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWjAwQ1RpaFA5QUlhN01jcTlzaGF0cHJxa3pfclozZVdzaV9UTkdZWW8td09hNUd6TkpVbUllTHVCdmtQQ19BaUkzVUJXUnZqNVdqMlJPZ2dTekRGN2lwa3hyUzNhVTFQTHZaeUtTak4wbTg3dzF6S0ZyNjdnZ1dkME5PZUZMSUFpZzlyWHNxNXZ2RlZ0U1A3S0Faa1l5MDJGZ0d1QldaWS1KZUhKVU92V2xn?oc=5"
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFZWUXFCVWlhN3JRVjQtNkRWakExRERpS2Q4Q1B4dEZVUUxMOGlHTWc5cG5lVUYxV3ZkRnZZRlZmNUk5NmpGRVpHbWtTWmo1TlhKY041VmJNZWJvaW9RWkxseEhsYzhGVHgwUDFFRC1sb1hiWktidTlRNTV5V1lXYnIwSlI2dEVMMnpHN0xDd2RIYkc1RG9xLUJGZWRKX0I0dUxtOUFRU0tlVWRkOVdJNGN2VDFRQ0xy?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Unitree IPO draws spotlight to China's fast-growing humanoid robot sector",
+   "blurb": "",
+   "src": "Global Times",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrSFo2d3F2VG9GajBLdEV2T29tV1Zfb0t2bDlfMF9RYV9OUkZTMi1pUElHWjkzQThJaXE2ZHhDc0syR0k5LU9tNVZQU3dXVmd1U2lVeWNaR1BTaWhlSzFMOXRn?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "AI Is Already Beating Human Doctors in Medical Tests",
+   "blurb": "",
+   "src": "Reason Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xUE9NaDhVRjRCNTBvOTRWUTZrUjN0NVVtTmh0cHlZRWIySU9OSngzaTZMVWpNZzg2TGh3c2ozaGdLR1pPOWMtWGpYM011M2NzeS1kekxtM3o2S0U?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Unitree’s $900M IPO puts China’s growing robot industry in spotlight",
+   "blurb": "",
+   "src": "Interesting Engineering",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0RqeVlGamlCUTVRdi1IdHhBRjBXMHllaDlNYzFkRkZYZ1hKZDBiUUtsY3lDY1RJRUlYcTJOQndiM3RCaGl1SVFsQjRISFAtWUMwWnBIZnVtdWRmeTBjT0k4ZWtIOHhZdFZGVExodUlWTndjejg1VFZzZnhLMU5ZMkt3SGw1QQ?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "OpenAI Suspends Unreleased Astra AI Model After It Reaches ‘Critical’ Cyber Capability Threshold",
+   "blurb": "",
+   "src": "LinkedIn",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeG9UUXhEcDZLZFB1aU9wWDdtall6Tkx2Tml0MnF2blhZcTdqbWdvOFVrQ3diRFB0SnpubHN2c2JPRlRnQVpybG50WmdHSXBwa2h1UVZTUy1IaThhRmI2Q1UwczdQb2FFODlETmNqa0FjR0xJdWt6Q0ZrNHVwQ1VSWk12R0xxTzlRWGt2Mw?oc=5"
   },
   {
    "cat": "robo",
@@ -28,62 +84,6 @@
    "blurb": "",
    "src": "TrendForce",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWVNrMU9QR090djVZQjdFY2E1elJQQXByRHZiMXhBN25CTjFPRlcyRVZib0hScnVuZEk1c19vSms3c01PcWNnMEhaSGhoVWdqRVgtQm9tbzFSdlpUR0l4aGlRRE1ad3VoamZfZFFtUzFTUGE0a2J3aFFDMXdyRjhkclhDVmJQWWVVeHBlOWNZOEpLVXVIU1hfRmJpTlpKcmpNbmFpbHU5TS1kaE9OUERTdHJiVjFCbnROMGwzTGpvU3h2Q1U5Yko1WURRZnI2Z2pPbnNwcw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "AI Model Predicts Late Distant Recurrence Risk in HR-Positive Breast Cancer",
-   "blurb": "",
-   "src": "Targeted Oncology",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMnllYl9KR1N0TnJlVXJFRDhsZmRkazZDMko2Mkg5cG1IQ1BiRFBPMzRyR20zSUNsT0NHQko0UzY3YTRLeVc4Z3FIMExpUXVlNXhNUmhJelRWaWRSeHRIc251clJRcUpMSnowaWpKc3B6eWxETTFLX3M4YXVLVlRjMkpkU3U5Y2ZVREpMOFpjVHh0TVNzN1dHVUpHM2tJZ1BXMVpZaWZ1dFk3RXFQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Unitree sets Shanghai IPO price as humanoid robot sector seeks fresh capital",
-   "blurb": "",
-   "src": "Межа. Новини України.",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CSjE0eHRGMWxCSHBRYS1GWS04TjNpWFpkYUxQaElMRXlRVENCSm5jN3JoM194UXNjN0daNkJXU01nck1iazVLOGFyQUs4Q3lOVy0wSEJYZGJYQ0ttdU9SRk9UUUdDemVlZVlR?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "The world's leading AI companies are all struggling to contain their latest models",
-   "blurb": "",
-   "src": "Business Insider",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0Q1NjhDZUhMYTd6ZzZFMndvNkFaNFpjQlU5Q0lCU2RZZFdYcW1RUk91WkoxeWVsVXBBX2I1a1EzMThrdHBEUmpraEFWYnpUZHFKYWZqc09zVk5TU1h1cEk0NUFhaWhVNlp4WF83WVlIeXF3OURTWXI5STdwcWdTenhneGtIMG01QzRrODVSRDF6cVg1UTdjakVRbEtfWkU?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Unitree's Shanghai IPO Prices China's First Humanoid Robot Maker at $9 Billion",
-   "blurb": "",
-   "src": "Startup Fortune",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVVBMzdkdDd0UnlkcFgxTHk4eUdnLTJOTldZeEJuWkFOYU03NmN2MjIxUm9RcEtHWER5S1phZTNWaWhlY2kySFcxSFZxTFZNYjVIenpIWE9mTV9ucjNoNE0zU04xMXE2cWRLVHNVUmRhaENSdVJVaDN0amRIeU1VMi1yZXVZMzRDUlQ0d3VtVlZHQi1rV1c2Yk5hMFloSW1xc1FwRWtB?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "OpenAI Pauses Some Work on New AI Model Over Cybersecurity Concerns",
-   "blurb": "",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2tmTlJ1OFNOUlNlOEdxZTF1QlBHTXRSd21LRlpHMGVlQlBHVXl5a2R1ZWFpazJQLVBkcG9LVHhpVGpwUnRobER0S3RPWEtvNDduUDVJdTA1UTBuc0FVVVppQ1Y5WnhhU2hnbnhEUjhTUUVleHE1NG9PcDd0UEVoaUo5ZTlheEhQN2wxQ0YzVDBXQ2sxX2J2U09VQy0welEtOEIxX0hDQQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "How close are humanoid robots to actually working among us?",
-   "blurb": "",
-   "src": "Futura, le média qui explore le monde",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQy0wYlVOS0lHdURhSEFsZzVIVFlENWtScFVFUk84WUc4cWtuU0Q3d3ZtYW55NjE3VFZ6S0RORm5ObnpWLUFFX2pxNG9zdHF5VWRVZ3dxbENNQWVPaXdmZFdKaXNzMXZMWE5XYUNLSVc0MFRkbGFFc1Z1Y0ZvaDdkZ0p2em9GTGpmNy1xUkFULWlSR3Q2T3lTbmo4aDRpZHROU0dZUHJsbw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Why every company wants an AI model router right now",
-   "blurb": "",
-   "src": "fortune.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1llbHk4eGl5c1BzN0Q1NHduT2hmNVZMWkZiSmx3d2xfWnkwb2JCX0pHa1Brb2l1b0tSd2gwV1NYWTkwRGFfa293SmUxNjhiUHJIMnd1d0xqV0V5TmNQSHZmUVRNdzZZQlBJRDBXM3BIZEh4V1ZiR1BrNFcyWWVtblhHV0JmQ0hBT3NPWg?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Unitree’s IPO Tests Investors’ Appetite For Humanoid Robots",
-   "blurb": "",
-   "src": "Finimize",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMENjVmtINTA1SUJNcDhnLUxzODd2RjJfQUt4ZGZUbjRmOUtsZU8xUG1FdGduYS03NnoyMGZ3WjRGT1U0Y0N2azhKLVJZdmJzZnI5Mjhaa1JQenZ0SW1hYnVzMnoyQVRVWnV2clVub1dkb0RzY1ktRkJfTlhtSk5vVXhTVTVpMUxzUzY3TS04SQ?oc=5"
   }
  ]
 }
