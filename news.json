@@ -1,5 +1,5 @@
 {
- "updated": "2026-08-10T10:18:36.391Z",
+ "updated": "2026-08-10T16:01:26.965Z",
  "items": [
   {
    "cat": "ai",
@@ -10,24 +10,38 @@
   },
   {
    "cat": "robo",
-   "title": "What is Unitree and why are China’s humanoid robot makers racing to list?",
+   "title": "Explainer: What is Unitree and why are China’s humanoid robot makers racing to list?",
    "blurb": "",
    "src": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWjB2dzNKb3VmRVFmUlhoXzMyTFBwQ2p0V3JhX3N0TWV2Mkcza2pfR09rNUdYQXJzX25MV3V6eXJBdXdqdjVXMnJPQldxRFp5M0ZUNVVrSWVhODB4SF9BdXVXNVUzTVJWYnFqS2F4bWV5VW1zdlZxMGFzUGwtbEh4Y0VULWVxTE9mUVRXa3huQ1ZnNGVxYndWbWVhcDJ4OWI5bXJxWUg5emIyYU9mUlVEQzJjNXA1S0FaNFhF?oc=5"
   },
   {
    "cat": "ai",
-   "title": "OpenAI's Next AI Model Astra Shows Cyber Performance Strong Enough to Trigger Pause",
+   "title": "Meta launches new Muse Glimmer AI model to democratize artificial intelligence",
    "blurb": "",
-   "src": "The Hacker News",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUk1TmNlQ3lxLVljTnlXM1BSYWpNZTNpRjFBRXVNYkJ4M1VqMmREeW5xUnNyUU9pa0JRWHhoZ1lJb0k3OUJ2MW9OdGI3aG1tMmh6ZkRfMzM2YU01U1BoWjdjSlhTNlB6ck1vYUZTYVozSTRCei1CVzBrblpEQW1lbzc0ZjY?oc=5"
+   "src": "Fox Business",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OcXQwWm1uRTdRdURHMnhLNDlwX0tnSGNnbnFBVkl3b1dhcGV5cWN1UjVVQ1QwTFFqa3JXbVh6dHR2Qy03STluSEo5Z3psTjY3Rm9aZnR4YlRhams?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Unitree Robotics opens IPO subscription, set to become China's first humanoid robot stock",
+   "title": "AgiBot dethrones Unitree as world’s top humanoid maker ahead of IPOs",
    "blurb": "",
-   "src": "news.cgtn.com",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMjZDT3RXcW4tMlRzal9vQTMxanQ3X1FzN1VLV3FIVm5yQS1pMDJmbWhCZzlkZDdVaVNOSVlqak16c1dub2FoWk96UnJtQXh4S25tV2J2Z3hINm9jXzU4dFp2WDdPR3VCWExtUVVBYlBJUmpFMnJyYzJwUU5FX1M4aUJHVUFzY0hoQ0ZNT1pISHdTdVdyMFlBa0toYlhKOTh5WFBHRTUzc3U0cHZvaFNjZGJFb1BIQkJvakI1djFQbG1mUWZyV2loUQ?oc=5"
+   "src": "scmp.com",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNkZucGZ3VzJYZVpNSzRqMXc4a281Z2NTYmtpTFRHZkFGOWJ2R180U21lakt3dkpycThEd0FyMWpEMHdlVGNNZHZPUUFOY2JsN0RPOGlCNVlSbEVGWTBWQ2JRaHpJT2tHTnVQb0cyd000Q0Z5Rk1ULXVrYk1TcEJodjFKazFVSVBpbFFhZ1pHelVWc2xtODNQdHZ6NzJwVjdCV2h0MHhvWVc4S3ZTdzZaVndSaURIUFNhQVhsNlllTFdnaWlUUnVnYnJ6MFhxNjBLN2fSAdIBQVVfeXFMUFAyVjdZanpHa090RXA2S09NaE9VdlZ1MVF6MGs0aXE4NURRclBtWUFQdWRvbGxDZ2VWNWZmWVZqSnZyeVVpX3JNbERzTUJnY0NELTlRMWNWbTlxbkZral9XTXk1U2RLaUZfQldvZGNrQVhDaGE2b2lWSzM0ZlN0Q0VZTnZDQ1RncmNYb3ZVdk1Rd1QwcFo4dkdIV0Q5Nnc2M2JJWEVLdGFsUmpKZHAzTGpVXzJOaVNGX2h3ak42UThzcXZPNXJpcEIzOUMxMjU5RVZB?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Meta Debuts New AI Model as CEO Shares ‘AI for Everyone’ Vision",
+   "blurb": "",
+   "src": "pymnts.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSVFTdzE1NkpYX0ZTdWtaLWFMN05uQUVLTzViNDh3TGhfLVBqZ0xtRzNLcTlrelVIN3FacElYMWJnb21PYzM4VDZJTUlBdXR4RW9WLUVBcFA4NEtwNUI5d1VfdnY1Y0ZhejdkLThyaElEbFl4MlVoQXpsMWFxTFFzTmpIOUQ3dm5XdXVLMTdtZklWbHgwdFlfcGFoRWpzSDN4WjdHemdkRQ?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Humanoid robots sales to triple as China captures 97pc of market",
+   "blurb": "",
+   "src": "siliconrepublic.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUxVc3RNVmlwS1RGUkFydngtNE9xYjlxZ3VOc3pRZUt1S3Q0THZIYnFJMHhTNm5aLW9QYXdtOF95NmVMUWJ6R1h5MzM5Sy1MQ1VEUGItWUxfU3NjZUl0OWJDcXB3STduOGRya2tCY1hZNzJNVGVPQ3BIZnRhd3pLNHdsb1puenhoNkVpLXoxcnFPaDFMS2xvVnNRa3AwS3R5bGswbnBYUFo?oc=5"
   },
   {
    "cat": "ai",
@@ -38,52 +52,38 @@
   },
   {
    "cat": "robo",
-   "title": "New bill would ban humanoid robots in schools after New York Focus report",
+   "title": "BYD brings in humanoid robots to sell its cars",
    "blurb": "",
-   "src": "TheDailyNewsOnline.com",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTl9DYkgwNnFDWGJXMVAta0d5aFdzeDZGTGRQQTVnY1plUC1aVGJoeHhSakpXb1RXZm51RHJwYXlaWm9QVG01Ql9oZ0pFSnJKMmJYTURRVkVEVHRCVnRNbzFhaml2eVFPSzc3anFOWFdORXNPQmpuVXExZW5WRmVxZFBSSTJqNlJYaV9UcDdPT0dJTlhsUW9YMFRMZ2JCd0lKdmZ0U3FzM3FwNjFsRFNBQ0Z4NkxRZ3RHM3ZLZVZxekhhd1hHT2FmNzA2SXZBUzY2ZWxvODJyZHh4WDB6Y3BvR3d5UXFRdlAtTVFHZFFoMUJLSVg5aHc?oc=5"
+   "src": "Dao Insights",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CZ0lheXhmS1VNa0ZJUmJOMkdUVENVM01MSkwycWQzbjVaZ193SUQ2amw3bTI1S05wdkxMQjBId2NJdGVpUGxkZDFvX2lGQ3BEZndFWFlMVUpmYlo3MFE?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Meta Releases Scaled-Down AI Model Consumers Can Use at Home",
+   "title": "OpenAI's Next AI Model Astra Shows Cyber Performance Strong Enough to Trigger Pause",
    "blurb": "",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFZWUXFCVWlhN3JRVjQtNkRWakExRERpS2Q4Q1B4dEZVUUxMOGlHTWc5cG5lVUYxV3ZkRnZZRlZmNUk5NmpGRVpHbWtTWmo1TlhKY041VmJNZWJvaW9RWkxseEhsYzhGVHgwUDFFRC1sb1hiWktidTlRNTV5V1lXYnIwSlI2dEVMMnpHN0xDd2RIYkc1RG9xLUJGZWRKX0I0dUxtOUFRU0tlVWRkOVdJNGN2VDFRQ0xy?oc=5"
+   "src": "The Hacker News",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUk1TmNlQ3lxLVljTnlXM1BSYWpNZTNpRjFBRXVNYkJ4M1VqMmREeW5xUnNyUU9pa0JRWHhoZ1lJb0k3OUJ2MW9OdGI3aG1tMmh6ZkRfMzM2YU01U1BoWjdjSlhTNlB6ck1vYUZTYVozSTRCei1CVzBrblpEQW1lbzc0ZjY?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Unitree IPO draws spotlight to China's fast-growing humanoid robot sector",
+   "title": "China now builds almost every humanoid robot shipped worldwid",
    "blurb": "",
-   "src": "Global Times",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrSFo2d3F2VG9GajBLdEV2T29tV1Zfb0t2bDlfMF9RYV9OUkZTMi1pUElHWjkzQThJaXE2ZHhDc0syR0k5LU9tNVZQU3dXVmd1U2lVeWNaR1BTaWhlSzFMOXRn?oc=5"
+   "src": "The Next Web",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRE5OUklDVFN3WC1TTTJuRGpCVmpGUHA0UVgzeEh1eVNGT0hKaVFsSmo0YlRyNzRCTHk2bGxDSWhKWnRiWnpEUkc5Vzh1QnhqdElhM2JpZHhzREd2TFQxQjZ6X1ZzcHBKa2pzY2tHeFhzajNCUmc5eTNGVU91b1F0MzJtZw?oc=5"
   },
   {
    "cat": "ai",
-   "title": "AI Is Already Beating Human Doctors in Medical Tests",
+   "title": "Meta’s New Open-Weight Model Can Run AI Agents on Your Laptop",
    "blurb": "",
-   "src": "Reason Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xUE9NaDhVRjRCNTBvOTRWUTZrUjN0NVVtTmh0cHlZRWIySU9OSngzaTZMVWpNZzg2TGh3c2ozaGdLR1pPOWMtWGpYM011M2NzeS1kekxtM3o2S0U?oc=5"
+   "src": "CNET",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMWZqTmkwT2xPV1psS042aEZBRzVMaEVQdDh4TTlTd0Z0VHpWdG15R0RwaTZvVTNRSi1lT19aNHRlWllIUk5ycmNWdnlCazV2XzE2VnVtOXZGbGs0Mjkza0dsZDVleDZnRS1IckNTR3RhSmpJcXZTdjhRR0NOUUdfcjZLcjNoOWZUVnY4TFdSRVE?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Unitree’s $900M IPO puts China’s growing robot industry in spotlight",
+   "title": "CX Robot Connect Embodied Intelligence Robots Delivered in Batches",
    "blurb": "",
-   "src": "Interesting Engineering",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0RqeVlGamlCUTVRdi1IdHhBRjBXMHllaDlNYzFkRkZYZ1hKZDBiUUtsY3lDY1RJRUlYcTJOQndiM3RCaGl1SVFsQjRISFAtWUMwWnBIZnVtdWRmeTBjT0k4ZWtIOHhZdFZGVExodUlWTndjejg1VFZzZnhLMU5ZMkt3SGw1QQ?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "OpenAI Suspends Unreleased Astra AI Model After It Reaches ‘Critical’ Cyber Capability Threshold",
-   "blurb": "",
-   "src": "LinkedIn",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeG9UUXhEcDZLZFB1aU9wWDdtall6Tkx2Tml0MnF2blhZcTdqbWdvOFVrQ3diRFB0SnpubHN2c2JPRlRnQVpybG50WmdHSXBwa2h1UVZTUy1IaThhRmI2Q1UwczdQb2FFODlETmNqa0FjR0xJdWt6Q0ZrNHVwQ1VSWk12R0xxTzlRWGt2Mw?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "[News] Samsung Reportedly Developing In-House Humanoid Robots; Forms CEO-Led RX Robotics Division",
-   "blurb": "",
-   "src": "TrendForce",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWVNrMU9QR090djVZQjdFY2E1elJQQXByRHZiMXhBN25CTjFPRlcyRVZib0hScnVuZEk1c19vSms3c01PcWNnMEhaSGhoVWdqRVgtQm9tbzFSdlpUR0l4aGlRRE1ad3VoamZfZFFtUzFTUGE0a2J3aFFDMXdyRjhkclhDVmJQWWVVeHBlOWNZOEpLVXVIU1hfRmJpTlpKcmpNbmFpbHU5TS1kaE9OUERTdHJiVjFCbnROMGwzTGpvU3h2Q1U5Yko1WURRZnI2Z2pPbnNwcw?oc=5"
+   "src": "autonews.gasgoo.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNE5BNWh3cHFXOUc4WUFTTEs2VHRqaHh0NVdfTXE1MGdieDI4eHZBRktqWWl1ZEdyWmlyTm0wMkV4Y2Vpemdyb3NmZ1l3T3ByTU1GYWdrTGtRcjNiRlhCMXlTU0ktSFRvU3AxdmFCU3ZxNHE1REw3bE1lc1Z6UUpid3h1czgxRlpQeVBvM3BBZ2hiaVBvbjJ3VmpEdFNYVF9meTZJZGxmSDkwR3JXdHBQS2RrbXQtLWNhTzFOQ3Y3NVd1eGQ3VGRv?oc=5"
   }
  ]
 }
