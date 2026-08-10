@@ -1,12 +1,12 @@
 {
- "updated": "2026-08-10T16:01:26.965Z",
+ "updated": "2026-08-10T21:43:10.796Z",
  "items": [
   {
    "cat": "ai",
-   "title": "Meta Unveils ‘Open Source’ Version of Its Most Powerful A.I. Model",
+   "title": "Meta’s new Glimmer AI model offers a hint at Zuckerberg’s personal intelligence vision",
    "blurb": "",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05SWpuNEpobjJKLVlscEY3SkRCLV95X3hSUDRydzFoejg0NjlITkg2N2szcFUxcnI0V202S1dNOWRXeTdGSjEyYldVV3FMSmZjRmhyWmRmUUpjWEZrZ1R3ZzFxNHAwU1lEUzVxaXJyQkNRN19tTWdjSHF3?oc=5"
+   "src": "TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZWwzeUJxYkFGS3MxY0xucVh5QXRpWUNaVjZuUUwwVU1JWWtrYUlDZlJYNFE2bWh5dkFlQm5lNm5xdXRxdmpPc1N5S3B6dGhqREtMR2ZaaVhVeERlNlpfSlhCRHBZMGttcnVtaWZpQy1BRkptV2RIRXhYeVlQaVJWSkxfRmpPeTNQUVZhSXhoSWE3cTE1VUg5cEpqbzVraXNrdWg2TmlfbXFmSkRhSmtGNnVNblR3eHpRMTU0?oc=5"
   },
   {
    "cat": "robo",
@@ -17,6 +17,48 @@
   },
   {
    "cat": "ai",
+   "title": "Meta Unveils an Open Version of Its Most Powerful A.I. Model",
+   "blurb": "",
+   "src": "nytimes.com",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05SWpuNEpobjJKLVlscEY3SkRCLV95X3hSUDRydzFoejg0NjlITkg2N2szcFUxcnI0V202S1dNOWRXeTdGSjEyYldVV3FMSmZjRmhyWmRmUUpjWEZrZ1R3ZzFxNHAwU1lEUzVxaXJyQkNRN19tTWdjSHF3?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Digit v5: First Humanoid Robot Out Of The Cage?",
+   "blurb": "",
+   "src": "Forbes",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUDNrWXp3b2E2bFJvLUhRVzhBdlp4ejg5azNkS2Z0MHRJd3gxbUltSlJ6YnQwWktMdC1tSm5Bbk5QejBydnFULVBTNEE2SzNySlQ5QkJsWjZ6RGtlajAyODM3U3JENnI1VVdpcmxhZmxpWmRnYm1jLVp6a2FfUWEwcGUwRzdCR2RsRFFRSnd2clBvanJIZl81UmdTXzB4TkJU?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "White House Moves Toward Voluntary AI Model Review Framework",
+   "blurb": "",
+   "src": "The National Law Review",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFo1TmJ1ZDNwOUpwZWpzaU92QnZSeS1XbTdfZkRkSEUxNlVzTklxQkhHbzBOdXUwRktaS21KSVU3XzRGS25VOThIZk44eW8xS205cEw3ODJYcGNfeFNuQy1PNmd0VGJwUTY0c1lFNUxWRVBKZzFhMFdsWG9IMGJ1NHBqZVdtekdLb0t4aEFkNmxDQ0Z5RFV0TNIBngFBVV95cUxPdWVaUEt5RnJjU05CVUpEeW1Gejg5UFRPRTl4Y3U1aTBwSnZ4bFFnQURLc2M5VDA1WjhkenJETE1YRHFNWENEd095SEFWZjJEZlFOZzlZR05DTjR5RlZBeWNWX0xMdy05LW9ma0tSQms4T0JuYmV4WkVrY1NsSjZqZ2V0QXNocHllU1FPYVJ2dG45WUMxd3NiTmZhN3NWZw?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "China humanoid robot makers hold 97% of shipments in H1, report says",
+   "blurb": "",
+   "src": "Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EOEUwckx6dmdiZW44eTFBTTJ5RS1aSmVka19feE5vMTdBdFBYdzNFNmNhT1RrSkJjaVMxamp1MWJubVJ5TGI3dzdOUzVzWDY0YzcyNnBJdENxZFZ0T092OFVIWG5jRGZtU0lIM2pVQVRaSWFBcVE?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Why open-weight models are crucial for American AI leadership",
+   "blurb": "",
+   "src": "Brookings",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUjB3b0lrajNZR1g0ZzRzQzBMZkltVGZjM04xNHdPWG5ZdHNxTUtEWDdaUEpNeXI0WkV0SnI3Y3R2NzdJTmswcnFUVGU4TXk1dUMzS25RNFktU2xtdDZZSGh6VlVHTHdIZ09jZXFvQWV0ejNSYnY1Rjc0S0tJNWxiYVZ1MmJTODA3OXZpUHBqUzlfWkJQdmhib3B2ZTVpQQ?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Humanoid robotics sales booming as China captures 97pc of market",
+   "blurb": "",
+   "src": "Silicon Republic",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUxVc3RNVmlwS1RGUkFydngtNE9xYjlxZ3VOc3pRZUt1S3Q0THZIYnFJMHhTNm5aLW9QYXdtOF95NmVMUWJ6R1h5MzM5Sy1MQ1VEUGItWUxfU3NjZUl0OWJDcXB3STduOGRya2tCY1hZNzJNVGVPQ3BIZnRhd3pLNHdsb1puenhoNkVpLXoxcnFPaDFMS2xvVnNRa3AwS3R5bGswbnBYUFo?oc=5"
+  },
+  {
+   "cat": "ai",
    "title": "Meta launches new Muse Glimmer AI model to democratize artificial intelligence",
    "blurb": "",
    "src": "Fox Business",
@@ -24,66 +66,24 @@
   },
   {
    "cat": "robo",
+   "title": "Robo Inc. Launches US Humanoid Robot Integrator; China Spy Law Still Follows Hardware",
+   "blurb": "",
+   "src": "Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNnNLWHBnYjJmRkpXWERVNEI2R21EbmpRbHdZZUJMdGg0QXRlX2h5VXQ2a09BaWxzMEplMFdtaG03dVFhVTNSbEF4MU9xMVU2ZnRzcXA1SWllc2Qyb3JCWHpvRDAxd0Q0dFhaQ09nUkFCS0xWMmc1Y1NBXzVVUk1NaGtLaDhlci13Q1B3UjkwX1hucDZXVmZveU5uSXJlalJ0ZGFOTlNmLTlCQ3B4MFNmWEVKdHEtNExTaUtxN2dFcnBqOENNNGZQR0RfNzdlREs2blMzNg?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Meta launches new AI model as Sen. Bernie Sanders calls for more regulation",
+   "blurb": "",
+   "src": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHbU1rbXJHWVdsYnZEMWtrNUVNU0F0YkQ3T3h1UmRrY1NqeldfaHV2WXJheGJ5V2Q3SzBQaklXWWF2U01lQTBLX0ozdW8tV05MNjNadmNLZjc3MFlrMXlydXlyNHo4ekJBMzhYZENDMjItYnRWQTBEak9Fb3ZERkE?oc=5"
+  },
+  {
+   "cat": "robo",
    "title": "AgiBot dethrones Unitree as world’s top humanoid maker ahead of IPOs",
    "blurb": "",
-   "src": "scmp.com",
+   "src": "South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNkZucGZ3VzJYZVpNSzRqMXc4a281Z2NTYmtpTFRHZkFGOWJ2R180U21lakt3dkpycThEd0FyMWpEMHdlVGNNZHZPUUFOY2JsN0RPOGlCNVlSbEVGWTBWQ2JRaHpJT2tHTnVQb0cyd000Q0Z5Rk1ULXVrYk1TcEJodjFKazFVSVBpbFFhZ1pHelVWc2xtODNQdHZ6NzJwVjdCV2h0MHhvWVc4S3ZTdzZaVndSaURIUFNhQVhsNlllTFdnaWlUUnVnYnJ6MFhxNjBLN2fSAdIBQVVfeXFMUFAyVjdZanpHa090RXA2S09NaE9VdlZ1MVF6MGs0aXE4NURRclBtWUFQdWRvbGxDZ2VWNWZmWVZqSnZyeVVpX3JNbERzTUJnY0NELTlRMWNWbTlxbkZral9XTXk1U2RLaUZfQldvZGNrQVhDaGE2b2lWSzM0ZlN0Q0VZTnZDQ1RncmNYb3ZVdk1Rd1QwcFo4dkdIV0Q5Nnc2M2JJWEVLdGFsUmpKZHAzTGpVXzJOaVNGX2h3ak42UThzcXZPNXJpcEIzOUMxMjU5RVZB?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Meta Debuts New AI Model as CEO Shares ‘AI for Everyone’ Vision",
-   "blurb": "",
-   "src": "pymnts.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSVFTdzE1NkpYX0ZTdWtaLWFMN05uQUVLTzViNDh3TGhfLVBqZ0xtRzNLcTlrelVIN3FacElYMWJnb21PYzM4VDZJTUlBdXR4RW9WLUVBcFA4NEtwNUI5d1VfdnY1Y0ZhejdkLThyaElEbFl4MlVoQXpsMWFxTFFzTmpIOUQ3dm5XdXVLMTdtZklWbHgwdFlfcGFoRWpzSDN4WjdHemdkRQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Humanoid robots sales to triple as China captures 97pc of market",
-   "blurb": "",
-   "src": "siliconrepublic.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUxVc3RNVmlwS1RGUkFydngtNE9xYjlxZ3VOc3pRZUt1S3Q0THZIYnFJMHhTNm5aLW9QYXdtOF95NmVMUWJ6R1h5MzM5Sy1MQ1VEUGItWUxfU3NjZUl0OWJDcXB3STduOGRya2tCY1hZNzJNVGVPQ3BIZnRhd3pLNHdsb1puenhoNkVpLXoxcnFPaDFMS2xvVnNRa3AwS3R5bGswbnBYUFo?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Meta launches new AI model as Zuckerberg champions open-weight push",
-   "blurb": "",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR21CNUV6bEJhdkl2SU1sOTRiM0N2MnVJTjhJV3YyY20wcFdHUmNOUW1lWUlVcnZLeGpnNlhYQkZCTGhpR0ZIOEp0U0VZWDlQLVdZZFFqQ196X241R1hLVXpXMU5Xclo3SFBxWHRRY1pFeTFHeEFEVDlCbDdwbWpRQUhROTFKRGFZSGE2QkhZSjdLVmJqVGdUWmFRT2R3WjhxZXptdEt3UG1KNVVqRWZOZUpR?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "BYD brings in humanoid robots to sell its cars",
-   "blurb": "",
-   "src": "Dao Insights",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CZ0lheXhmS1VNa0ZJUmJOMkdUVENVM01MSkwycWQzbjVaZ193SUQ2amw3bTI1S05wdkxMQjBId2NJdGVpUGxkZDFvX2lGQ3BEZndFWFlMVUpmYlo3MFE?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "OpenAI's Next AI Model Astra Shows Cyber Performance Strong Enough to Trigger Pause",
-   "blurb": "",
-   "src": "The Hacker News",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUk1TmNlQ3lxLVljTnlXM1BSYWpNZTNpRjFBRXVNYkJ4M1VqMmREeW5xUnNyUU9pa0JRWHhoZ1lJb0k3OUJ2MW9OdGI3aG1tMmh6ZkRfMzM2YU01U1BoWjdjSlhTNlB6ck1vYUZTYVozSTRCei1CVzBrblpEQW1lbzc0ZjY?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "China now builds almost every humanoid robot shipped worldwid",
-   "blurb": "",
-   "src": "The Next Web",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRE5OUklDVFN3WC1TTTJuRGpCVmpGUHA0UVgzeEh1eVNGT0hKaVFsSmo0YlRyNzRCTHk2bGxDSWhKWnRiWnpEUkc5Vzh1QnhqdElhM2JpZHhzREd2TFQxQjZ6X1ZzcHBKa2pzY2tHeFhzajNCUmc5eTNGVU91b1F0MzJtZw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Meta’s New Open-Weight Model Can Run AI Agents on Your Laptop",
-   "blurb": "",
-   "src": "CNET",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMWZqTmkwT2xPV1psS042aEZBRzVMaEVQdDh4TTlTd0Z0VHpWdG15R0RwaTZvVTNRSi1lT19aNHRlWllIUk5ycmNWdnlCazV2XzE2VnVtOXZGbGs0Mjkza0dsZDVleDZnRS1IckNTR3RhSmpJcXZTdjhRR0NOUUdfcjZLcjNoOWZUVnY4TFdSRVE?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "CX Robot Connect Embodied Intelligence Robots Delivered in Batches",
-   "blurb": "",
-   "src": "autonews.gasgoo.com",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNE5BNWh3cHFXOUc4WUFTTEs2VHRqaHh0NVdfTXE1MGdieDI4eHZBRktqWWl1ZEdyWmlyTm0wMkV4Y2Vpemdyb3NmZ1l3T3ByTU1GYWdrTGtRcjNiRlhCMXlTU0ktSFRvU3AxdmFCU3ZxNHE1REw3bE1lc1Z6UUpid3h1czgxRlpQeVBvM3BBZ2hiaVBvbjJ3VmpEdFNYVF9meTZJZGxmSDkwR3JXdHBQS2RrbXQtLWNhTzFOQ3Y3NVd1eGQ3VGRv?oc=5"
   }
  ]
 }
