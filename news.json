@@ -1,89 +1,89 @@
 {
- "updated": "2026-08-11T04:20:58.097Z",
+ "updated": "2026-08-11T10:01:40.033Z",
  "items": [
   {
    "cat": "ai",
    "title": "With a feel for physics, AI models simulate a wider range of real-world scenarios",
    "blurb": "",
-   "src": "news.mit.edu",
+   "src": "MIT News",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUzVxRERCcXBuNUl1UGF3ZkgyQ2c0YWxNQThRVHdReFc5Qm9mUjd6UDBvd0xfckp0dTF4cm5Scjc0eTVZY0JnRWhwcUlRQXE0bjZCQ3NjRTNoczIzMWtRU01BZWxzb0hsUEpSaERFNHBBOU5sVUEtMmRLY3dPRVdmSFI2SW5LM3F4VUdsWXl3?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Chinese Companies Are Winning The Humanoid Robot Sales Battle. Here’s Why That Doesn’t Matter Yet",
+   "title": "Are Unitree's humanoid robots worth the hype, or do investors just want in on the sector?",
    "blurb": "",
-   "src": "Forbes",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMnhtUzlGQi1ncmpBTG93R2N3UFVuOWpOamVKRUc1bXN4Wlc2S3g1YkxZc0drdlBFMjZCbmt5R1pZYUNxcGFQTWI0MTB5dWw5YTh3NFlnTk82XzZrbjVYalItdEQ3SGdkZWtBcGxadU1RUzV3ZWxtdExmLU1GamlVRlpiVFRGMnNOOE44V1lYTTBQeHJsZ21EaGhwOW5yb2lmMF9MVncwdWc3TVlBS2YwNjIweTRjeUpuVm1FOWozZVc3SjFBcWhRaTJ0YXQycmpSS0g4OHltTXJwbWVNaEZ4WV9R?oc=5"
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHN3NVFSMkNmbHJ1S01hLTU4TnI0dGMwTVY4NU92SXc3VGlIZUlvd3RENGh2STVsV2J3Z2tOUG13VXhGWlQ4OTYtZWhLTXBKME9SOFlBaktWeFJsQk9XbXJsZWJrUTFkbGlDeGl2MjUwcXJqdlJXSDNVWW02UDJYLVV1TEg0Y21Nd01SZ1E0cw?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Meta Unveils an Open Version of Its Most Powerful A.I. Model",
+   "title": "As AI-led attacks multiply, OpenAI launches a new cyber model",
    "blurb": "",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05SWpuNEpobjJKLVlscEY3SkRCLV95X3hSUDRydzFoejg0NjlITkg2N2szcFUxcnI0V202S1dNOWRXeTdGSjEyYldVV3FMSmZjRmhyWmRmUUpjWEZrZ1R3ZzFxNHAwU1lEUzVxaXJyQkNRN19tTWdjSHF3?oc=5"
+   "src": "TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRUlDV19rQi1xNjJxVWFVeGVEV1NEdDNpNWRLa01uOWV3VUNJaEdVWUhsV0RRVXN2U2otbmlPNHd6TThJbjJRTEFVTlR6Y3VDcTlvRVJxd1AwQllaLUhGeV9KYWMyZEVIWkVEMFlRUUNTOXdKd19hV2k4dEVGeC1KdlVFcURvM2EtUU4yeDRRQlhtY282Mk5IN1REYw?oc=5"
   },
   {
    "cat": "robo",
-   "title": "What is Unitree and why are China’s humanoid robot makers racing to list?",
+   "title": "Global Forum on Mechanical Engineering 2026 to Robotics Shaping Tomorrow's Industrial Ecosystem with Physical AI | Newswise",
    "blurb": "",
-   "src": "The Journal Record",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQXQ2a0I5ZjRyYUlHODRSWDBTRHI0ZE5rZ0h6dV9QeFE2akhidzhBVGhFNUV4aDdXQUtka3Fpd0VWNWllQjNLaWxJbl9aTXVIR1NWQ0JiSExRZlliMXJKMlRIQTFiTEpUa2pKTHowMGhUb3BLdjlKd3pkNGszd2RDd1RlVkEydXdQbjFaaUtFYw?oc=5"
+   "src": "Newswise",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVndzd0pkS0FTN1FEcHNjcWJ5dXhQUThFd19kOVZranlWZG1kMXhaVGJSMGNaS3Y1TGo5aG1xT3A2SWpRRlNJZTdkSmVhdElhX1dLMFZjdGlOT0RuakhLS3Z2aEJBMTF6V1ZzdGJuTzlVb1V2a0pUZzRXNXd3UFFZaWJSbDZ0aGNhWjc3Y0d4b19sVjBXcExYSkEtellNa3NIX2hjMU9jTzZOdmd4MzAtSHdWTmJvOVdvWXNFV1ZqcGtEVTE0SnpmYjBWMlNYWmlQZXNISGpKMy1pQXhISFQ4VkN6THdtLUZ2c2EyX3hDR1lvNUNYMFFiUtIB-AFBVV95cUxNVndzd0pkS0FTN1FEcHNjcWJ5dXhQUThFd19kOVZranlWZG1kMXhaVGJSMGNaS3Y1TGo5aG1xT3A2SWpRRlNJZTdkSmVhdElhX1dLMFZjdGlOT0RuakhLS3Z2aEJBMTF6V1ZzdGJuTzlVb1V2a0pUZzRXNXd3UFFZaWJSbDZ0aGNhWjc3Y0d4b19sVjBXcExYSkEtellNa3NIX2hjMU9jTzZOdmd4MzAtSHdWTmJvOVdvWXNFV1ZqcGtEVTE0SnpmYjBWMlNYWmlQZXNISGpKMy1pQXhISFQ4VkN6THdtLUZ2c2EyX3hDR1lvNUNYMFFiUg?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Zuckerberg manifesto sketches out Meta's ambitions for world-changing AI technology",
+   "title": "AI labs want to slow down risky model testing. It may be too late.",
    "blurb": "",
-   "src": "The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWW9SSHZnNlU0c2JROTc2bkhvRnR2QTAxaEUxMjN6b1dQcjVUNVFFQ3RQTEVkSG5lZUJxOXJVZzFmdXRwVG5RSlQwT2gySnhkeUxvdFRQeVljejVrb0ZDWVY0TkdvQnd0ZUpna0lwVHZrbjRER00wSzVjWTgwOWg3aG45elpXWVIzZ2dzMTJoc0VGaF9CLXl2SkVCeHhISThiNmg3U0Z6bFFmNGoyQ09pUUgwU2UwTVdyc1M1bkhyWFlya20weTY2aXUtU0JVOGhqOUxya3dCVlZfUVVsWEhr?oc=5"
+   "src": "Politico",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjBKTkdueFB5ajJyQm1ZSGxpdklyTHNUN05yUlR2RzdSMlAtYTZjRy1uMVMzakpwa1JONzRPOW0xRUtHQWlhbjlQT0xQcXFGa1BZNWRjMEtLYkxJSzQ2WFd1MURxQ2oxODZaRWRpMy05cjBnYUZmRTVveXJWZzdvWWV5c1l2SFZpcnpV?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Chinese humanoid robot makers hold 97% global shipments in H1",
+   "title": "Why Are China’s Humanoid Robot Makers Racing to Go Public?",
    "blurb": "",
-   "src": "chinadailyasia.com",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2VHNrbGZXcElOQ1gzOXhtbTVnb3Rad3NCaHRPNVplU0t2aEVnSHpRd1hGM2FPcHd5cWR6VC1tbXBNTmZoOTVINDJxSlBzLWVQcXh1Z3JVZy0?oc=5"
+   "src": "Modern Diplomacy",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZzl6ZU0yNmFMRzZTRnhScVZwR1ZUZE1HOEdZWlZEdkowODBSVmRrR3NUMG8wTkZwZzJkMGVxMEFURXBIaEROZ0tkWjM3Qm5xT2ZHRnVTZGlpemxQb1BZanFaTEV1cVkyMjhPbm5UZXlzaFBYQXNlV2dKb3ktOUU1OTA2OUFvS2lCTi0xWmhfMGt1aUFrT3RRV21NTQ?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Zuckerberg envisions 'superintelligence' for everyone in AI manifesto",
+   "title": "AI model delivers river temperature insights, strengthening US energy security",
    "blurb": "",
-   "src": "France 24",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbElDZmNQazVhbmZvTnk5LXhJXzgzS2l1ZjcxRUF5UmVZellVVkE1amNCMUY5Ny1lTVJ4eXh3OUpvSFdKU0pHQW5mSU56cEFzWXZ3QmRycjhUU0ZRTlRvUHFNamNXVlB4dFZGSVhxNU0ydFl6d1ZUZ1F1TFFJQjlUdlVzYTlpbERJUE5hMmloVFozZlFHVWNlZG1qVFBIRGI4SXNsSnQzOXNzLTNIU2EtTVA5Y1FMUQ?oc=5"
+   "src": "Technology Org",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR3kzb28yZG1OLUdCb3phVXdLMV9vUGJjdWZjcWg5VWhqUEZydkFTNzJSaW5WOUwwQk5ILWYxMjhDMTNYZWpHNGFzcEVkcnVVbVZMbTFfdno0azNvTm41THk1X2NKVjFyaTJXZjBIT2dXNS1mUEFZeWhscFJTRTNLQm1yWmtiV2hzWEk4cHJSanIyTkNzQmNqbkttYVlhWGY1dkpaVHoyS1VNMFBuajJ4WHBpd3k5OGc?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Humanoid robotics sales booming as China captures 97pc of market",
+   "title": "Unitree Shanghai listing tells tale of China's humanoid robots drive | Daily Sabah",
    "blurb": "",
-   "src": "Silicon Republic",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUxVc3RNVmlwS1RGUkFydngtNE9xYjlxZ3VOc3pRZUt1S3Q0THZIYnFJMHhTNm5aLW9QYXdtOF95NmVMUWJ6R1h5MzM5Sy1MQ1VEUGItWUxfU3NjZUl0OWJDcXB3STduOGRya2tCY1hZNzJNVGVPQ3BIZnRhd3pLNHdsb1puenhoNkVpLXoxcnFPaDFMS2xvVnNRa3AwS3R5bGswbnBYUFo?oc=5"
+   "src": "Daily Sabah",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkZZNWtRb3g1NUdMbUVuSlBqQTk2ak5OMTFGbC1uNGViaGFyQmsxRi1icm5mcHd0Skw0c1BnSnlBTWJfS0EzV0VnT3JnQXVtdHNqWk01d1V0UGNzUlFWVmJBRXBCbjBHbk5JTjZweTJPS2lYY2J6RmtwYmpkRUNRcXhHeFBjM19ETkhvMFNfWWVSSDNOSTc2YjN4U1BjRGg5R0tyYjVBeGRvdmhY0gGyAUFVX3lxTFBmay0zaGwzWmt2MWRQMG40akExakpmR3Z2TW1Jb2l0QzE2TU16RFFQbzN2aVZrQWhEaFJObkdEYWlsV00wTU5MeHFhMGNvYzJOQWVHY0pwdlZwRUpGelFBaG5Gb202d3hfYU9CX2VNdWc1ZjVMb2J5dHJDRjdqSzFOdlRqdHJmT05WWU41NlV1RkRtVFhZZzBTVWFSSjFDWERicUxCSTlHanNWRTAyR1diVkE?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Five takeaways from Zuckerberg’s AI manifesto",
-   "blurb": "",
-   "src": "The Detroit News",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnlZbEtHX3M4M2lzYlZJbkR4OVVDWEVVTWYzblljcEtEMlRlR0N5NjdwS1ZBZzRWcFV6alJZUTc3aW03STFINElNMWJCTlYxUEtONTFBdUNTeDF6TUZKdzBrbWNYYkRvVmt6Um9mS2lJbTk1cUFWWm9meWRiMHRKSWxoSTRxVG5Ra2F5VEpwR3NPYkppcDJOaVI0c0hvdnNlSUJqMTl0emdNQQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "China humanoid robot makers hold 97% of shipments in H1, report says",
-   "blurb": "",
-   "src": "Taipei Times",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EOEUwckx6dmdiZW44eTFBTTJ5RS1aSmVka19feE5vMTdBdFBYdzNFNmNhT1RrSkJjaVMxamp1MWJubVJ5TGI3dzdOUzVzWDY0YzcyNnBJdENxZFZ0T092OFVIWG5jRGZtU0lIM2pVQVRaSWFBcVE?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Zuckerberg urges greater low-cost access to AI models",
+   "title": "Zuckerberg urges greater low-cost access to AI models | WORLD",
    "blurb": "",
    "src": "wng.org",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3J1amFKM1U0SkxVNll5Yzc5TWRQczRabVZNekNhVjk2WXFNcWJVdlVkWkNsSmp1d0VMRndkRjBjam8xZFg2MERDbldBcDd5cy1QSy1PR1dialRVRGdJSmNxXzY4eGtCeFVIcHB3bkkwOWtNNS1yRGlBMXdvaTV6M216eTNydEZwbC1BY21B?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Humanoid robots trained on 1M hours of human video achieve up to 90% task success",
+   "title": "How WIRobotics is teaching humanoid robots to use human tools with AWS and NVIDIA",
    "blurb": "",
-   "src": "Interesting Engineering",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbDUyYkNMM2ppNzNLV0dDUFJVSU5KV3hJSEtvekVkQTF0TzQ0N0ZTbGt2R2N1VFF2MFVteS1PTURESzJqeFlVcW93RFV0MkdYT1FJcndVZzl6Q3FpVG4yTnFuRXZPTm41QTVVWkp2RjdoTUZTOXNTZW53emJEdlhxWGtGVV8wWXh5Tk9UUWZXNjdoOFNpWWJmRjRR?oc=5"
+   "src": "Amazon Web Services (AWS)",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOU5xTUpEc0ZmUlNpdkFVOWJybi0zcVA4WGRyaUNhRXlvZ0dkSGFJbDBLTHJJVG5QMHFJQWlNZ2g5STV6Q1RyNDJpejJPSllWTWg4dGo5aHVZTGpXa2lnTjVVbnVvcXhiT0NaQTZQTGwyUUprRkktdE1FS1NmWDZRVXNTOG01eDlZRjZzRWo0YVhxV3lLSlFGMmtaZXRrVzhkMnFYeFNUdjJ0U2Z6ZjVKdHZYRm5IRy0wTl96WjB6Qks?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Meta launches new AI model as Sen. Bernie Sanders calls for more regulation",
+   "blurb": "",
+   "src": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHbU1rbXJHWVdsYnZEMWtrNUVNU0F0YkQ3T3h1UmRrY1NqeldfaHV2WXJheGJ5V2Q3SzBQaklXWWF2U01lQTBLX0ozdW8tV05MNjNadmNLZjc3MFlrMXlydXlyNHo4ekJBMzhYZENDMjItYnRWQTBEak9Fb3ZERkE?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Humanoid Robotics Are Blurring The Line Between Humans And Machines",
+   "blurb": "",
+   "src": "Forbes",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGVhckxNU0VXaE4zOWQ0ejNLNGItRnRKQWZSLUJka0cybGVMMzJWbEpudjlmbEdfX1ZlTzFHV09GTjNCVnRxRUxmUDhUc2ttU3Z0UF9rUkRYa2d6a2xvcmZNcVE2djVEcVc1SmU3NDl4NlkxcjZEOEUyQkZqOVR2TXlBQXZlWHR0WGNzRzVrN2RJTndHZVlnaldNdjRNNW5SU3F0NmY5RUYwLXB0ZkMwenFONGFtbjB6RVg2NA?oc=5"
   }
  ]
 }
