@@ -1,75 +1,19 @@
 {
- "updated": "2026-08-11T16:01:43.689Z",
+ "updated": "2026-08-11T21:51:12.247Z",
  "items": [
   {
    "cat": "ai",
    "title": "This New Open-Weight AI Model Is Built for Video and Robots",
    "blurb": "",
-   "src": "cnet.com",
+   "src": "CNET",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcDlEbkJsWGFDczVtTi1scmxsRndXdHBnNldtWWM0ek56X0Ryd20wX1o3dWVtbGt5ZjVJM2tCZzNxWDhsYnVMdmt0Vk5OWEQyQkJPSkJaX25vVkVCN2JCcmdaZ2NWaWNxUDlFcnhXanNIVFFIUjMxYU1sSHQ5YTZBcHl1TVJSN3JVSjVFX2RRT2dzc3VEb2Jj?oc=5"
   },
   {
    "cat": "robo",
    "title": "Are humanoid robots ready to scrub your kitchen and take out the trash? Not quite.",
    "blurb": "",
-   "src": "cbsnews.com",
+   "src": "CBS News",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXlSVDAzaHN5My1SLUpqQnpxcmdzUXZyU2Zia3M2eHZTM1VuY0hOOVRuWG9LRkkxTERQZ3ZMOE93WGtEVHc5NXk5azIxYTFuS2NCZ082SlpiVFAxNndySXBZcmJrTEFFTFVNOEx1aGQtazZqTnBwWEZSQXA2UDRuRXFMNFA2Ni1tMjBvcA?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Nvidia unveils first open-source AI model since CEO Jensen Huang entered the chat",
-   "blurb": "",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUUxCN2ozelhOLWlNMTRrN2ozd0VFaG5ITEowei04ZmIyN3JNQWtsWnhDZDEwb2pGOUZkSEpqaEY5UHJ4MjhJTWdjUnZqNFR2VzB2aHJJZDI0Y21JcDlXc1NndnVhWVVYZ1hnMGs2Wk5LVkRnU2pvc3E5dDJxT2Y5V0hjSzNXZ2NGanI1V3BTQm4tbWpxcUtuRXhYcmZ1TngtU2ZZ0gGoAUFVX3lxTFB1SFY2eVJxS0twek9TQ0hoeTVoZjdSM0NLRThfYVV0NHJBbTc3emI4OFZUVHo4UTIybmFtZUdYeDM0UDB1ZURCNWl5Y0xVUkdScHRPRDh1UDBEU3FBY3JCMWwwZllDU01zRDdCVUZXVGxUbG9GWjhDd3VnMmF0dFlWaUh3MXBaeGNHQ0l6WFV6UlprNVV5VmFmc01QaUNFanVvejI0bnM4MQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Robots That Walk and Talk Are Coming to Car Factories",
-   "blurb": "",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZnEtWlI4Wm95WjdVYlhRUEhKZEV1cFYwOW4zd0N4Mmx2ZXp5X2tLT2xlU1VqZ1dnRDFPV1hhSk1rVHFaMTBpNEtObzdOSkNEZm1BY0owcXpVNW1vcThOX0Vzd1pSVXZZZlkxVzNORTRxWXNGWW5TZ0sxRk9xeDNIcFlJbGM?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Nvidia releases Nemotron 3.5 Lightning and NeMo Switchyard to give enterprise AI capability options",
-   "blurb": "",
-   "src": "siliconangle.com",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVlVsLXV5TllEYXhpbkQ5TEdFeFRvUmNYWGhraHNmWHZoQ256MlVyWFBudUw4TjZTMWFPN20xa2dQQThSdHFFdWRtdkdRRWpKakRtWVUzZGlOM0YxdFI5U3VCdkJPMDdJVkVJQmRxT0RtZGhwUEtFNmVxczdGbVZRcF9oeEZIOHozVldTS04wdFdsQVI1dllMVkVfcWdicFJ3WGlZV3VnQV8zangxX3pIUHRseExLNGZsTGRGcHZOMFVDSjBOQ3o3SA?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "The 370-billion-dollar race: How integrated design can help humanoid manufacturers succeed in a rapidly growing market",
-   "blurb": "",
-   "src": "The Robot Report",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX0FZMHdVMEE0OVV5aVEtTDgwYVFlYjduZnlubHBnRHlwcXNhQkprS3BCNldNd0V1VUpyd3pod2UzZGhSOW9RT0NfYlNrQzg3d2N3NzNhemxTZnllSDk1N3FGZ2o0RmFydjgtMWlfUHJKbUZDdFhXdkl0dEpBWk5kS3RqQV9mZUh1a3NOeUYxZ3F1LUkxMVlnc1ZqTGFTeTZfOU9LZEt2blE2YW95eUxVTC1OOHFpOXZEMUtkX3M5TTdHSXZzdkJESFdGbVJlTk1scVZBcHFPLUlaRFJIdDFBUml6Zw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Meta rolls out new AI model with open weight feature",
-   "blurb": "",
-   "src": "NewsNation",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMG42YkdCUGZrNXZaT0E0N0NqM3lZWXFUQ05jbW04aDNEN1p1SVROSHMzRnR1UkxNaThtSzJxb2hiRGFjdjlwN1ltRWhoSGZGZ09iMHFrVko1Wm90aGM2cGNVOGlzaVZVRzNaMFRQSUItcVZaa3Y4Rl8zcWJ6cG9uN2VDdzdCRDlv0gGOAUFVX3lxTE9pZlhnNFNPazJ0NW1GOFZSSnp4ZkY4MzZ5UFpRTG5rdUg5cDRPNDhGS3J2MEZJdXFWTUVmZmV5NllhVm1LQzVrVEtUMzVPb0E4Qk83VEZGaTVrNkNzUkVOTWpwN0lfOHF4VUx5alRkbm44b2tzZ1dYOThObVh1X0tJTVYxSlV3WFVueG9nQWc?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Are Unitree's humanoid robots worth the hype, or do investors just want in on the sector?",
-   "blurb": "",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaHN3NVFSMkNmbHJ1S01hLTU4TnI0dGMwTVY4NU92SXc3VGlIZUlvd3RENGh2STVsV2J3Z2tOUG13VXhGWlQ4OTYtZWhLTXBKME9SOFlBaktWeFJsQk9XbXJsZWJrUTFkbGlDeGl2MjUwcXJqdlJXSDNVWW02UDJYLVV1TEg0Y21Nd01SZ1E0cw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "A New Trick Reveals AI Models’ Inner Thoughts",
-   "blurb": "",
-   "src": "WIRED",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kcWkwclBIdDJtS3lQbkJONHJ1Mm8ydFU0R2x4X1ZHYVdUbl9BNUhWWk9lRkpEVXE3SFR0aV9KclpFdzFMX1BYRnlpM3dRRlM1cWNZNDVFbnlMNURnNFJfLTdVd0RraWtNeU1UbzA2eUxRbHBGOS1vbTdHaWhVQQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Chinese robot maker’s IPO 5,500 times oversubscribed by retail investors",
-   "blurb": "",
-   "src": "Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUzBWZTdYcGJBX2JBZ0hTaUpNc253STkzZDBISGYyeGRNTUhwaV95UUttenNuWlE0RGJaUFctMUZTYjluM1JuQ2Q3RGxzNXRSTFphcXRtV1dvVDQtSWFnOFZiUnZTaUwwMGktZjcwOXVLRzBVNG9fRjZiTXNVVXhRUW41OU8?oc=5"
   },
   {
    "cat": "ai",
@@ -80,10 +24,66 @@
   },
   {
    "cat": "robo",
-   "title": "Digit V5 humanoid robot aims 20-hour shifts in real-world factories",
+   "title": "Robots That Walk and Talk Are Coming to Car Factories",
    "blurb": "",
-   "src": "Interesting Engineering",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vQUFHX19JSVk1UVdMUHY2YXVETkQzMUpYODFuaUdfaEYyOUFNQ0ZJNElwSUJSN1EtQkxxc3NZWHJaNzg5NjZoVm9PVkNKM3NwVE8wa1U0Y3lGOTJ3UzVRQXdXSTJvOFViSXlGNUEzUzVWcEhzeTZDQlhB?oc=5"
+   "src": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZnEtWlI4Wm95WjdVYlhRUEhKZEV1cFYwOW4zd0N4Mmx2ZXp5X2tLT2xlU1VqZ1dnRDFPV1hhSk1rVHFaMTBpNEtObzdOSkNEZm1BY0owcXpVNW1vcThOX0Vzd1pSVXZZZlkxVzNORTRxWXNGWW5TZ0sxRk9xeDNIcFlJbGM?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Nvidia building 1-trillion-parameter Nemotron 4 to rival open AI models, The Information reports",
+   "blurb": "",
+   "src": "reuters.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGVjNVRkSGR4T3Q4dTFIdW5HTURnMFhhTFV5X0MybkFJd25KUDc4Qkw4OF9LZ2FDRHFRUHIxUWlxVFgwTE9QX1VSaVVjZ0hPYktVam9JWFNEeDBjODFDZDgxbFdOQVpIbzRhOFZkWm9vb3Ryemk5NzVON2FiYi1va1gtNS1tRC1UMkhIS0x0eTd4S1ppRldfQk56cnBDUXZpanNLczFaZnFoRlpuZUdXcTB5X1FQdw?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "The 370-billion-dollar race: How integrated design can help humanoid manufacturers succeed in a rapidly growing market",
+   "blurb": "",
+   "src": "The Robot Report",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX0FZMHdVMEE0OVV5aVEtTDgwYVFlYjduZnlubHBnRHlwcXNhQkprS3BCNldNd0V1VUpyd3pod2UzZGhSOW9RT0NfYlNrQzg3d2N3NzNhemxTZnllSDk1N3FGZ2o0RmFydjgtMWlfUHJKbUZDdFhXdkl0dEpBWk5kS3RqQV9mZUh1a3NOeUYxZ3F1LUkxMVlnc1ZqTGFTeTZfOU9LZEt2blE2YW95eUxVTC1OOHFpOXZEMUtkX3M5TTdHSXZzdkJESFdGbVJlTk1scVZBcHFPLUlaRFJIdDFBUml6Zw?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "AI labs want to slow down risky model testing. It may be too late.",
+   "blurb": "",
+   "src": "Politico",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjBKTkdueFB5ajJyQm1ZSGxpdklyTHNUN05yUlR2RzdSMlAtYTZjRy1uMVMzakpwa1JONzRPOW0xRUtHQWlhbjlQT0xQcXFGa1BZNWRjMEtLYkxJSzQ2WFd1MURxQ2oxODZaRWRpMy05cjBnYUZmRTVveXJWZzdvWWV5c1l2SFZpcnpV?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Humanoid Robots Need 10x the Memory of a Self-Driving Car. Micron Is Positioned to Win",
+   "blurb": "",
+   "src": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWTRYaVZfOGJ3OGszbTJxNk1ZNURmeGhMbWk4R1ZPZEQ2Ui1ZcFZHSnY5allYNkVXQXRGNDctUlI4OWdEQl81YldmV25FRGhYTXo1bTdmZWgxSk9iNDllQVc5N05XdHlFcjA2TTJrT1NTWkI5QWtrSTdlUm96RkJVQ05Cdmt5UFpuMzJLSkRfTTBZck9qdk9VZ3ptcDRaTmtlNTNNQ0pLLWh3S1FhYWtEa1RGVGJOQTRDQkQwQzNQSjlXNGlodzNidg?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "NVIDIA and Local AI Community Fuel Open Source Models and Intelligent Agents",
+   "blurb": "",
+   "src": "NVIDIA Blog",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45UUttUUMyRTI3WHVUbF9oMlRKX0NIUHJ2WUFobm9Ta3NubmhVS0pmRjkxMzZILU0wWEFFa1JWTXVBYVhzTkhhS292U1hOWUFoUkRrOUJTTFY3RURHTkZjMWlyTVhlYjE1bHQ2M3ZDRzNlSWlpNDJPTUM1d0l0eFU?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Unitree’s IPO may be just the beginning of an investor frenzy over humanoid-robot stocks",
+   "blurb": "",
+   "src": "MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRW1fUmViU25MV2NPbVlqVkVYVjRTWDF1ZU5HeFVnZnhNSVhxSkxJNHd5N2NEMlcxM204Nm1WNXd4RUNIZzdqVlo5OF9QYkNBLVZBODctY2FkN1B2enFaWFRvaHRWVHZrY2UtaUxvVjE5OUp6OGhHbWxpaDk0Zi14LWZWVU1ER0RNM1JKMHZNVmRMZkhLOXBXaG96TFFHVGN0YWs0YWxOTmJMS3p2ck5VcFl0Mnk1NW5UM2NyUU00Y1kweXBlRnNRaXJ3?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "With a feel for physics, AI models simulate a wider range of real-world scenarios",
+   "blurb": "",
+   "src": "Tech Xplore",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yUHprM0c5bXdhOENvZkNFdkFNdExQRnNpNTVPM0NZMEZRSl9HcVFOOG1fTzdGNG1YTE1JU1RDWVYyRXFXdktTTjVnVHJoZXJSYlF3dV9jV0FRYlhiTDJkRGgyWER5dmc0OWFyWnBUUEdvMXRBSXBsMmFHZVQ?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Chinese Companies Are Winning The Humanoid Robot Sales Battle. Here’s Why That Doesn’t Matter Yet",
+   "blurb": "",
+   "src": "Forbes",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMnhtUzlGQi1ncmpBTG93R2N3UFVuOWpOamVKRUc1bXN4Wlc2S3g1YkxZc0drdlBFMjZCbmt5R1pZYUNxcGFQTWI0MTB5dWw5YTh3NFlnTk82XzZrbjVYalItdEQ3SGdkZWtBcGxadU1RUzV3ZWxtdExmLU1GamlVRlpiVFRGMnNOOE44V1lYTTBQeHJsZ21EaGhwOW5yb2lmMF9MVncwdWc3TVlBS2YwNjIweTRjeUpuVm1FOWozZVc3SjFBcWhRaTJ0YXQycmpSS0g4OHltTXJwbWVNaEZ4WV9R?oc=5"
   }
  ]
 }
