@@ -1,12 +1,12 @@
 {
- "updated": "2026-08-12T16:00:04.318Z",
+ "updated": "2026-08-12T21:49:20.418Z",
  "items": [
   {
    "cat": "ai",
-   "title": "Meta and Nvidia plant 'very firm flag' in open-weight AI race led by Chinese Labs",
+   "title": "NEWSLETTER: American AI model makers smell an opportunity",
    "blurb": "",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rbG55ODQ1MkFvUG1lN1VpX2RiZlFkYUJLenJBaURVamhSSi1jUVRvT0VRTVI5c2tJN2xMUlhjM3dzMFJZbGo4ZUpLM2ZkYTQ4UW5CRi1aMlpUTi01TUpIYWV5N1UwdzlTUGpOTkhkdTc2TjA3Q211OHNwcHNKRk3SAYQBQVVfeXFMTTNJdG5JRE9Ca044b2JZemp6NVZuNW5ORFo0SnFveEhYWHhOYjc3WWlLY2l6SXctS2dTRjdwRlBnbDV4Z3h1ajYxVDR3SHZ1dXdDMm4xc1RzNnhvTDBXNEx5bTEtdnRnVEd3cnNZc0hKV3otZFZGQ3p1MUZ4RmJNT3lXT0hh?oc=5"
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTjdFeGZSYlRfS0Z2ajQwNkNMQm1vUDE2SFJiRkF2NlNMTnVMRjdDaWlSOG9BTDZhWXZ5R3M3MENRbGpBaUFrRVptYmxEbmstQXBhdEVIYmhYQUJSQmRONzcxTG9MVlhmOFRxc0Y5QUdKMF9wRkZvaS10VUc4WFNuWjNPdlE3YVV5cjRoNnUtZ3VvSnJWd3BpVWl6X1BFMUptNzBTNDBYTGNCLXhFLUZ4YkVFMHpRNFE?oc=5"
   },
   {
    "cat": "robo",
@@ -17,6 +17,20 @@
   },
   {
    "cat": "ai",
+   "title": "Meta and Nvidia plant 'very firm flag' in open-weight AI race led by Chinese Labs",
+   "blurb": "",
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rbG55ODQ1MkFvUG1lN1VpX2RiZlFkYUJLenJBaURVamhSSi1jUVRvT0VRTVI5c2tJN2xMUlhjM3dzMFJZbGo4ZUpLM2ZkYTQ4UW5CRi1aMlpUTi01TUpIYWV5N1UwdzlTUGpOTkhkdTc2TjA3Q211OHNwcHNKRk3SAYQBQVVfeXFMTTNJdG5JRE9Ca044b2JZemp6NVZuNW5ORFo0SnFveEhYWHhOYjc3WWlLY2l6SXctS2dTRjdwRlBnbDV4Z3h1ajYxVDR3SHZ1dXdDMm4xc1RzNnhvTDBXNEx5bTEtdnRnVEd3cnNZc0hKV3otZFZGQ3p1MUZ4RmJNT3lXT0hh?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Humanoid and legged robots are ready for brownfield factories, but three technical gaps still stand in the way",
+   "blurb": "",
+   "src": "MarketScale",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNeFJTOWlvQnlaUjg0dDl1djFxR2JpXzI1ajFkeTR4aF9Bd3FSYjlzWWl2LVpHWFdfc2xvYjducmZxR1JoVXh2WVYzVS1Lc1gtYkJGc0JjUktuTUlYUTlMUnBLRS0zMkdlSHdnSUotazRXMUFIdWlIZ3dXUnhvRFI5aEZEN2FyUkh1aHNtcnpwencwNm5lQXJab19OOEdDY0RxLUx5MS1XVDR3X0dYcmE5OWY3THRXbk9VYTdhdUNOU2lfLVRFalBiVzBoTk5FX3JsaUpJdWduVlJmc0x3WHhwQ0xfSnlTb0M2dk1ZbXJjeWJ1MW9qbmZUNGpEN0dGalQyVFljYXdNMHQ?oc=5"
+  },
+  {
+   "cat": "ai",
    "title": "Google debuts SL2T, an AI model that’s designed to understand sign language",
    "blurb": "",
    "src": "SiliconANGLE",
@@ -24,10 +38,10 @@
   },
   {
    "cat": "robo",
-   "title": "Why Does the Battle to Deploy Embodied Robots Start in Warehouses?",
+   "title": "U.S. auto factories hope to boost productivity with humanoid robots",
    "blurb": "",
-   "src": "Gasgoo",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSDl6RUc2TmlfQm1qbEs1ZFUybHh0eUZSV0o3RWthMVA3NGlNNGFiUThHQlBqWHI2UEJSODNsTXJsRy1rekpzUm9DTXN3UTc3Y1RhREljYlBMSWgxaEZtLWpjLTRRUmNlT2hyREpocW5nN0hLY05GRkQxYk5kOWU5MVlFZHY0RVVZVHA4N2trZ2MxLWV2U3dFYTBDc0QtUFN5ZU1LVkl2eUw0NXdZeVBUSmp3aXVMbHBiMkZlZ01oTE9KUEZk?oc=5"
+   "src": "10/12 Industry Report",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFBSYzVxc0cwd1BnOG4tWUdmbVhfZno3TmFRUHlra2FVTzFGZl9remtlRU5aRlF5Vy1COGJoMURrREJyanZjR2htU2hlNEJWOGVQMzhJLWNRRUxiN25oUFF1aVFXd3p3TVZzYVRpSmN5bVRLMkZyRnd1SncyRDcybzFwU09iYzBCUEdWTTlCZmo2d2RGVlcxbXloNHdZWWtGclpkUU9YeDI5eTN1amM4elVJbw?oc=5"
   },
   {
    "cat": "ai",
@@ -38,45 +52,17 @@
   },
   {
    "cat": "robo",
-   "title": "97% of humanoid robots come from China: The crazy gap that worries the US",
+   "title": "FCC robot ban: Can you still purchase new products?",
    "blurb": "",
-   "src": "Ynetnews",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xd1ZCamd1YVRuOHhCT25nWm9ZWUZGVTZXQ1ZOdU1Ud21hRG9udUtYSDBjU2hvUGJfd2VRcFlpUUJZM3dQS19iYWRFMGk1Um1PMFNkendIVEliYVdlQWtRcUZ4ck9mVVE2WGNHTVFB?oc=5"
+   "src": "Mashable",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1keEtraE5qVi1TanpzZ2ZIbFRxM0gwTmRoNV9XV1lVWkV6NjRTRzdvaVAxUjdaTzM3V09rbTlQX3hoRmZzZmNvanpTYWhEUm9aZnFJUk1ZWVE2MXczS2NpbU1GbVR5TGJwY2xMOWxVVQ?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Opinion | A Democracy Cannot Run on an AI Model",
+   "title": "It May Be Time to Panic About AI",
    "blurb": "",
-   "src": "Common Dreams",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1heF9aa3ZzYWJ2bFo2YjdtUFo2cFFoVVpXVzMyWWpyX0puemNGQnFOSVF1TU9xeUdURE12aGJTYVBWQmFLLXVLQ19OX0k2MmF3dkY4NHlwSmF2TnBZblh5eXd1MEN4QQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "China leads humanoid robot market with 97% of global shipments",
-   "blurb": "",
-   "src": "TV BRICS",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUkJ3MVY0NE1qckhKYkZFNFZPUUdBSUJEMG5YY2YxZnpCMlhHU05XQXREVG5WdWNMLV9QNGdHbVZqZG93OTd4MVVkTHBzdTNhbG93SF9weUlFTnZjZFdTcExDWnJMb1A1b0hyWWktaFBaSzZDYUk2WjhxMHgyZHlVVVRNNmxNc2hHbEtaNkRBSnI0WjIz?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "How OneAdvanced deployed over 50 AI agents on UK-sovereign AWS",
-   "blurb": "",
-   "src": "Amazon Web Services (AWS)",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0Z4bS1VZTYzc1BhbnhqZFNIdkpiV19ZMW9vNnFPRnRTY0ZsbEFOMy1rcmhCQlFTbklPYTI0SUJBWlVMdVVPOC1hOHNtSnRCRnRHSlkxQ3A1bWNCMWptTWUzOVNHT2RObzRfSWZtX1hQWU9Hc0hIaWxONjJMem9wVVJibU5EQWRfQTJ0eG1OQTJpakFPTHFCeHRGb0N0QVRLYjlPN3pDWkRVWXFiMFE?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Robots That Walk and Talk Are Coming to Car Factories",
-   "blurb": "",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZnEtWlI4Wm95WjdVYlhRUEhKZEV1cFYwOW4zd0N4Mmx2ZXp5X2tLT2xlU1VqZ1dnRDFPV1hhSk1rVHFaMTBpNEtObzdOSkNEZm1BY0owcXpVNW1vcThOX0Vzd1pSVXZZZlkxVzNORTRxWXNGWW5TZ0sxRk9xeDNIcFlJbGM?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "2 Purdue AI research projects selected among the first Genesis Mission awards",
-   "blurb": "",
-   "src": "Purdue University",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdEM4bzhCaDF6QXI4WHVjMzFXSjZoSmMwRWxsUkdWcTVHZmtPOGpzSWQ1SVlqNVZtcG4zWVNteUZrMjRHbGZIbWxmZ04wWG1IQnRLSlJ2eWU0cTFJUzRCb05EWTBuOUt6QVB0d3c1YU9SRmd5UHlRalNzYzdWanFQZEFybEIwOWcyRGdHemhyMXBXelpJZllfRTZqSmJ5WEhFSkY5VTZJUWVicG5ld1hCV1l2Ni1iT2lI?oc=5"
+   "src": "The Atlantic",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KYzcxZG1NdTVITUVrWlFaeXpER2NqR28wMHk0ZlhnbUFQSEJRSVZhSXNpVVVJY05GTzdhRGRBWUNPSHZURV9aWnluMXl1M1liNXZYS2FnNm92M1cwN20zSVYycWlSSnJVOVpCQkctdk8wclRCeUZiYXg1RXRKUQ?oc=5"
   },
   {
    "cat": "robo",
@@ -84,6 +70,20 @@
    "blurb": "",
    "src": "CBS News",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXlSVDAzaHN5My1SLUpqQnpxcmdzUXZyU2Zia3M2eHZTM1VuY0hOOVRuWG9LRkkxTERQZ3ZMOE93WGtEVHc5NXk5azIxYTFuS2NCZ082SlpiVFAxNndySXBZcmJrTEFFTFVNOEx1aGQtazZqTnBwWEZSQXA2UDRuRXFMNFA2Ni1tMjBvcA?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Opinion | A Democracy Cannot Run on an AI Model",
+   "blurb": "",
+   "src": "commondreams.org",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1heF9aa3ZzYWJ2bFo2YjdtUFo2cFFoVVpXVzMyWWpyX0puemNGQnFOSVF1TU9xeUdURE12aGJTYVBWQmFLLXVLQ19OX0k2MmF3dkY4NHlwSmF2TnBZblh5eXd1MEN4QQ?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Humanoids learn complex movements using motion capture, animation",
+   "blurb": "",
+   "src": "interestingengineering.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcmJJRkczYTlNUDg0SWszWGhoQVBvejZlcVU5TVRRNWZvcmNoV0xHRFIyTzVMWGNXU09hMmlWNzhhVUhZYnlmUVRNbFlyUGhyTkFreTR2dS10eTFfenRwR2xGTmRPRHlsb2VJMVFRT0V3SGs4Vmp2X3FZMmZHUEVFaTRHdEQzVDJGRmtPcDRxSQ?oc=5"
   }
  ]
 }
