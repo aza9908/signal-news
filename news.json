@@ -1,26 +1,40 @@
 {
- "updated": "2026-08-12T10:08:02.278Z",
+ "updated": "2026-08-12T16:00:04.318Z",
  "items": [
   {
    "cat": "ai",
-   "title": "Factors that make radiologists less likely to be fooled by large language models",
+   "title": "Meta and Nvidia plant 'very firm flag' in open-weight AI race led by Chinese Labs",
    "blurb": "",
-   "src": "Radiology Business",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMS1xMDliX29MbGdBX1VjV2FuM09nQVJCai04a21LamdKNHVocUd5Y1RqSmpEdnNEYkJtZWVocE9SNTBZSUZVRmlvTFRWQlR5Q0hEeWVsSlEtUmJiRldKRkRybUNjWlFCWnVIbHNXbEJLZzlnYXR3R1E5ZjIzQXFBNU5iQzU3VlE2emVWUmJGdzg4NS15RG1ady1ZV0tJSGFfTGd5OWp2aEl1NHBuRHRUZjdPWEtLcXJBWFdPRVRyYTc5b3pZU2Z4TjR3?oc=5"
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rbG55ODQ1MkFvUG1lN1VpX2RiZlFkYUJLenJBaURVamhSSi1jUVRvT0VRTVI5c2tJN2xMUlhjM3dzMFJZbGo4ZUpLM2ZkYTQ4UW5CRi1aMlpUTi01TUpIYWV5N1UwdzlTUGpOTkhkdTc2TjA3Q211OHNwcHNKRk3SAYQBQVVfeXFMTTNJdG5JRE9Ca044b2JZemp6NVZuNW5ORFo0SnFveEhYWHhOYjc3WWlLY2l6SXctS2dTRjdwRlBnbDV4Z3h1ajYxVDR3SHZ1dXdDMm4xc1RzNnhvTDBXNEx5bTEtdnRnVEd3cnNZc0hKV3otZFZGQ3p1MUZ4RmJNT3lXT0hh?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Are humanoid robots ready to scrub your kitchen and take out the trash? Not quite.",
+   "title": "San Mateo County Could Be First to Regulate Humanoid Robots for Commercial Use",
    "blurb": "",
-   "src": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXlSVDAzaHN5My1SLUpqQnpxcmdzUXZyU2Zia3M2eHZTM1VuY0hOOVRuWG9LRkkxTERQZ3ZMOE93WGtEVHc5NXk5azIxYTFuS2NCZ082SlpiVFAxNndySXBZcmJrTEFFTFVNOEx1aGQtazZqTnBwWEZSQXA2UDRuRXFMNFA2Ni1tMjBvcA?oc=5"
+   "src": "KQED",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTmF6bEo5M0ppdnltakNQZW4td3dnYkJpMmFaTVZyVWVrVVJxVVdOLURSOVZuR3dfNWNFdEV4RGtXdWVCQWY4VkFXUlE5eFlISllNd3dTRGdldUpKWjdKRXNmRk1ObGo0c0hHTG1HaHVqdldhbjBncHUyWEI2dVhtSXdoVWFKZUN6RFF3d0lwZ090b29KUXZ6LUcyOEFQbno0T3RWSHBoNEVaU1pPUlBVX2RzVQ?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Meta rolls out new AI model with open weight feature",
+   "title": "Google debuts SL2T, an AI model that’s designed to understand sign language",
    "blurb": "",
-   "src": "NewsNation",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMG42YkdCUGZrNXZaT0E0N0NqM3lZWXFUQ05jbW04aDNEN1p1SVROSHMzRnR1UkxNaThtSzJxb2hiRGFjdjlwN1ltRWhoSGZGZ09iMHFrVko1Wm90aGM2cGNVOGlzaVZVRzNaMFRQSUItcVZaa3Y4Rl8zcWJ6cG9uN2VDdzdCRDlv0gGOAUFVX3lxTE9pZlhnNFNPazJ0NW1GOFZSSnp4ZkY4MzZ5UFpRTG5rdUg5cDRPNDhGS3J2MEZJdXFWTUVmZmV5NllhVm1LQzVrVEtUMzVPb0E4Qk83VEZGaTVrNkNzUkVOTWpwN0lfOHF4VUx5alRkbm44b2tzZ1dYOThObVh1X0tJTVYxSlV3WFVueG9nQWc?oc=5"
+   "src": "SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONG9uaTk1R3FiZU1YN0ZJdjdJczB2Yk9fZmgyZXBvNFhfU2x1ZU1XM09HUV9ORVZfMGlYSWlqUzZxQWRZSjkwSzZSeTViZFlxa2E5bUxsTHlwQkt3S3JzeWFwMDNMQkZnX0MyZXhDYzN2ZzhDZzFmekFwamE0Z2pvbHNobzFUWXFXZXpkek9QZ2pzWnpLS2pNZXpXdkZtV1pTa21LYWV5UQ?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Why Does the Battle to Deploy Embodied Robots Start in Warehouses?",
+   "blurb": "",
+   "src": "Gasgoo",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSDl6RUc2TmlfQm1qbEs1ZFUybHh0eUZSV0o3RWthMVA3NGlNNGFiUThHQlBqWHI2UEJSODNsTXJsRy1rekpzUm9DTXN3UTc3Y1RhREljYlBMSWgxaEZtLWpjLTRRUmNlT2hyREpocW5nN0hLY05GRkQxYk5kOWU5MVlFZHY0RVVZVHA4N2trZ2MxLWV2U3dFYTBDc0QtUFN5ZU1LVkl2eUw0NXdZeVBUSmp3aXVMbHBiMkZlZ01oTE9KUEZk?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Inside Meta’s push to put open superintelligent AI on your devices",
+   "blurb": "",
+   "src": "Los Angeles Times",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV0FITXNRd0VONHgzd3FsUWNyOURnSWNUR0hUaEUwa1FOMlFiTngzZ3p4VmdyR1hHcktsa1l4c21Cc3FzUnNyRWtucHBXWnQ3bGU2V3BOVHpNSUF5MVdGU19jQmtPX1lYR2RDT09pVHpNQVVfYjA4MWp6ajlUQWhvdU5ZbktZbE0xblRkSnc4OGE4WWREME4xeU9MQktkTDhk?oc=5"
   },
   {
    "cat": "robo",
@@ -31,10 +45,24 @@
   },
   {
    "cat": "ai",
-   "title": "Zuckerberg pushes ‘superintelligent’ AI for all as Meta drops open-source model",
+   "title": "Opinion | A Democracy Cannot Run on an AI Model",
    "blurb": "",
-   "src": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaUw3LUFMNWxsM1dJa05NejczbTN5SUtXb3lIT2p3bHczMmhHNDZzU2pXQVlSaVg2NUltbjdyTW95d0ZYWXVLNW93TWFXN1FFOVU3Q0xUMjhRLUdtUE5ZdkRiVndrblVNX2ROVlpGX1hON2JsRl9MbUZDdVl5SjJobXdXemlJRVFVcDJQdGNOa2tfMEJmSEtwMnJkTEhUUQ?oc=5"
+   "src": "Common Dreams",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1heF9aa3ZzYWJ2bFo2YjdtUFo2cFFoVVpXVzMyWWpyX0puemNGQnFOSVF1TU9xeUdURE12aGJTYVBWQmFLLXVLQ19OX0k2MmF3dkY4NHlwSmF2TnBZblh5eXd1MEN4QQ?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "China leads humanoid robot market with 97% of global shipments",
+   "blurb": "",
+   "src": "TV BRICS",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUkJ3MVY0NE1qckhKYkZFNFZPUUdBSUJEMG5YY2YxZnpCMlhHU05XQXREVG5WdWNMLV9QNGdHbVZqZG93OTd4MVVkTHBzdTNhbG93SF9weUlFTnZjZFdTcExDWnJMb1A1b0hyWWktaFBaSzZDYUk2WjhxMHgyZHlVVVRNNmxNc2hHbEtaNkRBSnI0WjIz?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "How OneAdvanced deployed over 50 AI agents on UK-sovereign AWS",
+   "blurb": "",
+   "src": "Amazon Web Services (AWS)",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0Z4bS1VZTYzc1BhbnhqZFNIdkpiV19ZMW9vNnFPRnRTY0ZsbEFOMy1rcmhCQlFTbklPYTI0SUJBWlVMdVVPOC1hOHNtSnRCRnRHSlkxQ3A1bWNCMWptTWUzOVNHT2RObzRfSWZtX1hQWU9Hc0hIaWxONjJMem9wVVJibU5EQWRfQTJ0eG1OQTJpakFPTHFCeHRGb0N0QVRLYjlPN3pDWkRVWXFiMFE?oc=5"
   },
   {
    "cat": "robo",
@@ -45,45 +73,17 @@
   },
   {
    "cat": "ai",
-   "title": "Artificial intelligence: Why firms are struggling to set prices",
+   "title": "2 Purdue AI research projects selected among the first Genesis Mission awards",
    "blurb": "",
-   "src": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tQzBPOW4tVDhjVUJpSmxEQVdJcHVnMlVHODVZRXpnckFpMmdyNXdCNHR3ZW5VWXJlOS1hMVpqQTluTzc5bXo2c2hNMlB5QS03WWRGbm5mOVFJUQ?oc=5"
+   "src": "Purdue University",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdEM4bzhCaDF6QXI4WHVjMzFXSjZoSmMwRWxsUkdWcTVHZmtPOGpzSWQ1SVlqNVZtcG4zWVNteUZrMjRHbGZIbWxmZ04wWG1IQnRLSlJ2eWU0cTFJUzRCb05EWTBuOUt6QVB0d3c1YU9SRmd5UHlRalNzYzdWanFQZEFybEIwOWcyRGdHemhyMXBXelpJZllfRTZqSmJ5WEhFSkY5VTZJUWVicG5ld1hCV1l2Ni1iT2lI?oc=5"
   },
   {
    "cat": "robo",
-   "title": "San Mateo County may require permit for businesses using humanoid robots",
+   "title": "Are humanoid robots ready to scrub your kitchen and take out the trash? Not quite.",
    "blurb": "",
-   "src": "NBC Bay Area",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQXdyS2dUbGlMRFRrejMzMEZBWlFvcEtvUUt6TGNnLVpBeWlZTFdreGVEWWw0azNGSEFnY1BHTUF0cVBoV3B1R3REYnJ3MHE0dWszZTludEktMnJyQWRuNHUxaXd4ZHhOWUJRek44enJTWGxlMlV6UUhlLW92aHRzWi14MXBtNEpmenJFb0tn0gGWAUFVX3lxTFBPYUlOYXdnQWx5SmVoXzlCbFFMTFFxclpDX0Z4UmFrd1E5SEpveWZheFNCeGpaSzRaaXB5c21mSWNQeTJZOTlsYmI1Z0RZZ3g3eTlGLWxmb3duMDhlRzE0djA2cE9OT2xMWjFEXzFNNFZrTVZqOUo3ZVBrbGtYbWdMbzNSelpnV0NRV1BsVEpPcUZ5bWliQQ?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Nvidia building 1-trillion-parameter Nemotron 4 to rival open AI models, The Information reports",
-   "blurb": "",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGVjNVRkSGR4T3Q4dTFIdW5HTURnMFhhTFV5X0MybkFJd25KUDc4Qkw4OF9LZ2FDRHFRUHIxUWlxVFgwTE9QX1VSaVVjZ0hPYktVam9JWFNEeDBjODFDZDgxbFdOQVpIbzRhOFZkWm9vb3Ryemk5NzVON2FiYi1va1gtNS1tRC1UMkhIS0x0eTd4S1ppRldfQk56cnBDUXZpanNLczFaZnFoRlpuZUdXcTB5X1FQdw?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Chinese Companies Are Winning The Humanoid Robot Sales Battle. Here’s Why That Doesn’t Matter Yet",
-   "blurb": "",
-   "src": "Forbes",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMnhtUzlGQi1ncmpBTG93R2N3UFVuOWpOamVKRUc1bXN4Wlc2S3g1YkxZc0drdlBFMjZCbmt5R1pZYUNxcGFQTWI0MTB5dWw5YTh3NFlnTk82XzZrbjVYalItdEQ3SGdkZWtBcGxadU1RUzV3ZWxtdExmLU1GamlVRlpiVFRGMnNOOE44V1lYTTBQeHJsZ21EaGhwOW5yb2lmMF9MVncwdWc3TVlBS2YwNjIweTRjeUpuVm1FOWozZVc3SjFBcWhRaTJ0YXQycmpSS0g4OHltTXJwbWVNaEZ4WV9R?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "AI & Tech Brief: AI viruses",
-   "blurb": "",
-   "src": "The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXhlendLMDlRMXRPWEhPMVJOeW4xZnNrTnNjemJjbjQybDZsZTVLTy14RE1GT1hQT1hIOFQ3WlFWU2Vkb0o4MVVDNjVHUzlWWHB5RmlJLVJCUmVhM25xaTJzWUtYTG12bm8wVEpMWXRJVWVxRnhkOHpzc191N2hjQjJDT1M1LWM4THh6TU9ablpBZDc2cHBxNDZidHdkZw?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "The 370-billion-dollar race: How integrated design can help humanoid manufacturers succeed in a rapidly growing market",
-   "blurb": "",
-   "src": "The Robot Report",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX0FZMHdVMEE0OVV5aVEtTDgwYVFlYjduZnlubHBnRHlwcXNhQkprS3BCNldNd0V1VUpyd3pod2UzZGhSOW9RT0NfYlNrQzg3d2N3NzNhemxTZnllSDk1N3FGZ2o0RmFydjgtMWlfUHJKbUZDdFhXdkl0dEpBWk5kS3RqQV9mZUh1a3NOeUYxZ3F1LUkxMVlnc1ZqTGFTeTZfOU9LZEt2blE2YW95eUxVTC1OOHFpOXZEMUtkX3M5TTdHSXZzdkJESFdGbVJlTk1scVZBcHFPLUlaRFJIdDFBUml6Zw?oc=5"
+   "src": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXlSVDAzaHN5My1SLUpqQnpxcmdzUXZyU2Zia3M2eHZTM1VuY0hOOVRuWG9LRkkxTERQZ3ZMOE93WGtEVHc5NXk5azIxYTFuS2NCZ082SlpiVFAxNndySXBZcmJrTEFFTFVNOEx1aGQtazZqTnBwWEZSQXA2UDRuRXFMNFA2Ni1tMjBvcA?oc=5"
   }
  ]
 }
