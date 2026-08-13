@@ -1,5 +1,5 @@
 {
- "updated": "2026-08-13T04:52:51.830Z",
+ "updated": "2026-08-13T10:09:38.469Z",
  "items": [
   {
    "cat": "ai",
@@ -10,17 +10,31 @@
   },
   {
    "cat": "robo",
-   "title": "San Mateo County Could Be First to Regulate Humanoid Robots for Commercial Use",
+   "title": "America Wants to Make Its Own Humanoid Robots. That Won’t Be Easy.",
    "blurb": "",
-   "src": "KQED",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTmF6bEo5M0ppdnltakNQZW4td3dnYkJpMmFaTVZyVWVrVVJxVVdOLURSOVZuR3dfNWNFdEV4RGtXdWVCQWY4VkFXUlE5eFlISllNd3dTRGdldUpKWjdKRXNmRk1ObGo0c0hHTG1HaHVqdldhbjBncHUyWEI2dVhtSXdoVWFKZUN6RFF3d0lwZ090b29KUXZ6LUcyOEFQbno0T3RWSHBoNEVaU1pPUlBVX2RzVQ?oc=5"
+   "src": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BMWs1b2kzUklBS0RLWFFyQ0JsTUtCdFVQOVd3V1RaQ3E2c2tnaTJrQzJVRUlGQjUwZWVWaXF6cVlmV0NFMy1PdVNvMHZ2QW52VVk4cEJwXzBrcEdFdk1URnJrMmU2ZzRLVXVQeWY0UkxiSU5VM1JkaF9aZHI?oc=5"
   },
   {
    "cat": "ai",
    "title": "NEWSLETTER: American AI model makers smell an opportunity",
    "blurb": "",
-   "src": "Reuters",
+   "src": "reuters.com",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTjdFeGZSYlRfS0Z2ajQwNkNMQm1vUDE2SFJiRkF2NlNMTnVMRjdDaWlSOG9BTDZhWXZ5R3M3MENRbGpBaUFrRVptYmxEbmstQXBhdEVIYmhYQUJSQmRONzcxTG9MVlhmOFRxc0Y5QUdKMF9wRkZvaS10VUc4WFNuWjNPdlE3YVV5cjRoNnUtZ3VvSnJWd3BpVWl6X1BFMUptNzBTNDBYTGNCLXhFLUZ4YkVFMHpRNFE?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "San Mateo County Could Be First to Regulate Humanoid Robots for Commercial Use",
+   "blurb": "",
+   "src": "kqed.org",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTmF6bEo5M0ppdnltakNQZW4td3dnYkJpMmFaTVZyVWVrVVJxVVdOLURSOVZuR3dfNWNFdEV4RGtXdWVCQWY4VkFXUlE5eFlISllNd3dTRGdldUpKWjdKRXNmRk1ObGo0c0hHTG1HaHVqdldhbjBncHUyWEI2dVhtSXdoVWFKZUN6RFF3d0lwZ090b29KUXZ6LUcyOEFQbno0T3RWSHBoNEVaU1pPUlBVX2RzVQ?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "DeepSeek’s flagship AI model update underwhelms – except in cybersecurity",
+   "blurb": "",
+   "src": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1hCb3pST191TjItOVFxZi1vMzhfMm9QZjEyQ2VfbGk0NzhjRWdhT2pub3p5bmM1VDdwZ1ZQYXVMSk9Kc0tZUHlGcnFhSE1ZVmdRclRwM0hITHFGbkFnZUgxMUVoTjVoWTEyTnhHRmc2TUpMc2RGRU9DYTRSZ1FWdVVEczhsY2tpcThUSHNsckZyeVhZQnNMSFcyaGUzMU9PMWhQN28wMkFTRXRFYzdmMWhwck5vX2dWdnQ0N1N0c0VyY00z0gHEAUFVX3lxTFA5SGNMa2U2SzhpUFF3WU5rZmhFNjZHMFJfTUNIT2wzWlhzMVNGNTRralpYVWV0bzVZUnFXZW1Gbm1NYlZaWjZ1YW94UHgwd3hxQmFGWjZ4NndscC1KVjJkaFJnZjNiLU9SeW9yRUFhQzAzamZkQkR6UXVKcWxYSzFVb1RtTGd2NE1CWjROVkpiR0JmNkk4aTVnZ1hEMS1YUllCcHlzUnNfeUZqWjdIblRSU3dxcGNuZExfdmIwdzlRRW9JMEs?oc=5"
   },
   {
    "cat": "robo",
@@ -31,45 +45,31 @@
   },
   {
    "cat": "ai",
+   "title": "Russian Businesses Turn to Chinese AI Models as Demand Surges",
+   "blurb": "",
+   "src": "The Moscow Times",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVzU1cmJsUTZkZFp4QXBxeVhYZW9DZjktNHBvRGN5REhLWTBNMlFtMGNJcUFIN1hERm9VWExzeF8yZXVHd3ZKekYwSElmREQ0ME02OVNzVjR0cjVyMkdpVHM3MHJoRFNTV2k4UEVrX2N3YjgzTzloUVpBRmdCNzhmMWdacmxlSVdUd2FUM3otSXU0eFRCalo5ZF9nTGREOHd1c2lhMUZoR1lhcXlVLUFF?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Honda’s new ‘Avatar’ humanoid robot suggests the spirit of ASIMO is very much alive",
+   "blurb": "",
+   "src": "Robotics & Automation News",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkJCSWNfa1BFZW5uWEdBbjh2VmJmVllseVFXX3R4a0Nna0l5bDFvRVBMQ09FcVVwTl85WmhBZUdIaDdBWnY4RFhnZG1tOHRCSUZEakQ3elgwVjdkSW04ZWh1bXB6VTVoeVNSSFk4SnpudWljOEJEMEZZM1BYeWlQSDV6RHhURzMyeWtTQUF4ZmFqWWt5U0pxZnVBSmxMV0RaLWZFZ2p0aDVqbFdGbkpTRVpmWEUycXNRem8tamJpWk1sUnlPSklVSGlNeno3NWtqMjVN?oc=5"
+  },
+  {
+   "cat": "ai",
    "title": "'Inner Thoughts' of Every Major AI Model Exposed in Massive Exploit",
    "blurb": "",
    "src": "Decrypt",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVHk0ZC1ZdE55RWlxbEtYRzI2Si1NaF9XWGdUaXlJVGM3RGRBdnpETzVVYVIwaGpDZkNjSENPOFdXZ0J6VUFxQWh2WUpQV3JTNEpVd0RycnlkbHZxU1hVbjVpaEZreUJuV0JlWjRBaXRBLTZ2VW95dzN3R1J0QklVSGZ0ONIBiwFBVV95cUxNS2JLTU1zbTdNb0RKLWlhY3UtWVIyNXJiTzhuakF6ZDVkSG9PcTQ3dkFiRlRPd1E3N2RJTVQ4dHBVcGFPR2ctX2JjTG03WXhJT3ZlbmpYZE51eVVRREs0TDd6V3lrYXpoS0Q5eElReEQwREdMY1p0OHRqRHprenJsNTZwYW5IOHcyeHlV?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVHk0ZC1ZdE55RWlxbEtYRzI2Si1NaF9XWGdUaXlJVGM3RGRBdnpETzVVYVIwaGpDZkNjSENPOFdXZ0J6VUFxQWh2WUpQV3JTNEpVd0RycnlkbHZxU1hVbjVpaEZreUJuV0JlWjRBaXRBLTZ2VW95dzN3R1J0QklVSGZ0OA?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Seeds | Westlake University's First Robotics Commercialization, Secures 500 Million Yuan in Six Months",
+   "title": "Explainer: What is Unitree and why are China’s humanoid robot makers racing to list?",
    "blurb": "",
-   "src": "autonews.gasgoo.com",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeW1kQ0FGTTlrS2p6ODRDYWdOWkFaeTUyOU8tbEstZEJqRXpyM1lIMkEyblU5SkkwNHVNRFlUQ01pYUwyWEI3LWhOZmJBUUtOOEFrWmpZc2l2dnhQSElBaUdVZV9zRFJQdXdYM3pCN2hpdFFBbGZBUC1CTTNpTmF3bHo5YWtfZU9tNkxBS2NQc1lFT0hLcVZuVnI2QzhOVFlEeGRZQnRsTThrblVpc3dYTTVZRlQzQ0JfeEk2b1k3dGRPUnlrdG41R0xQZ0lhUjhxQVNMWTUzTDBXaERvV2hlMkpTUlE1NnBiUFUtR3RhOEswZw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Meta and Nvidia plant 'very firm flag' in open-weight AI race led by Chinese Labs",
-   "blurb": "",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rbG55ODQ1MkFvUG1lN1VpX2RiZlFkYUJLenJBaURVamhSSi1jUVRvT0VRTVI5c2tJN2xMUlhjM3dzMFJZbGo4ZUpLM2ZkYTQ4UW5CRi1aMlpUTi01TUpIYWV5N1UwdzlTUGpOTkhkdTc2TjA3Q211OHNwcHNKRk3SAYQBQVVfeXFMTTNJdG5JRE9Ca044b2JZemp6NVZuNW5ORFo0SnFveEhYWHhOYjc3WWlLY2l6SXctS2dTRjdwRlBnbDV4Z3h1ajYxVDR3SHZ1dXdDMm4xc1RzNnhvTDBXNEx5bTEtdnRnVEd3cnNZc0hKV3otZFZGQ3p1MUZ4RmJNT3lXT0hh?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Humanoid and legged robots are ready for brownfield factories, but three technical gaps still stand in the way",
-   "blurb": "",
-   "src": "MarketScale",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNeFJTOWlvQnlaUjg0dDl1djFxR2JpXzI1ajFkeTR4aF9Bd3FSYjlzWWl2LVpHWFdfc2xvYjducmZxR1JoVXh2WVYzVS1Lc1gtYkJGc0JjUktuTUlYUTlMUnBLRS0zMkdlSHdnSUotazRXMUFIdWlIZ3dXUnhvRFI5aEZEN2FyUkh1aHNtcnpwencwNm5lQXJab19OOEdDY0RxLUx5MS1XVDR3X0dYcmE5OWY3THRXbk9VYTdhdUNOU2lfLVRFalBiVzBoTk5FX3JsaUpJdWduVlJmc0x3WHhwQ0xfSnlTb0M2dk1ZbXJjeWJ1MW9qbmZUNGpEN0dGalQyVFljYXdNMHQ?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Introducing Grok 4.6",
-   "blurb": "",
-   "src": "X.ai",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE4zcG91Z21nQjM5X2JqWDBlVkdjRndCXzkxbnFWYmVua0dDTWxkQWZCMzNyajY0YWNUWGhjcmo5UQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "FCC robot ban: Can you still purchase new products?",
-   "blurb": "",
-   "src": "Mashable",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1keEtraE5qVi1TanpzZ2ZIbFRxM0gwTmRoNV9XV1lVWkV6NjRTRzdvaVAxUjdaTzM3V09rbTlQX3hoRmZzZmNvanpTYWhEUm9aZnFJUk1ZWVE2MXczS2NpbU1GbVR5TGJwY2xMOWxVVQ?oc=5"
+   "src": "reuters.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWjB2dzNKb3VmRVFmUlhoXzMyTFBwQ2p0V3JhX3N0TWV2Mkcza2pfR09rNUdYQXJzX25MV3V6eXJBdXdqdjVXMnJPQldxRFp5M0ZUNVVrSWVhODB4SF9BdXVXNVUzTVJWYnFqS2F4bWV5VW1zdlZxMGFzUGwtbEh4Y0VULWVxTE9mUVRXa3huQ1ZnNGVxYndWbWVhcDJ4OWI5bXJxWUg5emIyYU9mUlVEQzJjNXA1S0FaNFhF?oc=5"
   },
   {
    "cat": "ai",
@@ -80,10 +80,10 @@
   },
   {
    "cat": "robo",
-   "title": "Humanoids learn complex movements using motion capture, animation",
+   "title": "Hyundai Motor tightens grip on parts suppliers to scale up its humanoid robot supply chain",
    "blurb": "",
-   "src": "Interesting Engineering",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcmJJRkczYTlNUDg0SWszWGhoQVBvejZlcVU5TVRRNWZvcmNoV0xHRFIyTzVMWGNXU09hMmlWNzhhVUhZYnlmUVRNbFlyUGhyTkFreTR2dS10eTFfenRwR2xGTmRPRHlsb2VJMVFRT0V3SGs4Vmp2X3FZMmZHUEVFaTRHdEQzVDJGRmtPcDRxSQ?oc=5"
+   "src": "KED Global",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvOXJKX1E5cllya1k5OG93ZWRZT2dvM1BOUU1ET05qUmdTRW1RY0V1MFNCbzNfOXFia18xSWZMdG1ZdmVDSXF3RVJqVV9xRV9EWFRPR1ZuX3czZmRPU3o4cm9ZVkNoNW9CWUFnT1JyNkM?oc=5"
   }
  ]
 }
