@@ -1,6 +1,20 @@
 {
- "updated": "2026-08-12T21:49:20.418Z",
+ "updated": "2026-08-13T04:52:51.830Z",
  "items": [
+  {
+   "cat": "ai",
+   "title": "Meta Releases ‘Muse Glimmer,’ a Powerful AI Model Designed for Local PCs",
+   "blurb": "",
+   "src": "fox10tv.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmpfZllIYmphUnR4TDZ3WkpENkFOR1ZYQjAzRVhiOTJPY3Jmd3B6dmdNbHQ0dkZESEY3VFRiemJzOFluaFFPaDdIMTRIMzJsMExuNGtTUU1fTjZFRHFLZ0JhTmpVdGRkV08yNU1FbzZhdGZaTWRxNWdBc0JVYUd1azZIZE5mLTVXUTliZkVLaUxaVkpWeE9jRk5ETklhQWRn0gG0AUFVX3lxTE5MUlVJZjkyQzZMdll6N3dBeFIzRlhaY1JXQkEtMTBHMlBKMTF3SUJuLXFWUjV2Y1R5RDJoWXViblVyc1R4UjU5VFlDXzl1cWRhaWRtdE9OS2xTc3FtRnJBczA0U0tSOVVUVDNJSlZmYWQwVFdNSHhmT1ZSN0o0cVktbF8yOVZFVlVsaVZFU1hMWE9JWDRNMlkwVTFCLUktZXR3b3F3SGNPdlpZZHNLeldiYy1uQQ?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "San Mateo County Could Be First to Regulate Humanoid Robots for Commercial Use",
+   "blurb": "",
+   "src": "KQED",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTmF6bEo5M0ppdnltakNQZW4td3dnYkJpMmFaTVZyVWVrVVJxVVdOLURSOVZuR3dfNWNFdEV4RGtXdWVCQWY4VkFXUlE5eFlISllNd3dTRGdldUpKWjdKRXNmRk1ObGo0c0hHTG1HaHVqdldhbjBncHUyWEI2dVhtSXdoVWFKZUN6RFF3d0lwZ090b29KUXZ6LUcyOEFQbno0T3RWSHBoNEVaU1pPUlBVX2RzVQ?oc=5"
+  },
   {
    "cat": "ai",
    "title": "NEWSLETTER: American AI model makers smell an opportunity",
@@ -10,10 +24,24 @@
   },
   {
    "cat": "robo",
-   "title": "San Mateo County Could Be First to Regulate Humanoid Robots for Commercial Use",
+   "title": "Are humanoid robots ready to scrub your kitchen and take out the trash? Not quite.",
    "blurb": "",
-   "src": "KQED",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTmF6bEo5M0ppdnltakNQZW4td3dnYkJpMmFaTVZyVWVrVVJxVVdOLURSOVZuR3dfNWNFdEV4RGtXdWVCQWY4VkFXUlE5eFlISllNd3dTRGdldUpKWjdKRXNmRk1ObGo0c0hHTG1HaHVqdldhbjBncHUyWEI2dVhtSXdoVWFKZUN6RFF3d0lwZ090b29KUXZ6LUcyOEFQbno0T3RWSHBoNEVaU1pPUlBVX2RzVQ?oc=5"
+   "src": "CBS News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXlSVDAzaHN5My1SLUpqQnpxcmdzUXZyU2Zia3M2eHZTM1VuY0hOOVRuWG9LRkkxTERQZ3ZMOE93WGtEVHc5NXk5azIxYTFuS2NCZ082SlpiVFAxNndySXBZcmJrTEFFTFVNOEx1aGQtazZqTnBwWEZSQXA2UDRuRXFMNFA2Ni1tMjBvcA?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "'Inner Thoughts' of Every Major AI Model Exposed in Massive Exploit",
+   "blurb": "",
+   "src": "Decrypt",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVHk0ZC1ZdE55RWlxbEtYRzI2Si1NaF9XWGdUaXlJVGM3RGRBdnpETzVVYVIwaGpDZkNjSENPOFdXZ0J6VUFxQWh2WUpQV3JTNEpVd0RycnlkbHZxU1hVbjVpaEZreUJuV0JlWjRBaXRBLTZ2VW95dzN3R1J0QklVSGZ0ONIBiwFBVV95cUxNS2JLTU1zbTdNb0RKLWlhY3UtWVIyNXJiTzhuakF6ZDVkSG9PcTQ3dkFiRlRPd1E3N2RJTVQ4dHBVcGFPR2ctX2JjTG03WXhJT3ZlbmpYZE51eVVRREs0TDd6V3lrYXpoS0Q5eElReEQwREdMY1p0OHRqRHprenJsNTZwYW5IOHcyeHlV?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Seeds | Westlake University's First Robotics Commercialization, Secures 500 Million Yuan in Six Months",
+   "blurb": "",
+   "src": "autonews.gasgoo.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeW1kQ0FGTTlrS2p6ODRDYWdOWkFaeTUyOU8tbEstZEJqRXpyM1lIMkEyblU5SkkwNHVNRFlUQ01pYUwyWEI3LWhOZmJBUUtOOEFrWmpZc2l2dnhQSElBaUdVZV9zRFJQdXdYM3pCN2hpdFFBbGZBUC1CTTNpTmF3bHo5YWtfZU9tNkxBS2NQc1lFT0hLcVZuVnI2QzhOVFlEeGRZQnRsTThrblVpc3dYTTVZRlQzQ0JfeEk2b1k3dGRPUnlrdG41R0xQZ0lhUjhxQVNMWTUzTDBXaERvV2hlMkpTUlE1NnBiUFUtR3RhOEswZw?oc=5"
   },
   {
    "cat": "ai",
@@ -31,24 +59,10 @@
   },
   {
    "cat": "ai",
-   "title": "Google debuts SL2T, an AI model that’s designed to understand sign language",
+   "title": "Introducing Grok 4.6",
    "blurb": "",
-   "src": "SiliconANGLE",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONG9uaTk1R3FiZU1YN0ZJdjdJczB2Yk9fZmgyZXBvNFhfU2x1ZU1XM09HUV9ORVZfMGlYSWlqUzZxQWRZSjkwSzZSeTViZFlxa2E5bUxsTHlwQkt3S3JzeWFwMDNMQkZnX0MyZXhDYzN2ZzhDZzFmekFwamE0Z2pvbHNobzFUWXFXZXpkek9QZ2pzWnpLS2pNZXpXdkZtV1pTa21LYWV5UQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "U.S. auto factories hope to boost productivity with humanoid robots",
-   "blurb": "",
-   "src": "10/12 Industry Report",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFBSYzVxc0cwd1BnOG4tWUdmbVhfZno3TmFRUHlra2FVTzFGZl9remtlRU5aRlF5Vy1COGJoMURrREJyanZjR2htU2hlNEJWOGVQMzhJLWNRRUxiN25oUFF1aVFXd3p3TVZzYVRpSmN5bVRLMkZyRnd1SncyRDcybzFwU09iYzBCUEdWTTlCZmo2d2RGVlcxbXloNHdZWWtGclpkUU9YeDI5eTN1amM4elVJbw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Inside Meta’s push to put open superintelligent AI on your devices",
-   "blurb": "",
-   "src": "Los Angeles Times",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV0FITXNRd0VONHgzd3FsUWNyOURnSWNUR0hUaEUwa1FOMlFiTngzZ3p4VmdyR1hHcktsa1l4c21Cc3FzUnNyRWtucHBXWnQ3bGU2V3BOVHpNSUF5MVdGU19jQmtPX1lYR2RDT09pVHpNQVVfYjA4MWp6ajlUQWhvdU5ZbktZbE0xblRkSnc4OGE4WWREME4xeU9MQktkTDhk?oc=5"
+   "src": "X.ai",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE4zcG91Z21nQjM5X2JqWDBlVkdjRndCXzkxbnFWYmVua0dDTWxkQWZCMzNyajY0YWNUWGhjcmo5UQ?oc=5"
   },
   {
    "cat": "robo",
@@ -59,30 +73,16 @@
   },
   {
    "cat": "ai",
-   "title": "It May Be Time to Panic About AI",
+   "title": "Companies Want to Own Their AI, Not Rent It",
    "blurb": "",
-   "src": "The Atlantic",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KYzcxZG1NdTVITUVrWlFaeXpER2NqR28wMHk0ZlhnbUFQSEJRSVZhSXNpVVVJY05GTzdhRGRBWUNPSHZURV9aWnluMXl1M1liNXZYS2FnNm92M1cwN20zSVYycWlSSnJVOVpCQkctdk8wclRCeUZiYXg1RXRKUQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Are humanoid robots ready to scrub your kitchen and take out the trash? Not quite.",
-   "blurb": "",
-   "src": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXlSVDAzaHN5My1SLUpqQnpxcmdzUXZyU2Zia3M2eHZTM1VuY0hOOVRuWG9LRkkxTERQZ3ZMOE93WGtEVHc5NXk5azIxYTFuS2NCZ082SlpiVFAxNndySXBZcmJrTEFFTFVNOEx1aGQtazZqTnBwWEZSQXA2UDRuRXFMNFA2Ni1tMjBvcA?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Opinion | A Democracy Cannot Run on an AI Model",
-   "blurb": "",
-   "src": "commondreams.org",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1heF9aa3ZzYWJ2bFo2YjdtUFo2cFFoVVpXVzMyWWpyX0puemNGQnFOSVF1TU9xeUdURE12aGJTYVBWQmFLLXVLQ19OX0k2MmF3dkY4NHlwSmF2TnBZblh5eXd1MEN4QQ?oc=5"
+   "src": "PYMNTS.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWhWM2h3ZnpKOWRaaDFHSDVpdHdpMm9lZ0xPWmZNVjlFTFdQbC1oc3hXQlMwdFlxNTFULTBKTnBFQlM3Wlp5Zjk3TkxsNW5jTkZFem1wQjBWM25UVWI3ZGVXSU9IaTNYOE1IOUtQN3k3eFpRZU1qLVVUYXh2OGt2b2gtSkpGVm1MT0o4bXY5YXlLV000WGx1TnRaSHp2QmkydEE?oc=5"
   },
   {
    "cat": "robo",
    "title": "Humanoids learn complex movements using motion capture, animation",
    "blurb": "",
-   "src": "interestingengineering.com",
+   "src": "Interesting Engineering",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcmJJRkczYTlNUDg0SWszWGhoQVBvejZlcVU5TVRRNWZvcmNoV0xHRFIyTzVMWGNXU09hMmlWNzhhVUhZYnlmUVRNbFlyUGhyTkFreTR2dS10eTFfenRwR2xGTmRPRHlsb2VJMVFRT0V3SGs4Vmp2X3FZMmZHUEVFaTRHdEQzVDJGRmtPcDRxSQ?oc=5"
   }
  ]
