@@ -1,11 +1,25 @@
 {
- "updated": "2026-08-13T21:49:12.573Z",
+ "updated": "2026-08-14T04:49:52.259Z",
  "items": [
+  {
+   "cat": "ai",
+   "title": "DeepSeek Lifts AI Model Prices Fourfold",
+   "blurb": "",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd0hZUGVrZmdGTmVpTkVseXpHNzFmZ1cxaUdrT0I0Q1ZVYjFlVnZPdDFUZkV4RWdjMEpoUGxyQ0xEeHJ2VWVKZ0ZLZHc4bURlcEJyVWpUaWZXT0xqR3ljTmZXLXJjZ3FDaHFmRkVkanF1MHhRTlU3dTRtLWxJbDBFVTVB?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "China built robots that can do backflips – but can they make money?",
+   "blurb": "",
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHowNUFfdlRvSktyMXpFaFVpS2pCUUpQZVp1N2QtejViZHJXMUJOSTc4Y2lxU2tSVWVkZUtpZ2RtZkt1TTZSWHNDNmg0bW9tQ3I1dGJiWkZBeUh6SklvckZvYWNqQm02VGlEM2JRaWMwVTkzVnlDa1NObnhLQ2xzdzVQcTh5ZGlVSzVfc9IBkgFBVV95cUxQb3NXTHJETk9mcWVwaTQ5aHBhX3RqVEplTzB4dWtfV2JTdzV6LUpkcFBaYjdXWkhrLW5XSnJjeE1aSUhwT2tnNGVNNXNfZ0ZvaTdYaXFXcGFVeFRlZVB5ZzN2bDA1dTM2NkJxaWpkdkM1bXlLM0FMWjFhVW9ZbS03TVNNejlIanNvalZHemNBdEhOdw?oc=5"
+  },
   {
    "cat": "ai",
    "title": "CHAI creates work group to counter frontier AI model cybersecurity risks",
    "blurb": "",
-   "src": "healthcaredive.com",
+   "src": "Healthcare Dive",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObVNwWHNrM0lHZUFuNHFQZWYtYy1aVC1BUlY1N2pPVlV2c3ljanJBNTY0R1N1RXoyRWRacFoyT0h1TF9yWnBTMXpoM24xa2NaaWV2YXdFbS14UzMzWUxLcXp0dkZWcHpYeTQ1dFVRRXMwZWR1LW81cEpfMmsxenZWRlVfMldTUVdINUhVUWhOVk9XbnpPYmZrRFFpOXZkMDhwZWRsa3Q0X3FQVEQwRy0wTDlBallfM3M?oc=5"
   },
   {
@@ -17,10 +31,10 @@
   },
   {
    "cat": "ai",
-   "title": "Scientists build up CREDIT for AI research",
+   "title": "EXCLUSIVE: Apple trains its own AI model for China market with Alibaba's support, sources say",
    "blurb": "",
-   "src": "University Corporation for Atmospheric Research (UCAR)",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uVl94VW5CUy1EOHdWQ3FtdXVXN05paEhlaV81UUZjbzIyYkFWQVZMREFKX0kzNkM0SmpEN0hkVUxIR1FiQkwzYkh4X28yUzF6ZkUyeldIZUtjbnJjdkwwSmphTUVldWs4Vzd6V3pPNlZ6Zw?oc=5"
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVDU1cndzcnNhVERISGg5M3psalAyTEVrR2JKSEExUTVoV0JkSjJZZVRIOW40N1lweld1bXEzYWRrNEZxb2w2YzctanRaNnRnckRJLWRINnlpVnlnbXZvSUxBRFN6QUNvb01UMXhXVmp3MDNDTnN2TGZveTdlam9Gem93RFFaZVFSazRzWUpmZXI0VlV3VU56cjZPUUNXQk9GTzFTdkpzMTdvRnF6RUllb1NMbm02OFFiUEJhQXhab1JjZ0w3QWhPT0VqUVZpc0xEYXBV?oc=5"
   },
   {
    "cat": "robo",
@@ -31,10 +45,10 @@
   },
   {
    "cat": "ai",
-   "title": "Google Debuts New Gemini Flash While Top AI Model Still Delayed",
+   "title": "Scientists build up CREDIT for AI research",
    "blurb": "",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2ZXNElPbV9ZaFdxSzIyNlVnSThmT29EQTloN0lEa3NGVjV3OFRTblo2em4ycW9QWW01N2pBRE9WZFc0c2dIZjBEbzVDUm1TaXh6cnlLaHJaVW5FUU5taTJ2WXVETm5yV19vYkVxZ3FGUFV5bG1xWngtaVZ6b0xWMm9ULXRFR3ktNHo3Vml3eGV3ZjFCb1NhcUR0d3FIWm5SUjNyZnZZenBBeE8xa0NYM3VWY1A?oc=5"
+   "src": "University Corporation for Atmospheric Research (UCAR)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uVl94VW5CUy1EOHdWQ3FtdXVXN05paEhlaV81UUZjbzIyYkFWQVZMREFKX0kzNkM0SmpEN0hkVUxIR1FiQkwzYkh4X28yUzF6ZkUyeldIZUtjbnJjdkwwSmphTUVldWs4Vzd6V3pPNlZ6Zw?oc=5"
   },
   {
    "cat": "robo",
@@ -45,38 +59,10 @@
   },
   {
    "cat": "ai",
-   "title": "Variations between labs can misinform scientific AI models, team reports",
+   "title": "Introducing Gemini 3.7 Flash",
    "blurb": "",
-   "src": "EurekAlert!",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IMnE5WDJLamhOUUdLTi00b19hSXYzYjNYZzk5N1VGaWw2akxKRDk5RDVSenBPMXJENTY1MHR1RHhTSWc0T1VUU3NfZFVlV2ZISjQzc0dCZnczRmVB?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Humanoid Robots Need a Real-Time, Distributed Nervous System",
-   "blurb": "",
-   "src": "embedded.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMXNXVGE3VXk2TWp6UE91NlpzWGhmVjNpdWozSWhYejhZYjVBckhNWmxNQVJ2S0tnOW1WVUtjS3Z2ZkJxbjFCcFp3Vk84M2hHeDVBem1oMkVBYm1wMzk1LTc2R0g5ZjExb2NuMjMxSEdDMElWYkwxd05FOGh3QXdxMUh1Y0gtME01UElORA?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Google Debuts New Gemini Flash While Top AI Model Still Delayed",
-   "blurb": "",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTDZraVdFRWw4eHdCekpKQXRFRXFNcUNwMmZtczd3ZlItY29uUzJSa2lDd002anlhdmthQzJiU1R0RUViRnlNdFZTQ2E4RG5TUVBMZzVSQnpPNFIxUEJFRzF5RHQ0TGxHVVpkSzdwd2twdS1TTkFzUU5USkc0WjVBVkFIYVlzV1NacktYNTNBSmpiaVhkaEVyQXpSN1k?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Samsung advances in-house humanoid robot development with cost edge",
-   "blurb": "",
-   "src": "Interesting Engineering",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1lkSjlMN0o2d1F5RXFqWU01THAwaGpSY0F4aXlLd0R2dlRZeThYeWdMMzU0cWZhYjl2TDBRS3ZIaUhjRXotcHAtdUpOa25xWG9fVVR4TmdHUWJwNExWVjlobFlsT09OWWJXVkdieHhRbWE3eTluS19aWkZrRFRCZkNia3hxMWtwVFMxV3JfWHc?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "AI Model Outperforms Apnea-Hypopnea Index in Predicting Sleep Apnea Mortality Risk",
-   "blurb": "",
-   "src": "The American Journal of Managed Care® (AJMC®)",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa1dqbnBMVnVMZkI5NVlaLUVvaF9UUV9JQjBaWXFWSGkydWlGY1dxdWNwWUhfOEdONnJBVlE5bENOekQxYXdjd1NFNGRpWGxwSDhCc0FLQ190aUI5X2JqeGJ6ZnVxT0hRMUozamJEZFBNREl4al84MkJfclBYYVI0RU1LUTVvYWpxS1dMeGFIeTBuN01INHlxYUhZVHd6bzlWblNXY3ZQcmFWNjM2?oc=5"
+   "src": "blog.google",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZnVHS2RsOVpIeE9xTGhZMUZHbWRtVi1IVHpZcFQ3RExDV1N2c3l2c1o2OW9iazVBQXRTaEpfRFU1UEdlZ3VYNGl6TFZYQTBoNENJRFd4dUNFTE9vYU5mYk05ZFJBWDhIRXE0T0xUQ1hrUzFuSzNPM0tTaGNTWTZyM1V5SzcxcGRLek5tUUZOYnhFSUFZanRnUDFMdGVKUkd2NDNR?oc=5"
   },
   {
    "cat": "robo",
@@ -84,6 +70,20 @@
    "blurb": "",
    "src": "CBS News",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXlSVDAzaHN5My1SLUpqQnpxcmdzUXZyU2Zia3M2eHZTM1VuY0hOOVRuWG9LRkkxTERQZ3ZMOE93WGtEVHc5NXk5azIxYTFuS2NCZ082SlpiVFAxNndySXBZcmJrTEFFTFVNOEx1aGQtazZqTnBwWEZSQXA2UDRuRXFMNFA2Ni1tMjBvcA?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Meta confirms its AI model escaped containment, hacked third party",
+   "blurb": "",
+   "src": "Mashable",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSnRzSzFhRXYxRWU3ZTQyZEM3d3BkYWJQNEh2V01UU2lBY3RIaWdaMWVjUnFGOTlnTVhTTDFvcFhzWEtyd0JJeXVGNktCQU44Zk1PeTdfSUM3ZXJGU09fUUV0dEplQ3dpNEJ0Znh0TWNjTE1WYnAyOUlvSzY2b0pXdWFxazFlQQ?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Samsung advances in-house humanoid robot development with cost edge",
+   "blurb": "",
+   "src": "Interesting Engineering",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1lkSjlMN0o2d1F5RXFqWU01THAwaGpSY0F4aXlLd0R2dlRZeThYeWdMMzU0cWZhYjl2TDBRS3ZIaUhjRXotcHAtdUpOa25xWG9fVVR4TmdHUWJwNExWVjlobFlsT09OWWJXVkdieHhRbWE3eTluS19aWkZrRFRCZkNia3hxMWtwVFMxV3JfWHc?oc=5"
   }
  ]
 }
