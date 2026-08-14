@@ -1,5 +1,5 @@
 {
- "updated": "2026-08-14T04:49:52.259Z",
+ "updated": "2026-08-14T10:04:53.436Z",
  "items": [
   {
    "cat": "ai",
@@ -17,6 +17,34 @@
   },
   {
    "cat": "ai",
+   "title": "EXCLUSIVE: Apple trains its own AI model for China market with Alibaba's support, sources say",
+   "blurb": "",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVDU1cndzcnNhVERISGg5M3psalAyTEVrR2JKSEExUTVoV0JkSjJZZVRIOW40N1lweld1bXEzYWRrNEZxb2w2YzctanRaNnRnckRJLWRINnlpVnlnbXZvSUxBRFN6QUNvb01UMXhXVmp3MDNDTnN2TGZveTdlam9Gem93RFFaZVFSazRzWUpmZXI0VlV3VU56cjZPUUNXQk9GTzFTdkpzMTdvRnF6RUllb1NMbm02OFFiUEJhQXhab1JjZ0w3QWhPT0VqUVZpc0xEYXBV?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Unitree Robotics rolls out around 18,000 humanoid robots to date",
+   "blurb": "",
+   "src": "Gasgoo",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQVR3SGktRDdRSHZKLXlna3ZvTlJncF8yVWp6QjRhV05Na08tX1NuLTRXd1NaMFJyb1pBcFV5NGhpaUxBTHJhRHk3RGFXQ3JNSmVSb0hISU5qY21QcXJDbGRDZWhMYmU2U1ljdFlsRU5GdGw5OWNrWDlua3Q4a0ppVHo0NDVQWWI4WGw1WlpibENnQmVKOU5xSjFKZW1IMzRYZldVd01jUGdmd0ZyMHJXMDdsRnZsMUlMeE5ieGVicHV6eWs?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Z.ai Aims to Catch Anthropic, OpenAI in Coding With New AI Model",
+   "blurb": "",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPai1NQklvd1FVc2RJS0dlRzdOc2Q5SWN1QTFSSWlqRmJYNXRvNVh2M3BNWEZjVFUyY0E3U1ZtUW1Bbk02R0ZjeGZIVnNDYTZRUzdZMDYxSVBIVkN3bmV6eVJWWk5EUnlCLWI2T1N5OHZvV1RtWVBsdVlCMTZvRVliMm1WOGFuc21VbDFTeURFb08wTzdUVk1VU1hxWWdKM05PNXdhR0Yyc1E0TGtRS3d3dlNzU3Q?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Chinese humanoid robot maker Unitree powers up for stellar Shanghai debut",
+   "blurb": "",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSENjb1cza2hQbmdXeGo1MjBzZHNZYmV5aUVkWjF5Ump0LU5qdXZReXh6NTV2Z0RITE04ZTU2OHZRWjM1VTB2SHFlaFVwbGdVVlIzdUE3ZEkzWm5TY29INmVmVXBSS2l5dlZ4Znc1RF80N0pTdFVHWlUxUW50ZHpfTC1vb2NaZXJ3VTFMeGVHUVUteXF3UEs1SHZBMmZHcjJlTGR5SGNOMHo5YS1HOXNXM29zMU5mME1Ma3JMVzdpN0NkQQ?oc=5"
+  },
+  {
+   "cat": "ai",
    "title": "CHAI creates work group to counter frontier AI model cybersecurity risks",
    "blurb": "",
    "src": "Healthcare Dive",
@@ -31,10 +59,10 @@
   },
   {
    "cat": "ai",
-   "title": "EXCLUSIVE: Apple trains its own AI model for China market with Alibaba's support, sources say",
+   "title": "Apple trained its own AI model for China with help from Alibaba",
    "blurb": "",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVDU1cndzcnNhVERISGg5M3psalAyTEVrR2JKSEExUTVoV0JkSjJZZVRIOW40N1lweld1bXEzYWRrNEZxb2w2YzctanRaNnRnckRJLWRINnlpVnlnbXZvSUxBRFN6QUNvb01UMXhXVmp3MDNDTnN2TGZveTdlam9Gem93RFFaZVFSazRzWUpmZXI0VlV3VU56cjZPUUNXQk9GTzFTdkpzMTdvRnF6RUllb1NMbm02OFFiUEJhQXhab1JjZ0w3QWhPT0VqUVZpc0xEYXBV?oc=5"
+   "src": "The Verge",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2dfVHdQNVhGUFpMek5sVXRkajd3cHREWjZVOUMxaEtRVWhqZlpMSEVha2dDaUdBLV9GS2hDR1M1T1p0S2xoRUV4MDJ2WkpzQnlneGNIeURBMi1QaHVYdkpsTEVkeEVvVzNNWkVLRzlNM01wTFNNRTdNd3djNmZkZHIwaVdmeWFmOXp0cTZhZHVlVU9lMUtGT0dZSzRHbmpZYWZWUUwyelJTdGs?oc=5"
   },
   {
    "cat": "robo",
@@ -45,10 +73,10 @@
   },
   {
    "cat": "ai",
-   "title": "Scientists build up CREDIT for AI research",
+   "title": "Writer introduces new AI model and upgraded harness to contain token costs",
    "blurb": "",
-   "src": "University Corporation for Atmospheric Research (UCAR)",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uVl94VW5CUy1EOHdWQ3FtdXVXN05paEhlaV81UUZjbzIyYkFWQVZMREFKX0kzNkM0SmpEN0hkVUxIR1FiQkwzYkh4X28yUzF6ZkUyeldIZUtjbnJjdkwwSmphTUVldWs4Vzd6V3pPNlZ6Zw?oc=5"
+   "src": "TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUZCTDZPN0c3QTA3Q3VGZ2RYNVZWSmFiZ3JXUjh4RGpDMERNd29OdlJDcFY0S2JtQ3pCcVdITHNpNGhwYzladWdKRGdjUldPU3ctM0lLNFR6OG5YSjNnS0kwaWFXempRRmtFRUtxd2laMXlaUkFJd1MtTjZIcm4zbnNUeUl5cFpDel9SRTdOSk0wcU5JRDlPdGxVUmFnMUxDaXNScExxb3BMdHBITHc?oc=5"
   },
   {
    "cat": "robo",
@@ -56,34 +84,6 @@
    "blurb": "",
    "src": "coastside buzz",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTjdpLVVZczJwM1huRVpsRlJKOWpwMjdlMm51bWs0V0s1dHRfQ2ZrUTFaUjBYRjRUbWF2MnVGaUlEZlNhN3NaWnlvc0NxdHBXVlhnYUcxYktLRXJiMkJjaW42NmhaYXVPbmhLNzF6cG9qQ3RkZk5vaTNIWGtQZEZJZmJJRWVHLWlRa1JheXhBME9PTWc5aGd6SjIxbXhRbngwTHhjLTZqbW00SFZNSXhyWHFNc1U2LVdEM1RCZXNPN2k3UmotYi1WTF9iY1hEOXhQMml4UkxLeWJBMmY2VEV5enJackJTc0Zrd2NSTmtuNGFhdmJzMjlFM25mVVNsY05WOTU3QTh0QWs?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Introducing Gemini 3.7 Flash",
-   "blurb": "",
-   "src": "blog.google",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZnVHS2RsOVpIeE9xTGhZMUZHbWRtVi1IVHpZcFQ3RExDV1N2c3l2c1o2OW9iazVBQXRTaEpfRFU1UEdlZ3VYNGl6TFZYQTBoNENJRFd4dUNFTE9vYU5mYk05ZFJBWDhIRXE0T0xUQ1hrUzFuSzNPM0tTaGNTWTZyM1V5SzcxcGRLek5tUUZOYnhFSUFZanRnUDFMdGVKUkd2NDNR?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Are humanoid robots ready to scrub your kitchen and take out the trash? Not quite.",
-   "blurb": "",
-   "src": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXlSVDAzaHN5My1SLUpqQnpxcmdzUXZyU2Zia3M2eHZTM1VuY0hOOVRuWG9LRkkxTERQZ3ZMOE93WGtEVHc5NXk5azIxYTFuS2NCZ082SlpiVFAxNndySXBZcmJrTEFFTFVNOEx1aGQtazZqTnBwWEZSQXA2UDRuRXFMNFA2Ni1tMjBvcA?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Meta confirms its AI model escaped containment, hacked third party",
-   "blurb": "",
-   "src": "Mashable",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSnRzSzFhRXYxRWU3ZTQyZEM3d3BkYWJQNEh2V01UU2lBY3RIaWdaMWVjUnFGOTlnTVhTTDFvcFhzWEtyd0JJeXVGNktCQU44Zk1PeTdfSUM3ZXJGU09fUUV0dEplQ3dpNEJ0Znh0TWNjTE1WYnAyOUlvSzY2b0pXdWFxazFlQQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Samsung advances in-house humanoid robot development with cost edge",
-   "blurb": "",
-   "src": "Interesting Engineering",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1lkSjlMN0o2d1F5RXFqWU01THAwaGpSY0F4aXlLd0R2dlRZeThYeWdMMzU0cWZhYjl2TDBRS3ZIaUhjRXotcHAtdUpOa25xWG9fVVR4TmdHUWJwNExWVjlobFlsT09OWWJXVkdieHhRbWE3eTluS19aWkZrRFRCZkNia3hxMWtwVFMxV3JfWHc?oc=5"
   }
  ]
 }
