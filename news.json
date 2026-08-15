@@ -1,5 +1,5 @@
 {
- "updated": "2026-08-14T21:27:12.818Z",
+ "updated": "2026-08-15T03:40:47.166Z",
  "items": [
   {
    "cat": "ai",
@@ -10,17 +10,31 @@
   },
   {
    "cat": "robo",
-   "title": "China built robots that can do backflips – but can they make money?",
+   "title": "America Wants to Make Its Own Humanoid Robots. That Won’t Be Easy.",
    "blurb": "",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHowNUFfdlRvSktyMXpFaFVpS2pCUUpQZVp1N2QtejViZHJXMUJOSTc4Y2lxU2tSVWVkZUtpZ2RtZkt1TTZSWHNDNmg0bW9tQ3I1dGJiWkZBeUh6SklvckZvYWNqQm02VGlEM2JRaWMwVTkzVnlDa1NObnhLQ2xzdzVQcTh5ZGlVSzVfc9IBkgFBVV95cUxQb3NXTHJETk9mcWVwaTQ5aHBhX3RqVEplTzB4dWtfV2JTdzV6LUpkcFBaYjdXWkhrLW5XSnJjeE1aSUhwT2tnNGVNNXNfZ0ZvaTdYaXFXcGFVeFRlZVB5ZzN2bDA1dTM2NkJxaWpkdkM1bXlLM0FMWjFhVW9ZbS03TVNNejlIanNvalZHemNBdEhOdw?oc=5"
+   "src": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BMWs1b2kzUklBS0RLWFFyQ0JsTUtCdFVQOVd3V1RaQ3E2c2tnaTJrQzJVRUlGQjUwZWVWaXF6cVlmV0NFMy1PdVNvMHZ2QW52VVk4cEJwXzBrcEdFdk1URnJrMmU2ZzRLVXVQeWY0UkxiSU5VM1JkaF9aZHI?oc=5"
   },
   {
    "cat": "ai",
    "title": "MIT Researchers Develop AI Model for Faster Physics Simulations",
    "blurb": "",
    "src": "HPCwire",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWDlBRnk0SGliOXpCUzdBaHdkMmw3YXZZR25TdFZmRjl3X24wT1RnTm9xYWNicW5MUjgwVS1TSDA0SVhVS1JnYnVRYmlIQnY4T1Q3YmtDNWZiMmljcERiX2VMSFpvUl8wZmpxSGFOcDl2bjZyckVnVFA2SkhWd01KNWJDN085Y2ZzYlcwa29DTXdhWmt1aHlBdlc2UjRCUVlKc3owbmNsVGpZQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaU5SS1c1dWJQNWhvYkg2RXVvTnN0dS1KVFN5WDdfYmVrYjMycEZ3NzVrM2V6clB6dFdqYnlIN1k0NEkxZVNkcXU2VE9yM3JvYmtjdlBwT0RrcC1UZmV6bFI0Q1NlLTUxaDlwODdIVFB4dVBFMkRnTy1NQ2I0SHFNWm5BYnhseHJlaWpEdkVHVDJvSk50U0J2U3hyTWZqQWRVbE9Z?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Robots on Wall Street: Non-traditional paths to public markets for robotics companies",
+   "blurb": "",
+   "src": "The Robot Report",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHFFYmlKMm8xQUhrOEx0OW1SUXA3TnFRam4tQVlEMGZoUnVEQklCemJ0N2F3XzBVTXoycWRJUjVfSDhxLWpTc1prN3NWbjFJQkpSMlROWHZRWjdyZnFrUEYwSS1uM0tmbXM2NzhuX0NBTTNyT0pNUUNJLVhvMmZSOER4Z3M5NDBZOXc0WHJvUWo3QTZGS0ZSMXhyMFo3c1d6eTMxd1FHY0N6NmpfVWc?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "The AI Giants Are Making Themselves Replaceable",
+   "blurb": "",
+   "src": "Banyan Hill Publishing",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yejJ2NzBPeXhjcjBlbFNEc2FBa0daSG9rbmFDQnVnV0JFaFZhWXR6azYtLUZiQUNuUUNLTnlCdG8wXzlOV2JHamR0a1hNQ3ZLRDU3RjB3RU52dlNEMVlwQlYtbjhvQmJ6ZGJwRlVqYXhzZ1BJaGpNMzIxcw?oc=5"
   },
   {
    "cat": "robo",
@@ -38,31 +52,17 @@
   },
   {
    "cat": "robo",
-   "title": "Robots on Wall Street: Non-traditional paths to public markets for robotics companies",
+   "title": "China built robots that can do backflips – but can they make money?",
    "blurb": "",
-   "src": "The Robot Report",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHFFYmlKMm8xQUhrOEx0OW1SUXA3TnFRam4tQVlEMGZoUnVEQklCemJ0N2F3XzBVTXoycWRJUjVfSDhxLWpTc1prN3NWbjFJQkpSMlROWHZRWjdyZnFrUEYwSS1uM0tmbXM2NzhuX0NBTTNyT0pNUUNJLVhvMmZSOER4Z3M5NDBZOXc0WHJvUWo3QTZGS0ZSMXhyMFo3c1d6eTMxd1FHY0N6NmpfVWc?oc=5"
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHowNUFfdlRvSktyMXpFaFVpS2pCUUpQZVp1N2QtejViZHJXMUJOSTc4Y2lxU2tSVWVkZUtpZ2RtZkt1TTZSWHNDNmg0bW9tQ3I1dGJiWkZBeUh6SklvckZvYWNqQm02VGlEM2JRaWMwVTkzVnlDa1NObnhLQ2xzdzVQcTh5ZGlVSzVfc9IBkgFBVV95cUxQb3NXTHJETk9mcWVwaTQ5aHBhX3RqVEplTzB4dWtfV2JTdzV6LUpkcFBaYjdXWkhrLW5XSnJjeE1aSUhwT2tnNGVNNXNfZ0ZvaTdYaXFXcGFVeFRlZVB5ZzN2bDA1dTM2NkJxaWpkdkM1bXlLM0FMWjFhVW9ZbS03TVNNejlIanNvalZHemNBdEhOdw?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Apple secretly trained its own AI model for China with Alibaba's help",
+   "title": "Anthropic details unreleased Model 2, new alignment concerns in latest AI risk report",
    "blurb": "",
-   "src": "BetaNews",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wRlF5MTBfTERZZEhOQlhrUTVKY0UyQjY1QTFwOGNCdXA3Q0kzNy14QnRBQVR6cWZGdlJyekpVU1QxYXktbUx6OW0tdWxWbEF2RVBzQVJkTHdwd25meEFPUTRSTzllLV9leGc?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "America Wants to Make Its Own Humanoid Robots. That Won’t Be Easy.",
-   "blurb": "",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BMWs1b2kzUklBS0RLWFFyQ0JsTUtCdFVQOVd3V1RaQ3E2c2tnaTJrQzJVRUlGQjUwZWVWaXF6cVlmV0NFMy1PdVNvMHZ2QW52VVk4cEJwXzBrcEdFdk1URnJrMmU2ZzRLVXVQeWY0UkxiSU5VM1JkaF9aZHI?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "EXCLUSIVE: Apple trains its own AI model for China market with Alibaba's support, sources say",
-   "blurb": "",
-   "src": "reuters.com",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVDU1cndzcnNhVERISGg5M3psalAyTEVrR2JKSEExUTVoV0JkSjJZZVRIOW40N1lweld1bXEzYWRrNEZxb2w2YzctanRaNnRnckRJLWRINnlpVnlnbXZvSUxBRFN6QUNvb01UMXhXVmp3MDNDTnN2TGZveTdlam9Gem93RFFaZVFSazRzWUpmZXI0VlV3VU56cjZPUUNXQk9GTzFTdkpzMTdvRnF6RUllb1NMbm02OFFiUEJhQXhab1JjZ0w3QWhPT0VqUVZpc0xEYXBV?oc=5"
+   "src": "SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUjNMa3hzU1VFbE9BS2Jib2QwV2lFdUt6RkhJVXd1ZFVpMkxGUTE1cGwtZTRTUk9fY3VuR2Ffa0hQYkFuN1FEYmRnYXlQMC1ESzJzRWhtUDFWTnNrUlQ2QlpUUVFrdHIzcWVabDBQYVB6LUtjQklHUE9QcFBCWnBlY1FCMFZPcVpYXzlENE5hRkF5OXRnaElUUVJZTkc5YlFQRVROQVRtdGVlNl9tWmxybHJWTjd4T0U3WUE?oc=5"
   },
   {
    "cat": "robo",
@@ -73,17 +73,17 @@
   },
   {
    "cat": "ai",
-   "title": "The AI Giants Are Making Themselves Replaceable",
+   "title": "Apple secretly trained its own AI model for China with Alibaba's help",
    "blurb": "",
-   "src": "Banyan Hill Publishing",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGxqLVUzYjNFYnR1aXZSTDVkVE9PVFREUGVBVmpEdkMxR2xQcFUzVklSQTJlR3ZhWDQ4ajU1OF9HSUx3Z1E4WWF3SjliU09EUTdGZWRVa3RXN3g4VkNJZkZ3bW1Lak1HVEVnRUFNaVZYYzdWNG5WbTJITkpzTVRHSQ?oc=5"
+   "src": "BetaNews",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wRlF5MTBfTERZZEhOQlhrUTVKY0UyQjY1QTFwOGNCdXA3Q0kzNy14QnRBQVR6cWZGdlJyekpVU1QxYXktbUx6OW0tdWxWbEF2RVBzQVJkTHdwd25meEFPUTRSTzllLV9leGc?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Over 2,000 humanoid robots to compete in Beijing games",
+   "title": "LG, Nvidia expand alliance in robots, AI factories and mobility",
    "blurb": "",
-   "src": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTTlKWlU3YTAzRTFtb3lYMVgtLTZNLV9QVWpTQzJCdm4tTTN2akpLTlE4WWxsQTVaU2lIeXZjQi1KNEt1NTI2TVpqUW0zRmJPVExrR29rWFR5UElQeVgwc0pSTFR1RnlvMnVjNGE0Qzc2OVIyUnM5cHk1SVJoT3pUQVVHSXZQM3NfaUpZTE1ZMVY5Slk3emNSUW1fYnA5TFFwTmc?oc=5"
+   "src": "upi.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0JMXzctZkJhbU1FNXdaRDh5Ri1yMUROVGNSNFdGV1pPdkVxWm54MWpPeTVBZVZXUDdKUWREdEMtY2xQaUpQenZoM0x5SEVnc0xRTFJlZUxQRXBtTXd5bjFSZ3hRcW5vYkhHdUVacDdJUkhyS0Z3VFNiUXQ3NGRDRTJuZmttb3FDajZjTHloUDIya0w4RW5TN2hDTThjQUwySlhWUFdMdm5GTmNHX3hxTFlfdFhxOUFENmNF0gG7AUFVX3lxTE8zQkxfNy1mQmFtTUU1d1pEOHlGLXIxRE5UY1I0V0ZXWk92RXFabngxak95NUFlVldQN0pRZER0Qy1jbFBpSlB6dmgzTHlIRWdzTFFMUmVlTFBFcG1Nd3luMVJneFFxbm9iSEd1RVpwN0lSSHJLRndUU2JRdDc0ZENFMm5ma21vcUNqNmNMeWhQMjJrTDhFblM3aENNOGNBTDJKWFZQV0x2bkZOY0dfeHFMWV90WHE5QUQ2Y0U?oc=5"
   }
  ]
 }
