@@ -1,6 +1,20 @@
 {
- "updated": "2026-08-15T15:22:46.207Z",
+ "updated": "2026-08-15T21:22:59.399Z",
  "items": [
+  {
+   "cat": "ai",
+   "title": "Alibaba AI Models Hit 3 Billion Downloads, Passing Meta, Google",
+   "blurb": "",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZjdzU3AtQnFGVDExc1hfUWRTV3JpWHgya2wtSHFEU2t5d3NnYWZKb2hpY0JiYVF2cnFNeDF6R2FMLTh6SG1oMjdOd2ZLdlhlMl9MNVEwTVh4X29Fb0dTRWRlSXI1cm9RRXZtOThiUUVmcHhDQXB2VTQxVXNaZUk2Tk42cXItTDV4RE1aNXgyNWw?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Why robots that can’t communicate naturally won’t be adopted",
+   "blurb": "",
+   "src": "The Robot Report",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU1lFMnRkbEFRMkpldmt1SGN5TW1qYTk2LW5UNExEMUlDOXRLb19lTnQ0bFdYZkVDQWFIQVZSb1ZmbUU3MGJRMEZlTGhrby1QdzF3bU5fb25MbmhhTFBNeUxWR0dTMTFpYTdzaE9Nckd1elEwUGNaMGFBUHgwMWc2cXdKUUs1aFpOOWt0eVJYS2lvbXZ0VzZ2a2lMMDkxX3J2bmpVVA?oc=5"
+  },
   {
    "cat": "ai",
    "title": "Alibaba AI Models Hit 3 Billion Downloads, Passing Meta, Google",
@@ -10,10 +24,10 @@
   },
   {
    "cat": "robo",
-   "title": "Why robots that can’t communicate naturally won’t be adopted",
+   "title": "America Wants to Make Its Own Humanoid Robots. That Won’t Be Easy.",
    "blurb": "",
-   "src": "The Robot Report",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU1lFMnRkbEFRMkpldmt1SGN5TW1qYTk2LW5UNExEMUlDOXRLb19lTnQ0bFdYZkVDQWFIQVZSb1ZmbUU3MGJRMEZlTGhrby1QdzF3bU5fb25MbmhhTFBNeUxWR0dTMTFpYTdzaE9Nckd1elEwUGNaMGFBUHgwMWc2cXdKUUs1aFpOOWt0eVJYS2lvbXZ0VzZ2a2lMMDkxX3J2bmpVVA?oc=5"
+   "src": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BMWs1b2kzUklBS0RLWFFyQ0JsTUtCdFVQOVd3V1RaQ3E2c2tnaTJrQzJVRUlGQjUwZWVWaXF6cVlmV0NFMy1PdVNvMHZ2QW52VVk4cEJwXzBrcEdFdk1URnJrMmU2ZzRLVXVQeWY0UkxiSU5VM1JkaF9aZHI?oc=5"
   },
   {
    "cat": "ai",
@@ -38,20 +52,6 @@
   },
   {
    "cat": "robo",
-   "title": "America Wants to Make Its Own Humanoid Robots. That Won’t Be Easy.",
-   "blurb": "",
-   "src": "nytimes.com",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BMWs1b2kzUklBS0RLWFFyQ0JsTUtCdFVQOVd3V1RaQ3E2c2tnaTJrQzJVRUlGQjUwZWVWaXF6cVlmV0NFMy1PdVNvMHZ2QW52VVk4cEJwXzBrcEdFdk1URnJrMmU2ZzRLVXVQeWY0UkxiSU5VM1JkaF9aZHI?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Alibaba AI Models Hit 3 Billion Downloads, Passing Meta, Google",
-   "blurb": "",
-   "src": "Yahoo Finance UK",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VdnhhcE1ydjNMTlppTmI1c0VDSFJzZlVLUWs3bnludDBxVFQ5U1ZhWDRMTmZtMkI1NU5fM0F3dEE5Mm9FMnJucmNpenFmUWlXblduYk1pLVBXLUlxQU45cUZlb3VyeWxJaGFaNkQ4QUxzeElFSjE1S1MzRko?oc=5"
-  },
-  {
-   "cat": "robo",
    "title": "Study Explores Impact on Trust When Expressive Humanoid Robots Make Mistakes",
    "blurb": "",
    "src": "AI Insider",
@@ -66,24 +66,24 @@
   },
   {
    "cat": "robo",
-   "title": "Humanoid robots are already here—and they can crawl, breakdance, and backflip",
-   "blurb": "",
-   "src": "Escudo Digital",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUtQaGNsUDRBNVhranVhbV92cW5VeG82dzlXNjBUSS0xWWhfSk9pMkF3Tk1nMUMzX1pRdXprSlhzSUh0MmMwbEZ2VGNELXVCT2gwcU9PdU1CUl9aTG1vS0NZaHdNNERoVFRyV1FNaXdURXFKZTFDOFZTNUhaWmxzdWFDcWtpWXpZSnAwMVlXekRXcXFJa3kyVzRNczRTQmdmQ25fa1R5S0cwMVJmWTRIa2hJM3VCazFkdlFsd3EzZjA?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Artificial Intelligence in Predicting Systemic Complications From Retinal Findings: A New Frontier in Precision Medicine",
-   "blurb": "",
-   "src": "Cureus",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOclFjd0Z2MEM1YjJyekRVaFdMczEwTlhWazJsRHZQVnB4cEFfdXBwWF8yVjA4bzVqQXE5dGdHbGRFVDh1Ml9Vclh0VnhTa3ppU1p6eU5KMkd2QmxSOXJjZE5OYmJRZnhnakw2X1gzRFVnbVY1LXp3QjduZ19KQjg3NlZ5OGZKNWZSSWVVWXM5VV8xVkZ1WDBfbUtfblhnaUdGckxya1Z6Sm9nNGFsREtDckR1UFVTVzUzX2VaZUliampHc0NGYWViM1NFU1NuZGc0TzV6Vk9faTRFWHA2RVdJQ3lfSjBsM1JZTk12Uk8yMA?oc=5"
-  },
-  {
-   "cat": "robo",
    "title": "China built robots that can do backflips – but can they make money?",
    "blurb": "",
    "src": "CNBC",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHowNUFfdlRvSktyMXpFaFVpS2pCUUpQZVp1N2QtejViZHJXMUJOSTc4Y2lxU2tSVWVkZUtpZ2RtZkt1TTZSWHNDNmg0bW9tQ3I1dGJiWkZBeUh6SklvckZvYWNqQm02VGlEM2JRaWMwVTkzVnlDa1NObnhLQ2xzdzVQcTh5ZGlVSzVfc9IBkgFBVV95cUxQb3NXTHJETk9mcWVwaTQ5aHBhX3RqVEplTzB4dWtfV2JTdzV6LUpkcFBaYjdXWkhrLW5XSnJjeE1aSUhwT2tnNGVNNXNfZ0ZvaTdYaXFXcGFVeFRlZVB5ZzN2bDA1dTM2NkJxaWpkdkM1bXlLM0FMWjFhVW9ZbS03TVNNejlIanNvalZHemNBdEhOdw?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "CHAI creates work group to counter frontier AI model cybersecurity risks",
+   "blurb": "",
+   "src": "Healthcare Dive",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObVNwWHNrM0lHZUFuNHFQZWYtYy1aVC1BUlY1N2pPVlV2c3ljanJBNTY0R1N1RXoyRWRacFoyT0h1TF9yWnBTMXpoM24xa2NaaWV2YXdFbS14UzMzWUxLcXp0dkZWcHpYeTQ1dFVRRXMwZWR1LW81cEpfMmsxenZWRlVfMldTUVdINUhVUWhOVk9XbnpPYmZrRFFpOXZkMDhwZWRsa3Q0X3FQVEQwRy0wTDlBallfM3M?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Humanoid robots are already here—and they can crawl, breakdance, and backflip",
+   "blurb": "",
+   "src": "Escudo Digital",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUtQaGNsUDRBNVhranVhbV92cW5VeG82dzlXNjBUSS0xWWhfSk9pMkF3Tk1nMUMzX1pRdXprSlhzSUh0MmMwbEZ2VGNELXVCT2gwcU9PdU1CUl9aTG1vS0NZaHdNNERoVFRyV1FNaXdURXFKZTFDOFZTNUhaWmxzdWFDcWtpWXpZSnAwMVlXekRXcXFJa3kyVzRNczRTQmdmQ25fa1R5S0cwMVJmWTRIa2hJM3VCazFkdlFsd3EzZjA?oc=5"
   }
  ]
 }
