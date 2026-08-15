@@ -1,12 +1,26 @@
 {
- "updated": "2026-08-15T09:27:41.132Z",
+ "updated": "2026-08-15T15:22:46.207Z",
  "items": [
   {
    "cat": "ai",
-   "title": "New AI model detects hidden signs of solar eruptions hours before they emerge",
+   "title": "Alibaba AI Models Hit 3 Billion Downloads, Passing Meta, Google",
    "blurb": "",
-   "src": "Phys.org",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MWDJWY1Q0SERRMWdDSHFucXFUdzhZd000aTU2d3pTd3FHemthQWZKdWNaVjF3dFVib1h1cEFwR3puVVNMdmpvSVN6MnZsNjdjd0RqOGh4TlFUUHJNdUdVYWl0RVpibU90MTVMWW1RV0xlWlRR?oc=5"
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkdXS05xRW1WQ2ItQmhUZEd1SVowVkJISVhwQ1Z5STF5dnJkV2pVRmExN1JoLXNEMkZKdGV1eGZnWnVvV2I1QllUZ3JJTktoeFdKa3JtY3NSMFlBRUYta3k5d2RJdnFzVUJIMGVGY2V0SThGTG94SlEzMl9KQWRsZkduN0RycGx1SjBGOVViQVNvbXE4TS1WdTU2MGhLNjhZLUtUVHM2WVF3ZGZKalBmOURR?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Why robots that can’t communicate naturally won’t be adopted",
+   "blurb": "",
+   "src": "The Robot Report",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU1lFMnRkbEFRMkpldmt1SGN5TW1qYTk2LW5UNExEMUlDOXRLb19lTnQ0bFdYZkVDQWFIQVZSb1ZmbUU3MGJRMEZlTGhrby1QdzF3bU5fb25MbmhhTFBNeUxWR0dTMTFpYTdzaE9Nckd1elEwUGNaMGFBUHgwMWc2cXdKUUs1aFpOOWt0eVJYS2lvbXZ0VzZ2a2lMMDkxX3J2bmpVVA?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "The ‘dangerous’ AI models are the ones saving us",
+   "blurb": "",
+   "src": "Washington Examiner",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmFOLXNEdmRqWHRnSXF0b1NGWkx3dzR0MVBTZ1hZLTlVQmVOeURMSDNmR1J6c0Z1a2RaRW5ReWZqSXV1TXBjcHQ2aDIzTHFyd1FHb0NvaVBucERWcnhsQ2lOTG1Ubk1HZFpQM2RoeW1qNFpwNEVhbTZhOVBLU2FwLWtRdGFYWkRMTVFNMnZKWQ?oc=5"
   },
   {
    "cat": "robo",
@@ -17,24 +31,52 @@
   },
   {
    "cat": "ai",
-   "title": "MIT Researchers Develop AI Model for Faster Physics Simulations",
+   "title": "Artificial Intelligence: the hype, the dangers, and the resistance—Part III",
    "blurb": "",
-   "src": "HPCwire",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaU5SS1c1dWJQNWhvYkg2RXVvTnN0dS1KVFN5WDdfYmVrYjMycEZ3NzVrM2V6clB6dFdqYnlIN1k0NEkxZVNkcXU2VE9yM3JvYmtjdlBwT0RrcC1UZmV6bFI0Q1NlLTUxaDlwODdIVFB4dVBFMkRnTy1NQ2I0SHFNWm5BYnhseHJlaWpEdkVHVDJvSk50U0J2U3hyTWZqQWRVbE9Z?oc=5"
+   "src": "mronline.org",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTkZIQ254YnF1VlJBMm9iOE1zZWREVGVacjRXZFNfZFZ2bmlJeHBoTFdoRWc2R09Ba19qWHAxZmlMNG9qWnQ3S2ZfUWk4dFFqTUlDMnU2OThkU2x2TW8yaThpTmJIWndNVGlRbzJGWVBLSk5TSVN5dFlBQVVmbVNVdGNhNjBNcnZmUnNJdkc2WE9nRGhCTndBV1VQRnF4bEtsVE41TEVjQXg?oc=5"
   },
   {
    "cat": "robo",
    "title": "America Wants to Make Its Own Humanoid Robots. That Won’t Be Easy.",
    "blurb": "",
-   "src": "The New York Times",
+   "src": "nytimes.com",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BMWs1b2kzUklBS0RLWFFyQ0JsTUtCdFVQOVd3V1RaQ3E2c2tnaTJrQzJVRUlGQjUwZWVWaXF6cVlmV0NFMy1PdVNvMHZ2QW52VVk4cEJwXzBrcEdFdk1URnJrMmU2ZzRLVXVQeWY0UkxiSU5VM1JkaF9aZHI?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Apple training its own China-specific AI model with Alibaba's support",
+   "title": "Alibaba AI Models Hit 3 Billion Downloads, Passing Meta, Google",
    "blurb": "",
-   "src": "qz.com",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TSmJlR3VPdGVrcHRTVWNobjFQU01jb25Yek9RaWRUY29mSXkwSHRlQWdvcVN2QXBpZS1INE1faTdzWHVFems0NjE3RzA3d1VxZFYwVnkzZnRVVWdvNkZuM1FSQmhqODRhVWpB?oc=5"
+   "src": "Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VdnhhcE1ydjNMTlppTmI1c0VDSFJzZlVLUWs3bnludDBxVFQ5U1ZhWDRMTmZtMkI1NU5fM0F3dEE5Mm9FMnJucmNpenFmUWlXblduYk1pLVBXLUlxQU45cUZlb3VyeWxJaGFaNkQ4QUxzeElFSjE1S1MzRko?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Study Explores Impact on Trust When Expressive Humanoid Robots Make Mistakes",
+   "blurb": "",
+   "src": "AI Insider",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVBQTXZHOFhQRTdoR0M2ZXhPa1NJbnU1Z0NnX1ZKNlhUWFdUTGphZnVWa1FGOHgyY3drbC1RVFd2N3lQMlpha1lCRnUxX3V5MWpfV3FudWV5Z3ZkR0VaaFNSZjlVdGY5WXpNdmQyTm50dnV6N3A2aXFnWkhXQjdaM1RZaVJzazk5OXY3eWR2WjBvRGdSS0FOR2NUVlFFZWxiRkN6VXZxa0V1WUVsZ3htU2p4djM?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "New AI model detects hidden signs of solar eruptions hours before they emerge",
+   "blurb": "",
+   "src": "Phys.org",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MWDJWY1Q0SERRMWdDSHFucXFUdzhZd000aTU2d3pTd3FHemthQWZKdWNaVjF3dFVib1h1cEFwR3puVVNMdmpvSVN6MnZsNjdjd0RqOGh4TlFUUHJNdUdVYWl0RVpibU90MTVMWW1RV0xlWlRR?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Humanoid robots are already here—and they can crawl, breakdance, and backflip",
+   "blurb": "",
+   "src": "Escudo Digital",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUtQaGNsUDRBNVhranVhbV92cW5VeG82dzlXNjBUSS0xWWhfSk9pMkF3Tk1nMUMzX1pRdXprSlhzSUh0MmMwbEZ2VGNELXVCT2gwcU9PdU1CUl9aTG1vS0NZaHdNNERoVFRyV1FNaXdURXFKZTFDOFZTNUhaWmxzdWFDcWtpWXpZSnAwMVlXekRXcXFJa3kyVzRNczRTQmdmQ25fa1R5S0cwMVJmWTRIa2hJM3VCazFkdlFsd3EzZjA?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Artificial Intelligence in Predicting Systemic Complications From Retinal Findings: A New Frontier in Precision Medicine",
+   "blurb": "",
+   "src": "Cureus",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOclFjd0Z2MEM1YjJyekRVaFdMczEwTlhWazJsRHZQVnB4cEFfdXBwWF8yVjA4bzVqQXE5dGdHbGRFVDh1Ml9Vclh0VnhTa3ppU1p6eU5KMkd2QmxSOXJjZE5OYmJRZnhnakw2X1gzRFVnbVY1LXp3QjduZ19KQjg3NlZ5OGZKNWZSSWVVWXM5VV8xVkZ1WDBfbUtfblhnaUdGckxya1Z6Sm9nNGFsREtDckR1UFVTVzUzX2VaZUliampHc0NGYWViM1NFU1NuZGc0TzV6Vk9faTRFWHA2RVdJQ3lfSjBsM1JZTk12Uk8yMA?oc=5"
   },
   {
    "cat": "robo",
@@ -42,48 +84,6 @@
    "blurb": "",
    "src": "CNBC",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHowNUFfdlRvSktyMXpFaFVpS2pCUUpQZVp1N2QtejViZHJXMUJOSTc4Y2lxU2tSVWVkZUtpZ2RtZkt1TTZSWHNDNmg0bW9tQ3I1dGJiWkZBeUh6SklvckZvYWNqQm02VGlEM2JRaWMwVTkzVnlDa1NObnhLQ2xzdzVQcTh5ZGlVSzVfc9IBkgFBVV95cUxQb3NXTHJETk9mcWVwaTQ5aHBhX3RqVEplTzB4dWtfV2JTdzV6LUpkcFBaYjdXWkhrLW5XSnJjeE1aSUhwT2tnNGVNNXNfZ0ZvaTdYaXFXcGFVeFRlZVB5ZzN2bDA1dTM2NkJxaWpkdkM1bXlLM0FMWjFhVW9ZbS03TVNNejlIanNvalZHemNBdEhOdw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Apple developed its own AI model for China",
-   "blurb": "",
-   "src": "AzerNews",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4N0IzZC1wSHdBX0N6S3U5UENhVE9BQWx2YXBuaVVMV28tY2o5cXVkRUZPS01zMVB6cG44SlJqb3pHd1RDTHpLWWJwSDhxUlBkaVlzeQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Robots on Wall Street: Non-traditional paths to public markets for robotics companies",
-   "blurb": "",
-   "src": "The Robot Report",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHFFYmlKMm8xQUhrOEx0OW1SUXA3TnFRam4tQVlEMGZoUnVEQklCemJ0N2F3XzBVTXoycWRJUjVfSDhxLWpTc1prN3NWbjFJQkpSMlROWHZRWjdyZnFrUEYwSS1uM0tmbXM2NzhuX0NBTTNyT0pNUUNJLVhvMmZSOER4Z3M5NDBZOXc0WHJvUWo3QTZGS0ZSMXhyMFo3c1d6eTMxd1FHY0N6NmpfVWc?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "The AI Giants Are Making Themselves Replaceable",
-   "blurb": "",
-   "src": "Banyan Hill Publishing",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yejJ2NzBPeXhjcjBlbFNEc2FBa0daSG9rbmFDQnVnV0JFaFZhWXR6azYtLUZiQUNuUUNLTnlCdG8wXzlOV2JHamR0a1hNQ3ZLRDU3RjB3RU52dlNEMVlwQlYtbjhvQmJ6ZGJwRlVqYXhzZ1BJaGpNMzIxcw?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Who Wins the Robot Revolution?",
-   "blurb": "",
-   "src": "China-US Focus",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RclFwREVtdS1XdzJnYUtta19OU3g1elplbXhEbXA4VFdyX0tDRDVNZXo0MUJqR1pIdWcyMU9oTkxudWRRbXcxbEdTVHhFRWZ6cjE3aEZhdWVXNmg3Z3IwR2FIcTZmRDltM09teE1JNXFJNWRpSFg2Sk9FMUJiWjA?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "How world models could help AI navigate the physical world",
-   "blurb": "",
-   "src": "The World Economic Forum",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOEtXTjVUMWtDRVhYUXVLU1JaSnYtWFlsMHBONG5tczloRk96RDg3T0RxZkZueHEwSGF1QU84QUhlN3JiOU1ZWld0MDJudWlPQXlEcTRHYzY1dllUa3MtME5xbzk2aVF0TU43bFY1dGdDMTI3alM4eW1PMHBjck9nV3VwOXNlWXdMTkJlUmtCaUlHQkRGN3hfcWZPUzRLUUtWWXUw?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Avatar Robotics Raises $6.5 Million To Build A 24/7 Humanoid Robot Workforce For Warehouses And Factories",
-   "blurb": "",
-   "src": "pulse2.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXF1M3JkTTlRUVFiOFFCM0hKa1hpN0tEVW91RWdCVFBxcHZvMFVvRHYwS1ZFUVBWLWVvSGp6RTU1aEdKQVloMUtyMkFobDc3aGhVWjFWMVpLay03U2NnX2s5dGJHY1VranVQZ05LeXZCaW9rVmNkOFlUdWhrZ2xHMHNqaVBuMnpTbDRpQ2xEVTRNQjJLalBSeW1EZGxEZWRud3hSSWE1Y1B3ZWIyVzd0WmEwS29nVVV1RjJfcENDMGVOQdIBxwFBVV95cUxNbW1ydTBjdE1UNTA5Zi1CYnU1MGgxV0dPQUFLOFFHc0FPUWRSZ2NUenJ4eDNMSDhRVnhLNkJWeVFveExDcDVSZVh3TXQxd1JwTlpqa1hDczY1Y2lqbVQtaUVWZnViMHJrNkpvQXlib1FNQXVubXM4dHcyWk40S2RqRndlTkxHRDBhUHkzMkxBeHJHZmdUSjFtOEJNdWpEWldRUWNxU2wtanZSRHliV2lYQzd0cm9BVklLV1NKZlRPYmx3emtqWGlZ?oc=5"
   }
  ]
 }
