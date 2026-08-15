@@ -1,5 +1,5 @@
 {
- "updated": "2026-08-15T03:40:47.166Z",
+ "updated": "2026-08-15T09:27:41.132Z",
  "items": [
   {
    "cat": "ai",
@@ -10,10 +10,10 @@
   },
   {
    "cat": "robo",
-   "title": "America Wants to Make Its Own Humanoid Robots. That Won’t Be Easy.",
+   "title": "The \"Schism\" in Humanoid Robotics: Hype Goes Viral, But Practical Application Has \"Short Legs\"",
    "blurb": "",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BMWs1b2kzUklBS0RLWFFyQ0JsTUtCdFVQOVd3V1RaQ3E2c2tnaTJrQzJVRUlGQjUwZWVWaXF6cVlmV0NFMy1PdVNvMHZ2QW52VVk4cEJwXzBrcEdFdk1URnJrMmU2ZzRLVXVQeWY0UkxiSU5VM1JkaF9aZHI?oc=5"
+   "src": "Gasgoo",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT09vMGJySjBnQ3FORG56SURneW5iTGxsRV9paXhKUE1GSGFHY1ltd09iZlRkZjJ2MEk4MWNjbTRxd1pVVmhKVl9vTnZPMVlNaGFxSWY4Q3BMQ0xmM2MxR1NuZ0hZWHlTTFJPUzZWN1o4RWhSQmFVb2NZUmU0X2hucVZPT0VsVHlpdGpqaEYxUXJNQ3VlZnNhaG5RZm1aMDlfRWJpTGR6ZXhldHJ6RGhlMkdlOHh6cTd0U0E2YzRTeUd5dG1PM0U1WllCX2FPNXpzS0dwSlBtajRSUGIzU1lxV3JQWEk?oc=5"
   },
   {
    "cat": "ai",
@@ -21,6 +21,34 @@
    "blurb": "",
    "src": "HPCwire",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaU5SS1c1dWJQNWhvYkg2RXVvTnN0dS1KVFN5WDdfYmVrYjMycEZ3NzVrM2V6clB6dFdqYnlIN1k0NEkxZVNkcXU2VE9yM3JvYmtjdlBwT0RrcC1UZmV6bFI0Q1NlLTUxaDlwODdIVFB4dVBFMkRnTy1NQ2I0SHFNWm5BYnhseHJlaWpEdkVHVDJvSk50U0J2U3hyTWZqQWRVbE9Z?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "America Wants to Make Its Own Humanoid Robots. That Won’t Be Easy.",
+   "blurb": "",
+   "src": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BMWs1b2kzUklBS0RLWFFyQ0JsTUtCdFVQOVd3V1RaQ3E2c2tnaTJrQzJVRUlGQjUwZWVWaXF6cVlmV0NFMy1PdVNvMHZ2QW52VVk4cEJwXzBrcEdFdk1URnJrMmU2ZzRLVXVQeWY0UkxiSU5VM1JkaF9aZHI?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Apple training its own China-specific AI model with Alibaba's support",
+   "blurb": "",
+   "src": "qz.com",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TSmJlR3VPdGVrcHRTVWNobjFQU01jb25Yek9RaWRUY29mSXkwSHRlQWdvcVN2QXBpZS1INE1faTdzWHVFems0NjE3RzA3d1VxZFYwVnkzZnRVVWdvNkZuM1FSQmhqODRhVWpB?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "China built robots that can do backflips – but can they make money?",
+   "blurb": "",
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHowNUFfdlRvSktyMXpFaFVpS2pCUUpQZVp1N2QtejViZHJXMUJOSTc4Y2lxU2tSVWVkZUtpZ2RtZkt1TTZSWHNDNmg0bW9tQ3I1dGJiWkZBeUh6SklvckZvYWNqQm02VGlEM2JRaWMwVTkzVnlDa1NObnhLQ2xzdzVQcTh5ZGlVSzVfc9IBkgFBVV95cUxQb3NXTHJETk9mcWVwaTQ5aHBhX3RqVEplTzB4dWtfV2JTdzV6LUpkcFBaYjdXWkhrLW5XSnJjeE1aSUhwT2tnNGVNNXNfZ0ZvaTdYaXFXcGFVeFRlZVB5ZzN2bDA1dTM2NkJxaWpkdkM1bXlLM0FMWjFhVW9ZbS03TVNNejlIanNvalZHemNBdEhOdw?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Apple developed its own AI model for China",
+   "blurb": "",
+   "src": "AzerNews",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4N0IzZC1wSHdBX0N6S3U5UENhVE9BQWx2YXBuaVVMV28tY2o5cXVkRUZPS01zMVB6cG44SlJqb3pHd1RDTHpLWWJwSDhxUlBkaVlzeQ?oc=5"
   },
   {
    "cat": "robo",
@@ -45,45 +73,17 @@
   },
   {
    "cat": "ai",
-   "title": "Apple training its own China-specific AI model with Alibaba's support",
+   "title": "How world models could help AI navigate the physical world",
    "blurb": "",
-   "src": "qz.com",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TSmJlR3VPdGVrcHRTVWNobjFQU01jb25Yek9RaWRUY29mSXkwSHRlQWdvcVN2QXBpZS1INE1faTdzWHVFems0NjE3RzA3d1VxZFYwVnkzZnRVVWdvNkZuM1FSQmhqODRhVWpB?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "China built robots that can do backflips – but can they make money?",
-   "blurb": "",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHowNUFfdlRvSktyMXpFaFVpS2pCUUpQZVp1N2QtejViZHJXMUJOSTc4Y2lxU2tSVWVkZUtpZ2RtZkt1TTZSWHNDNmg0bW9tQ3I1dGJiWkZBeUh6SklvckZvYWNqQm02VGlEM2JRaWMwVTkzVnlDa1NObnhLQ2xzdzVQcTh5ZGlVSzVfc9IBkgFBVV95cUxQb3NXTHJETk9mcWVwaTQ5aHBhX3RqVEplTzB4dWtfV2JTdzV6LUpkcFBaYjdXWkhrLW5XSnJjeE1aSUhwT2tnNGVNNXNfZ0ZvaTdYaXFXcGFVeFRlZVB5ZzN2bDA1dTM2NkJxaWpkdkM1bXlLM0FMWjFhVW9ZbS03TVNNejlIanNvalZHemNBdEhOdw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Anthropic details unreleased Model 2, new alignment concerns in latest AI risk report",
-   "blurb": "",
-   "src": "SiliconANGLE",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUjNMa3hzU1VFbE9BS2Jib2QwV2lFdUt6RkhJVXd1ZFVpMkxGUTE1cGwtZTRTUk9fY3VuR2Ffa0hQYkFuN1FEYmRnYXlQMC1ESzJzRWhtUDFWTnNrUlQ2QlpUUVFrdHIzcWVabDBQYVB6LUtjQklHUE9QcFBCWnBlY1FCMFZPcVpYXzlENE5hRkF5OXRnaElUUVJZTkc5YlFQRVROQVRtdGVlNl9tWmxybHJWTjd4T0U3WUE?oc=5"
+   "src": "The World Economic Forum",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOEtXTjVUMWtDRVhYUXVLU1JaSnYtWFlsMHBONG5tczloRk96RDg3T0RxZkZueHEwSGF1QU84QUhlN3JiOU1ZWld0MDJudWlPQXlEcTRHYzY1dllUa3MtME5xbzk2aVF0TU43bFY1dGdDMTI3alM4eW1PMHBjck9nV3VwOXNlWXdMTkJlUmtCaUlHQkRGN3hfcWZPUzRLUUtWWXUw?oc=5"
   },
   {
    "cat": "robo",
    "title": "Avatar Robotics Raises $6.5 Million To Build A 24/7 Humanoid Robot Workforce For Warehouses And Factories",
    "blurb": "",
-   "src": "Pulse 2.0",
+   "src": "pulse2.com",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXF1M3JkTTlRUVFiOFFCM0hKa1hpN0tEVW91RWdCVFBxcHZvMFVvRHYwS1ZFUVBWLWVvSGp6RTU1aEdKQVloMUtyMkFobDc3aGhVWjFWMVpLay03U2NnX2s5dGJHY1VranVQZ05LeXZCaW9rVmNkOFlUdWhrZ2xHMHNqaVBuMnpTbDRpQ2xEVTRNQjJLalBSeW1EZGxEZWRud3hSSWE1Y1B3ZWIyVzd0WmEwS29nVVV1RjJfcENDMGVOQdIBxwFBVV95cUxNbW1ydTBjdE1UNTA5Zi1CYnU1MGgxV0dPQUFLOFFHc0FPUWRSZ2NUenJ4eDNMSDhRVnhLNkJWeVFveExDcDVSZVh3TXQxd1JwTlpqa1hDczY1Y2lqbVQtaUVWZnViMHJrNkpvQXlib1FNQXVubXM4dHcyWk40S2RqRndlTkxHRDBhUHkzMkxBeHJHZmdUSjFtOEJNdWpEWldRUWNxU2wtanZSRHliV2lYQzd0cm9BVklLV1NKZlRPYmx3emtqWGlZ?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Apple secretly trained its own AI model for China with Alibaba's help",
-   "blurb": "",
-   "src": "BetaNews",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wRlF5MTBfTERZZEhOQlhrUTVKY0UyQjY1QTFwOGNCdXA3Q0kzNy14QnRBQVR6cWZGdlJyekpVU1QxYXktbUx6OW0tdWxWbEF2RVBzQVJkTHdwd25meEFPUTRSTzllLV9leGc?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "LG, Nvidia expand alliance in robots, AI factories and mobility",
-   "blurb": "",
-   "src": "upi.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0JMXzctZkJhbU1FNXdaRDh5Ri1yMUROVGNSNFdGV1pPdkVxWm54MWpPeTVBZVZXUDdKUWREdEMtY2xQaUpQenZoM0x5SEVnc0xRTFJlZUxQRXBtTXd5bjFSZ3hRcW5vYkhHdUVacDdJUkhyS0Z3VFNiUXQ3NGRDRTJuZmttb3FDajZjTHloUDIya0w4RW5TN2hDTThjQUwySlhWUFdMdm5GTmNHX3hxTFlfdFhxOUFENmNF0gG7AUFVX3lxTE8zQkxfNy1mQmFtTUU1d1pEOHlGLXIxRE5UY1I0V0ZXWk92RXFabngxak95NUFlVldQN0pRZER0Qy1jbFBpSlB6dmgzTHlIRWdzTFFMUmVlTFBFcG1Nd3luMVJneFFxbm9iSEd1RVpwN0lSSHJLRndUU2JRdDc0ZENFMm5ma21vcUNqNmNMeWhQMjJrTDhFblM3aENNOGNBTDJKWFZQV0x2bkZOY0dfeHFMWV90WHE5QUQ2Y0U?oc=5"
   }
  ]
 }
