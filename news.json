@@ -1,12 +1,26 @@
 {
- "updated": "2026-08-15T21:22:59.399Z",
+ "updated": "2026-08-16T03:50:10.705Z",
  "items": [
+  {
+   "cat": "ai",
+   "title": "Apple Turns to Alibaba to Help Build AI Model for China",
+   "blurb": "",
+   "src": "Decrypt",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qX2JyZi03YXlia2t6eWkzMXdEWWdpQUNLVlpBWWJzU3YwZW5Ec2FSOEFxQjVNdnJ3dUljWmswVEdvRHMzNDJOUmxvMzhpVGl0Um9DQmVLRG96WHJVdlZZaHJLb2hUUXBaZnZ1a9IBdEFVX3lxTE5IZG1Yd1lsVHU4N0xxZVF5Q3NXZXA3b2tSbXZBVFg2ejRlZUFuTEdrcjRucHYwY2ozd0ZnZW9Ta2o0QVpoUWN6MUY5Y0RPSWh0bmhrVWllbjFta2NvYjNQZ1pQeDYza1Z6UExidkktSXRtRXp4?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Detroit Free Press. . The World Humanoid Robot Games in Beijing brought together more than 2,000 robots capable of playing sports and performing other tasks.",
+   "blurb": "",
+   "src": "facebook.com",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTzJlaVNtclZOcURnQ1dJVG1XQk16bjlwUEJyd2hnQ2VYMnM4NmRCRFpOUzFqcEJyZjBXWGF4d0ZMelJvek1XZG9xMm9lb1Bmd0F3cENxaTlDMlhIbmVVV2Izd1FTNVNtb3B0M3otemd6TG5IUHluNmktbjB4U3V3RFpHSTdQUkJPcVJPLVBuWGZBeks5ZllwVDMyQ1BBWTh3Uy1lOExuajFxSklzOHNnZmhsLVVfRGUzRy1IbjEyTUhtWU5Ob2RMMU1wNDU5QzZtRGY3bVdfM19sdzk4YXBv?oc=5"
+  },
   {
    "cat": "ai",
    "title": "Alibaba AI Models Hit 3 Billion Downloads, Passing Meta, Google",
    "blurb": "",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZjdzU3AtQnFGVDExc1hfUWRTV3JpWHgya2wtSHFEU2t5d3NnYWZKb2hpY0JiYVF2cnFNeDF6R2FMLTh6SG1oMjdOd2ZLdlhlMl9MNVEwTVh4X29Fb0dTRWRlSXI1cm9RRXZtOThiUUVmcHhDQXB2VTQxVXNaZUk2Tk42cXItTDV4RE1aNXgyNWw?oc=5"
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkdXS05xRW1WQ2ItQmhUZEd1SVowVkJISVhwQ1Z5STF5dnJkV2pVRmExN1JoLXNEMkZKdGV1eGZnWnVvV2I1QllUZ3JJTktoeFdKa3JtY3NSMFlBRUYta3k5d2RJdnFzVUJIMGVGY2V0SThGTG94SlEzMl9KQWRsZkduN0RycGx1SjBGOVViQVNvbXE4TS1WdTU2MGhLNjhZLUtUVHM2WVF3ZGZKalBmOURR?oc=5"
   },
   {
    "cat": "robo",
@@ -19,8 +33,8 @@
    "cat": "ai",
    "title": "Alibaba AI Models Hit 3 Billion Downloads, Passing Meta, Google",
    "blurb": "",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkdXS05xRW1WQ2ItQmhUZEd1SVowVkJISVhwQ1Z5STF5dnJkV2pVRmExN1JoLXNEMkZKdGV1eGZnWnVvV2I1QllUZ3JJTktoeFdKa3JtY3NSMFlBRUYta3k5d2RJdnFzVUJIMGVGY2V0SThGTG94SlEzMl9KQWRsZkduN0RycGx1SjBGOVViQVNvbXE4TS1WdTU2MGhLNjhZLUtUVHM2WVF3ZGZKalBmOURR?oc=5"
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZjdzU3AtQnFGVDExc1hfUWRTV3JpWHgya2wtSHFEU2t5d3NnYWZKb2hpY0JiYVF2cnFNeDF6R2FMLTh6SG1oMjdOd2ZLdlhlMl9MNVEwTVh4X29Fb0dTRWRlSXI1cm9RRXZtOThiUUVmcHhDQXB2VTQxVXNaZUk2Tk42cXItTDV4RE1aNXgyNWw?oc=5"
   },
   {
    "cat": "robo",
@@ -31,38 +45,10 @@
   },
   {
    "cat": "ai",
-   "title": "The ‘dangerous’ AI models are the ones saving us",
+   "title": "Safety testing was an obscure part of building AI. Then models went rogue.",
    "blurb": "",
-   "src": "Washington Examiner",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmFOLXNEdmRqWHRnSXF0b1NGWkx3dzR0MVBTZ1hZLTlVQmVOeURMSDNmR1J6c0Z1a2RaRW5ReWZqSXV1TXBjcHQ2aDIzTHFyd1FHb0NvaVBucERWcnhsQ2lOTG1Ubk1HZFpQM2RoeW1qNFpwNEVhbTZhOVBLU2FwLWtRdGFYWkRMTVFNMnZKWQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "The \"Schism\" in Humanoid Robotics: Hype Goes Viral, But Practical Application Has \"Short Legs\"",
-   "blurb": "",
-   "src": "Gasgoo",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT09vMGJySjBnQ3FORG56SURneW5iTGxsRV9paXhKUE1GSGFHY1ltd09iZlRkZjJ2MEk4MWNjbTRxd1pVVmhKVl9vTnZPMVlNaGFxSWY4Q3BMQ0xmM2MxR1NuZ0hZWHlTTFJPUzZWN1o4RWhSQmFVb2NZUmU0X2hucVZPT0VsVHlpdGpqaEYxUXJNQ3VlZnNhaG5RZm1aMDlfRWJpTGR6ZXhldHJ6RGhlMkdlOHh6cTd0U0E2YzRTeUd5dG1PM0U1WllCX2FPNXpzS0dwSlBtajRSUGIzU1lxV3JQWEk?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Artificial Intelligence: the hype, the dangers, and the resistance—Part III",
-   "blurb": "",
-   "src": "mronline.org",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTkZIQ254YnF1VlJBMm9iOE1zZWREVGVacjRXZFNfZFZ2bmlJeHBoTFdoRWc2R09Ba19qWHAxZmlMNG9qWnQ3S2ZfUWk4dFFqTUlDMnU2OThkU2x2TW8yaThpTmJIWndNVGlRbzJGWVBLSk5TSVN5dFlBQVVmbVNVdGNhNjBNcnZmUnNJdkc2WE9nRGhCTndBV1VQRnF4bEtsVE41TEVjQXg?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Study Explores Impact on Trust When Expressive Humanoid Robots Make Mistakes",
-   "blurb": "",
-   "src": "AI Insider",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVBQTXZHOFhQRTdoR0M2ZXhPa1NJbnU1Z0NnX1ZKNlhUWFdUTGphZnVWa1FGOHgyY3drbC1RVFd2N3lQMlpha1lCRnUxX3V5MWpfV3FudWV5Z3ZkR0VaaFNSZjlVdGY5WXpNdmQyTm50dnV6N3A2aXFnWkhXQjdaM1RZaVJzazk5OXY3eWR2WjBvRGdSS0FOR2NUVlFFZWxiRkN6VXZxa0V1WUVsZ3htU2p4djM?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "New AI model detects hidden signs of solar eruptions hours before they emerge",
-   "blurb": "",
-   "src": "Phys.org",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MWDJWY1Q0SERRMWdDSHFucXFUdzhZd000aTU2d3pTd3FHemthQWZKdWNaVjF3dFVib1h1cEFwR3puVVNMdmpvSVN6MnZsNjdjd0RqOGh4TlFUUHJNdUdVYWl0RVpibU90MTVMWW1RV0xlWlRR?oc=5"
+   "src": "Politico",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdVN4elg3T3hlZW1JNVpwN0tBWklxNlV6aG9pM21ILVF5MVFDU3d1Z3c0QU1OeTdXTkpoMU5rWFppVlQwSWd6V0NLN3pmeGNHSzhzTjJnbnFFZTE3Umhfd1R4ZXFtRFBMVzA3NEpCODR2VEFDQXR3bTA2alFCMHFIaWl3dw?oc=5"
   },
   {
    "cat": "robo",
@@ -73,17 +59,31 @@
   },
   {
    "cat": "ai",
-   "title": "CHAI creates work group to counter frontier AI model cybersecurity risks",
+   "title": "New AI model detects hidden signs of solar eruptions hours before they emerge",
    "blurb": "",
-   "src": "Healthcare Dive",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObVNwWHNrM0lHZUFuNHFQZWYtYy1aVC1BUlY1N2pPVlV2c3ljanJBNTY0R1N1RXoyRWRacFoyT0h1TF9yWnBTMXpoM24xa2NaaWV2YXdFbS14UzMzWUxLcXp0dkZWcHpYeTQ1dFVRRXMwZWR1LW81cEpfMmsxenZWRlVfMldTUVdINUhVUWhOVk9XbnpPYmZrRFFpOXZkMDhwZWRsa3Q0X3FQVEQwRy0wTDlBallfM3M?oc=5"
+   "src": "Phys.org",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MWDJWY1Q0SERRMWdDSHFucXFUdzhZd000aTU2d3pTd3FHemthQWZKdWNaVjF3dFVib1h1cEFwR3puVVNMdmpvSVN6MnZsNjdjd0RqOGh4TlFUUHJNdUdVYWl0RVpibU90MTVMWW1RV0xlWlRR?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Humanoid robots are already here—and they can crawl, breakdance, and backflip",
+   "title": "LG Bets Its Actuators and Batteries on a Humanoid Robot Built With Nvidia",
    "blurb": "",
-   "src": "Escudo Digital",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUtQaGNsUDRBNVhranVhbV92cW5VeG82dzlXNjBUSS0xWWhfSk9pMkF3Tk1nMUMzX1pRdXprSlhzSUh0MmMwbEZ2VGNELXVCT2gwcU9PdU1CUl9aTG1vS0NZaHdNNERoVFRyV1FNaXdURXFKZTFDOFZTNUhaWmxzdWFDcWtpWXpZSnAwMVlXekRXcXFJa3kyVzRNczRTQmdmQ25fa1R5S0cwMVJmWTRIa2hJM3VCazFkdlFsd3EzZjA?oc=5"
+   "src": "Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGtiLUJZdmhoZjNYaHBDS2g5dDlrSkJIenRuVV80Zm9paVJVdEFQb296dFd5VWpiNkNEYXRHZ1NnRFdKbXRMLXY1SnJCRE9NbzRGVV92UkVSbFlNUWVPLU94S2xILUhxOGt1RXFXMV9qQ3BFWjlQOWRIbWxxeUZEbXlGalFNNzlRTUNjZHNhNmdOUWZhenlVSXRzVW54SE1LdTJJ?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Artificial Intelligence: the hype, the dangers, and the resistance—Part III",
+   "blurb": "",
+   "src": "mronline.org",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTkZIQ254YnF1VlJBMm9iOE1zZWREVGVacjRXZFNfZFZ2bmlJeHBoTFdoRWc2R09Ba19qWHAxZmlMNG9qWnQ3S2ZfUWk4dFFqTUlDMnU2OThkU2x2TW8yaThpTmJIWndNVGlRbzJGWVBLSk5TSVN5dFlBQVVmbVNVdGNhNjBNcnZmUnNJdkc2WE9nRGhCTndBV1VQRnF4bEtsVE41TEVjQXg?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Over 2,000 robots set to compete in China’s World Humanoid Games",
+   "blurb": "",
+   "src": "Qazinform",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY1hjWm5yeGdkZVdKZkhteVVFSXlYV2VlRlRQenNLdG1SMzQxY0lXVE1ZLTZSM0V3amk3QlI5R0VqRmZqeXR1QlpMcC0yTjVLRkRPSnRMYkFGYklya2NCc0dpZG1WQm9Xc3Q5RkdZRXRGWWRKelVpM0pZZWlwMkVtcTFPemZLMmNVSUVZdXN1RGc4cGVnN0ZwVGtUYU7SAZwBQVVfeXFMT2NYY1pucnhnZGVXSmZIbXlVRUl5WFdlZUZUUHpzS3RtUjM0MWNJV1RNWS02UjNFd2ppN0JSOUdFakZmanl0dUJaTHAtMk41S0ZET0p0TGJBRmJJcmtjQnNHaWRtVkJvV3N0OUZHWUV0RllkSnpVaTNKWWVpcDJFbXExT3pmSzJjVUlFWXVzdURnOHBlZzdGcFRrVGFO?oc=5"
   }
  ]
 }
