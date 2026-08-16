@@ -1,12 +1,12 @@
 {
- "updated": "2026-08-16T03:50:10.705Z",
+ "updated": "2026-08-16T09:29:01.624Z",
  "items": [
   {
    "cat": "ai",
-   "title": "Apple Turns to Alibaba to Help Build AI Model for China",
+   "title": "AI models nearly erase female characters when they write kids stories about animals",
    "blurb": "",
-   "src": "Decrypt",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qX2JyZi03YXlia2t6eWkzMXdEWWdpQUNLVlpBWWJzU3YwZW5Ec2FSOEFxQjVNdnJ3dUljWmswVEdvRHMzNDJOUmxvMzhpVGl0Um9DQmVLRG96WHJVdlZZaHJLb2hUUXBaZnZ1a9IBdEFVX3lxTE5IZG1Yd1lsVHU4N0xxZVF5Q3NXZXA3b2tSbXZBVFg2ejRlZUFuTEdrcjRucHYwY2ozd0ZnZW9Ta2o0QVpoUWN6MUY5Y0RPSWh0bmhrVWllbjFta2NvYjNQZ1pQeDYza1Z6UExidkktSXRtRXp4?oc=5"
+   "src": "Technology Org",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmtvaXcyam5lRWtjYUFkbUdYN0tnZzlKdmxiQkpxdDBSb0ZIRXZTZXgzNUtoc3RUTGthTTFXSlp0MXdOalpmYmhzYWF2SEl1bEdUdEpya2lxZmxsTlRuZDdGMTg4M1FUYjRxMXNaVEN6dkh1SUl5dTE5aDlWeTFDVm9NUVJ0bEs0Q3R3bUMxU3B3NklOb3NMZ1BjMUdXbTUyOU11MlJhU3ZZRDVxemlTa3c4dHpkdGtkTEE2Vm9pYw?oc=5"
   },
   {
    "cat": "robo",
@@ -17,24 +17,10 @@
   },
   {
    "cat": "ai",
-   "title": "Alibaba AI Models Hit 3 Billion Downloads, Passing Meta, Google",
+   "title": "Alibaba AI models hit 3 billion downloads, passing Meta, Google",
    "blurb": "",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkdXS05xRW1WQ2ItQmhUZEd1SVowVkJISVhwQ1Z5STF5dnJkV2pVRmExN1JoLXNEMkZKdGV1eGZnWnVvV2I1QllUZ3JJTktoeFdKa3JtY3NSMFlBRUYta3k5d2RJdnFzVUJIMGVGY2V0SThGTG94SlEzMl9KQWRsZkduN0RycGx1SjBGOVViQVNvbXE4TS1WdTU2MGhLNjhZLUtUVHM2WVF3ZGZKalBmOURR?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Why robots that can’t communicate naturally won’t be adopted",
-   "blurb": "",
-   "src": "The Robot Report",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU1lFMnRkbEFRMkpldmt1SGN5TW1qYTk2LW5UNExEMUlDOXRLb19lTnQ0bFdYZkVDQWFIQVZSb1ZmbUU3MGJRMEZlTGhrby1QdzF3bU5fb25MbmhhTFBNeUxWR0dTMTFpYTdzaE9Nckd1elEwUGNaMGFBUHgwMWc2cXdKUUs1aFpOOWt0eVJYS2lvbXZ0VzZ2a2lMMDkxX3J2bmpVVA?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Alibaba AI Models Hit 3 Billion Downloads, Passing Meta, Google",
-   "blurb": "",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZjdzU3AtQnFGVDExc1hfUWRTV3JpWHgya2wtSHFEU2t5d3NnYWZKb2hpY0JiYVF2cnFNeDF6R2FMLTh6SG1oMjdOd2ZLdlhlMl9MNVEwTVh4X29Fb0dTRWRlSXI1cm9RRXZtOThiUUVmcHhDQXB2VTQxVXNaZUk2Tk42cXItTDV4RE1aNXgyNWw?oc=5"
+   "src": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQjRQdDJpQnE2LVQzUEs1UDNtUWxFR21VNkdXUEtxWVNibEJRbXI3V182Qk9GODcyZlVsckhWVXFRQnQ3N3VneGFORnNKb2dSeWg3VzFLNldHUlFyRUYxeWtTU2R2b0FJai1nVVhvalEyMFBEYmhESHpxTkdueUFvYXRXRG9mR0gtTm1HZkQtaXVOTDg3VUE?oc=5"
   },
   {
    "cat": "robo",
@@ -45,10 +31,24 @@
   },
   {
    "cat": "ai",
-   "title": "Safety testing was an obscure part of building AI. Then models went rogue.",
+   "title": "Apple Turns to Alibaba to Help Build AI Model for China",
    "blurb": "",
-   "src": "Politico",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdVN4elg3T3hlZW1JNVpwN0tBWklxNlV6aG9pM21ILVF5MVFDU3d1Z3c0QU1OeTdXTkpoMU5rWFppVlQwSWd6V0NLN3pmeGNHSzhzTjJnbnFFZTE3Umhfd1R4ZXFtRFBMVzA3NEpCODR2VEFDQXR3bTA2alFCMHFIaWl3dw?oc=5"
+   "src": "Decrypt",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qX2JyZi03YXlia2t6eWkzMXdEWWdpQUNLVlpBWWJzU3YwZW5Ec2FSOEFxQjVNdnJ3dUljWmswVEdvRHMzNDJOUmxvMzhpVGl0Um9DQmVLRG96WHJVdlZZaHJLb2hUUXBaZnZ1a9IBdEFVX3lxTE5IZG1Yd1lsVHU4N0xxZVF5Q3NXZXA3b2tSbXZBVFg2ejRlZUFuTEdrcjRucHYwY2ozd0ZnZW9Ta2o0QVpoUWN6MUY5Y0RPSWh0bmhrVWllbjFta2NvYjNQZ1pQeDYza1Z6UExidkktSXRtRXp4?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Why robots that can’t communicate naturally won’t be adopted",
+   "blurb": "",
+   "src": "The Robot Report",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU1lFMnRkbEFRMkpldmt1SGN5TW1qYTk2LW5UNExEMUlDOXRLb19lTnQ0bFdYZkVDQWFIQVZSb1ZmbUU3MGJRMEZlTGhrby1QdzF3bU5fb25MbmhhTFBNeUxWR0dTMTFpYTdzaE9Nckd1elEwUGNaMGFBUHgwMWc2cXdKUUs1aFpOOWt0eVJYS2lvbXZ0VzZ2a2lMMDkxX3J2bmpVVA?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Google launches Gemini 3.7 Flash: What’s new in its latest AI model?",
+   "blurb": "",
+   "src": "The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNnlpVzN3ck02cGM4X0dUVVVaMGszclBFUVZzYnZIanZrRWx0Qkxmd1VQNkVCdno2OV96MHZHODNWOVViLUw5X3pjLUdjRzhrTElJS0padlZialdBQ2dyY0trRFQ3Rkxjekl5V181dC1iVnlZRENWTHE5S0tRUzVRMU9hZC1XTnUtVlVrOEYxano3eDg1VTBZMG5fZ2FBV2VsMnEtWG8zY296QVlndUNzNGtRYzB5R3pIN3plcHpqTzV1VkFBYjlCTDFuUFh2Y1NUUUt1ZTk0LW4ybU1L0gHjAUFVX3lxTFBRZjdiaW42OTdsRF9GQnVmdDV6VFJtVUdSNXB4VThzS0xpRU1hTGRtSmpoSF9zenVfZmZDN1pqSVFBLTBPSUlrRjlWazVKcTRJakVmV2hTaGlrU09Zak9va2JENi1TMWxmRlJjWk1oa2huMkc1WkQtUTlxOExrbW5MOEFyY3YzU3h4Zl9xdTF3UHg3NVlWMjdfbDNJckJRZ0NrcUVxcjVtWm02aTY5NHVDTmdBMGNBQWg5R0UwNkdReV9xREhqcGRSa1c0UTRIR0JhWUhuMFBsZlI3UWQtYXE1UkNB?oc=5"
   },
   {
    "cat": "robo",
@@ -61,29 +61,29 @@
    "cat": "ai",
    "title": "New AI model detects hidden signs of solar eruptions hours before they emerge",
    "blurb": "",
-   "src": "Phys.org",
+   "src": "phys.org",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MWDJWY1Q0SERRMWdDSHFucXFUdzhZd000aTU2d3pTd3FHemthQWZKdWNaVjF3dFVib1h1cEFwR3puVVNMdmpvSVN6MnZsNjdjd0RqOGh4TlFUUHJNdUdVYWl0RVpibU90MTVMWW1RV0xlWlRR?oc=5"
   },
   {
    "cat": "robo",
-   "title": "LG Bets Its Actuators and Batteries on a Humanoid Robot Built With Nvidia",
+   "title": "Robot participation quadruples for 2nd World Humanoid Robot Games in Beijing",
    "blurb": "",
-   "src": "Startup Fortune",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGtiLUJZdmhoZjNYaHBDS2g5dDlrSkJIenRuVV80Zm9paVJVdEFQb296dFd5VWpiNkNEYXRHZ1NnRFdKbXRMLXY1SnJCRE9NbzRGVV92UkVSbFlNUWVPLU94S2xILUhxOGt1RXFXMV9qQ3BFWjlQOWRIbWxxeUZEbXlGalFNNzlRTUNjZHNhNmdOUWZhenlVSXRzVW54SE1LdTJJ?oc=5"
+   "src": "The Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZEQyWFE3dUhTM180TDBBOFJUanF2aVplV1FVZW9XTkRVeXhoX2FrVnZmdUtKdGlDMnoxcXpRRkFIR1V1Mnh3a2owZHZmeFltM2xpRDJDNWlqclNtSTd2QTNYT3c2WkNsWkZxNnBTbHktNnhVbmwwdUplQnN0cllZV3ZhemdGcmtPNXFLZXQ1WjZaaDlsb2M5WEJUdWtIZHZmSzVCUTVOSjY1U3hycEE?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Artificial Intelligence: the hype, the dangers, and the resistance—Part III",
+   "title": "Safety testing was an obscure part of building AI. Then models went rogue.",
    "blurb": "",
-   "src": "mronline.org",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTkZIQ254YnF1VlJBMm9iOE1zZWREVGVacjRXZFNfZFZ2bmlJeHBoTFdoRWc2R09Ba19qWHAxZmlMNG9qWnQ3S2ZfUWk4dFFqTUlDMnU2OThkU2x2TW8yaThpTmJIWndNVGlRbzJGWVBLSk5TSVN5dFlBQVVmbVNVdGNhNjBNcnZmUnNJdkc2WE9nRGhCTndBV1VQRnF4bEtsVE41TEVjQXg?oc=5"
+   "src": "Politico",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdVN4elg3T3hlZW1JNVpwN0tBWklxNlV6aG9pM21ILVF5MVFDU3d1Z3c0QU1OeTdXTkpoMU5rWFppVlQwSWd6V0NLN3pmeGNHSzhzTjJnbnFFZTE3Umhfd1R4ZXFtRFBMVzA3NEpCODR2VEFDQXR3bTA2alFCMHFIaWl3dw?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Over 2,000 robots set to compete in China’s World Humanoid Games",
+   "title": "Chinese humanoid robot maker Unitree powers up for stellar Shanghai debut",
    "blurb": "",
-   "src": "Qazinform",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY1hjWm5yeGdkZVdKZkhteVVFSXlYV2VlRlRQenNLdG1SMzQxY0lXVE1ZLTZSM0V3amk3QlI5R0VqRmZqeXR1QlpMcC0yTjVLRkRPSnRMYkFGYklya2NCc0dpZG1WQm9Xc3Q5RkdZRXRGWWRKelVpM0pZZWlwMkVtcTFPemZLMmNVSUVZdXN1RGc4cGVnN0ZwVGtUYU7SAZwBQVVfeXFMT2NYY1pucnhnZGVXSmZIbXlVRUl5WFdlZUZUUHpzS3RtUjM0MWNJV1RNWS02UjNFd2ppN0JSOUdFakZmanl0dUJaTHAtMk41S0ZET0p0TGJBRmJJcmtjQnNHaWRtVkJvV3N0OUZHWUV0RllkSnpVaTNKWWVpcDJFbXExT3pmSzJjVUlFWXVzdURnOHBlZzdGcFRrVGFO?oc=5"
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSENjb1cza2hQbmdXeGo1MjBzZHNZYmV5aUVkWjF5Ump0LU5qdXZReXh6NTV2Z0RITE04ZTU2OHZRWjM1VTB2SHFlaFVwbGdVVlIzdUE3ZEkzWm5TY29INmVmVXBSS2l5dlZ4Znc1RF80N0pTdFVHWlUxUW50ZHpfTC1vb2NaZXJ3VTFMeGVHUVUteXF3UEs1SHZBMmZHcjJlTGR5SGNOMHo5YS1HOXNXM29zMU5mME1Ma3JMVzdpN0NkQQ?oc=5"
   }
  ]
 }
