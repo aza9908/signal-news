@@ -1,5 +1,5 @@
 {
- "updated": "2026-08-17T15:27:09.886Z",
+ "updated": "2026-08-17T21:27:28.757Z",
  "items": [
   {
    "cat": "ai",
@@ -17,38 +17,10 @@
   },
   {
    "cat": "ai",
-   "title": "AI Model Predicts Gene Mutations and Biomarkers Across 32 Cancer Types",
+   "title": "Nvidia Releases Nemotron 3.5 Lightning Open AI Model",
    "blurb": "",
-   "src": "Clinical Lab Products",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY3c3OVcwbENMbTdXb0FCTVVFUXotdC1sb2ZNTk1RZFJxZEhpZU9aakF0RkJuM2ViV0R1Y055dG5WVTlsNHc3anFlcTg0MHltRjZrcWtDamFVX0d1Vng1MDVNMEw3a2ZQenBnMm9pZ1p3WnN5b1c2a29HVmVPa0s1MGxFUEdpaFh1d3J3RlVpOFZmamxOcjZhN1pkWk5uSTVwVnVhQ2F2d3lsTHZrelZ2WTdQangzWWlCdEhTVy1yUTI?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Ban on Chinese robots leaves U.S. startups stranded",
-   "blurb": "",
-   "src": "Rest of World",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPYXJPYkRTbGtMYjllRUlEU2ZiN0s4OXR2amM2ZE90NEVvbkFxOW9lbjRra0dlRzRmbDZNYk0yUktOT2JfY1I4aXpGSmJmaE9ZcHl4RjhvQzZheFZpNHdqLUNfbzAwTm52RUN4ZA?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Opinion | America is arguing over the wrong AI obstacle",
-   "blurb": "",
-   "src": "South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUDFBU2ktSGVWSjF3QUphd052TmVKT2E4UEhvN1FkUjlNbEpIeWZkOHBDR0tncGdSMzZfZWxIS3F4NmpjWHB1UUxYR3JVZVpSX2ZQaS1vR281TlNib0ZLZjFTVWp0TVNJeFUxeDlEUWY3N2hUZmkwQ3pSbm1vZkNqRV9TUlZEQ1liN2h0bXhLeEFxSmdXSEJWTW1KQk5pd9IBngFBVV95cUxQZ3gxZFRWeFAybnZIN3lsY1QyTEstNWFfOUZoUHplSi1WNzd4Yi04cm5FOW54WklqZnc3eG1Tc3hicmxpcXA2eUxicXJBZ1V3RG5DNmRGN1lBNzRXVHBwRmltOFBjRWctVWhxeW81VFg2OXlZUW0yUi1vRGRGQ3ZURFFJUEhvWEJQLU4xZzJQTVhZcm9ocGZXUTdsdXp4UQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "5.11-foot humanoid robots could help monitor rugged terrain along US southern border",
-   "blurb": "",
-   "src": "interestingengineering.com",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTXFFU3RWaHZBeUhZMHZ4Uk5oTDE5Z3dMdTVCN0hOWVVuVVozNjgyUDdtNFpUaVd6Z24zQkI3VV9BY2E3N2c3OFBFRWlkaGZ5Y25iZ0U1bm1tUlg1eUp5Z1JVdkp5RWVRRTRjMmVCVnJ0UzVmemdVUmluRWhuYVZJVFpOdS1pVDVkSFpsaVBvVEh1TU1aLW1tMElWZnZ2eGRnaHdWVDhja3dSeXMzSk1VdUV3Tl9LZGtMOHAzdV90NDd3bUNtVlpYdjZUdw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Lehigh researchers say AI can help water systems plan",
-   "blurb": "",
-   "src": "The Morning Call",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTHVCdzhna3IyUkVlanEwTTR1ZHh5MlNxM0lVUXE1Mmh4TENFTGN4Z1FwZFJJejRSNDJFTjN2SmxjYngzbF9uMnhIUUcwUVVnbDNFVjN3MzhycFUxdVkySWVQa01tTmZ5NERjTVZGU3gxMnV2ZGdueENCX1FlTWlhMDhFY24tWUYtRGdUSWxkVXFsbWw1VUREaDcxbTk3dHFtZjJRdFhMbzNhS2tnNW5HZjNhZHo5RWdGRzYxM0ZYei1VZmpjSHNn?oc=5"
+   "src": "Campus Technology",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQekg2MkJ0YUxhcE0tVkI1SVNfZkczRUcyS0J5LWw4RmFDRnFuNlRiYkRpdlliNUY3cjRRNTRIS0VHNEJpQy1TcTZNXzRVeElFVnNMLUhtcEJpU2FrQ3E3SFVOUDY1UmVoaDVZQTVwQmowYUs5VVRIekZZVzh2VmhQREVHanh5YUhoLTMxa0dlSE1WcWctMFhxU3h5Z1dmblgwMDUwRFdyQTdCbURUN3lselpoOXQ1UGpYTl81MA?oc=5"
   },
   {
    "cat": "robo",
@@ -59,31 +31,59 @@
   },
   {
    "cat": "ai",
-   "title": "Open-Weight",
+   "title": "Wispr Flow Raises $280 Million and Debuts Voice AI Model",
    "blurb": "",
-   "src": "reason.com",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1aDRnLWJTTHp0WnFYbnVJNmlEWVo4TkRBTm9vaFNYMnFvNTJBeGRQeW1pVi00T3NFcVdGTjJaQXYwSERDZi1SUTNwQVpKQk5fc0hobQ?oc=5"
+   "src": "PYMNTS.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ2NxZUh6VVN1NExJMTdBdGVRM2paYnpsenpKakRQWEMtQnJKRDZnNmdmbmR5MTJrcGtCWFFkVjhlbkhoRDFaNERlM0pfY2M3UzFlU2pLWlVxLWFFV0dfcU82cFQyd2JUbl9tZDkyaUdPWENSWTBYMFZFRUtPYktzTjFXMDhsZzhxWDB2N0hHZHpnRlhRZlg1ckNyNWM0UFY5Sy1QM0hlSmdyd0xS?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Power Constraints Becoming Brake on Robotic Adoption",
+   "title": "What Does the US Robotics Ban on Foreign Imports Really Mean? Here’s IDC’s Take",
    "blurb": "",
-   "src": "Rigzone",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2ROZmlnX1RWclFqdHBtaGpYUTlrM3NMU1FEUEZYalh0NncwR3Bqek9jVFpsaXNKZDVJSE9EZklnRjFyY1F6aUUwNFhWSGw3QUdtUWJhUmdNQUNsSmVQbVNOYlVoVGZmQ2pHUUNGUVczRjcxZ3hWcVZuQXNoVzBkVWsyQ0ZaNFRoODdQY093N2dOV3UtRjlDNXFZS1J5ZGNxWWRieWhYaUplRXh5Tnc?oc=5"
+   "src": "IDC | Trusted Tech Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85NTRfY0ZTMUNQVTZoemlVOGlCQXMzdC1YMUtiZDV4VzZXcEJqN2I5STdKYVJNTjNoZmU5d0tCS0d0czZTMkFFODJUTU5ZVkhPSktSNFdiSUROcGx3OTN6SnZSS0RBREEwTXdlWnduQWRvTWRnTHc?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Alibaba Overtakes Google and Meta With 3 Billion AI Model Downloads",
+   "title": "AI Model Predicts Gene Mutations and Biomarkers Across 32 Cancer Types",
    "blurb": "",
-   "src": "PYMNTS.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNnBoUUtCUy1kYy1JS18wSG9XcU1pM0daWFpJRWxMajJsNGsyZFJ0TEJvakFBQm1LSVAzR2h1VGk2OHdOS2dtQVdWdmdDYXFKVHdSbDRUTElHVmt6TjdsR0lYM1BxaU1DX3h4T1hucmZuemU3V2dOd1BlOHBrWGxFUlZERWljakFoOHBZdzR0cDNYNWFoZU9mSHZpWEwyX1h2U0RkLURiUnl4Tkd5bUVfcS1OcEtCeEhnaGRUdWwwb05jRnc?oc=5"
+   "src": "Clinical Lab Products",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY3c3OVcwbENMbTdXb0FCTVVFUXotdC1sb2ZNTk1RZFJxZEhpZU9aakF0RkJuM2ViV0R1Y055dG5WVTlsNHc3anFlcTg0MHltRjZrcWtDamFVX0d1Vng1MDVNMEw3a2ZQenBnMm9pZ1p3WnN5b1c2a29HVmVPa0s1MGxFUEdpaFh1d3J3RlVpOFZmamxOcjZhN1pkWk5uSTVwVnVhQ2F2d3lsTHZrelZ2WTdQangzWWlCdEhTVy1yUTI?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Unitree, China’s humanoid robot champion, lists in Shanghai on 19 August after record demand",
+   "title": "Ban on Chinese robots leaves U.S. startups stranded",
    "blurb": "",
-   "src": "The Next Web",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxS0oxVzJCOVVQQ0hLcVNOV2hfSW11ZWtfNW1mQ29qSWRzR1pMSU00T0NjTHp4Y29Fa3lraEhmVzdUM192dlZha1NqSk4wbzBqaHRBTkU4bHA3Sy1ydm1mUmExbFdqTENXbHZCSTkyRm4?oc=5"
+   "src": "restofworld.org",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPYXJPYkRTbGtMYjllRUlEU2ZiN0s4OXR2amM2ZE90NEVvbkFxOW9lbjRra0dlRzRmbDZNYk0yUktOT2JfY1I4aXpGSmJmaE9ZcHl4RjhvQzZheFZpNHdqLUNfbzAwTm52RUN4ZA?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "The End of the Single-Model AI Era",
+   "blurb": "",
+   "src": "Communications of the ACM",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11Ym5rZkNuSUxPYUFQMGFnSVVZY3BzT3AtanJESkhEWlFiekNtTVJWT2pyV3JWWHZpclZUcVZNNDhxa29Oa1cwYzJzV2lmWC1xQS1MQzl5ZU5ERFlvdnFaLXRxT0R6LVZ2NURJMmkxVzNjN28?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "How Generalist uses human demonstration data for robot learning",
+   "blurb": "",
+   "src": "The Robot Report",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVVuR1UxYmpvSzlfQ1RIdU9lZjdJVFNmem9uUzVlSmxzN085ZmthcmE1LXB2R1BJeHEtaHdqTGJETnU1SmJoVkpSUVo1MXJuZmMtLTl1dWFuZXluS1BOZURfWjJ3aDdBRzNtU2JSUExtMThjZTFFaFI0dUN2TXFUWVQ0WG1QdkphWWpmX25DSFpTMERHVGc?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Alibaba Launches AI Music Generation Model HappyShrimp in Beta",
+   "blurb": "",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ0I1QUZMdGdHUnV6VUstQXQ1UE9iNC0xSlZvWUpsUlFQMFM1TC1BcXgyb21sODJjdl9sQ3VRVnpqT1lKWHFNdi03SW1OTmh2eXFFVTZZekxSQ2RYZGhMRV9ocmVrZ196VUlsQUN1VkVLRjR3eVdpdUVXejBLTk9RNm9YNDFLQ2FKTkI3QklFSnpocE9XYl9LWklOTE9OMm5lakE?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Celanese, Vigor Partner on Lightweight Humanoid Robot Joints",
+   "blurb": "",
+   "src": "PlasticsToday",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDlNRlRlbnQ4dzZmMGxmaVVQMlBJa2R6RV9FMTVILUhScndwUThUWnVKRkJES0kwOW5fSEFVVlItMHBaMkNWNE5iQmJNUndxUmptSExTSEJjWXBmZVNRYzZlbkdTZ3lVM01BZE9BdGYxYWdDS3F6bFQ1RUQ2aUZTSlhGY2lrR0FQY085STNkMFkzX1RETTNOSDc3TnowVnZD?oc=5"
   }
  ]
 }
