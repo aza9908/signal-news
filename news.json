@@ -1,12 +1,12 @@
 {
- "updated": "2026-08-16T21:21:56.048Z",
+ "updated": "2026-08-17T03:52:13.952Z",
  "items": [
   {
    "cat": "ai",
-   "title": "How AI Models From OpenAI and Anthropic Went Rogue",
+   "title": "Stripe reportedly finalizes deal to buy AI model router OpenRouter for more than $7B",
    "blurb": "",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPazlkZTZjNzd1TU1YblhrODI1OUk5cklNMGp6Rm9HWVA5VDU1eWVNRFV2eVJacnVUNE5XY1NKN0tsVWpjeVFST00telpTdTE0cEpVZGh3Sm5YYk14NjhjN09NODRsenFvcjNHbEppTW00R0VKY3F5T1VVelk4RXJKcTNqSXhPY1FSWm9CLW02NFk?oc=5"
+   "src": "SiliconANGLE",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlhDTTFDM1ZNM2xoM2JqNElyR1JVN2lxQ0xqR2dJMlVsQUhqZkxNOUg1LVN0TElTcm03ZU1lczdYaktVdjZEMlVadjlUY2xvUGNvZ29YQUg1VlEtZnB0cUJNdlZ2Z2xBU3BHdWVMcEtJZ3JsSUgzLVZIZk91MDhWTlRUeUdvQzZTVGhYb3E5OFQ2OVlzMzJyclUyc3hfQlFVcFJBckRB?oc=5"
   },
   {
    "cat": "robo",
@@ -17,6 +17,20 @@
   },
   {
    "cat": "ai",
+   "title": "Alibaba Overtakes Google and Meta With 3 Billion AI Model Downloads",
+   "blurb": "",
+   "src": "PYMNTS.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNnBoUUtCUy1kYy1JS18wSG9XcU1pM0daWFpJRWxMajJsNGsyZFJ0TEJvakFBQm1LSVAzR2h1VGk2OHdOS2dtQVdWdmdDYXFKVHdSbDRUTElHVmt6TjdsR0lYM1BxaU1DX3h4T1hucmZuemU3V2dOd1BlOHBrWGxFUlZERWljakFoOHBZdzR0cDNYNWFoZU9mSHZpWEwyX1h2U0RkLURiUnl4Tkd5bUVfcS1OcEtCeEhnaGRUdWwwb05jRnc?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Four Ways Humanoid Robots Could Improve Manufacturing Quality",
+   "blurb": "",
+   "src": "Quality Magazine",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFNsV2JSdXlrcWxCQk5BOXY1bTJoTEUyUVh0b1FFVGZ4NGZLcnVkZndZTFJhc2EyNWp4V0kyTmloZTNodC1zQ0tNUG5SbTUzZEJkZURIY01KcjcxcVEwMGd4QnBJVWowV3IzVG5Oc3hDZi15Z3BieGtJWW9nckhMbmRWYW84SXJCWTBkYmc5Z3F5QnJmV0t0TmdVcDNINjBOdXMyUm1B?oc=5"
+  },
+  {
+   "cat": "ai",
    "title": "Chinese brain-reading AI model may predict depression risk 4 years in advance",
    "blurb": "",
    "src": "South China Morning Post",
@@ -24,10 +38,10 @@
   },
   {
    "cat": "robo",
-   "title": "FCC robot ban: Can you still purchase new products?",
+   "title": "Humanoid Robot Craze Fades: Real-World Application Scenarios Define the Next Era",
    "blurb": "",
-   "src": "Mashable",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1keEtraE5qVi1TanpzZ2ZIbFRxM0gwTmRoNV9XV1lVWkV6NjRTRzdvaVAxUjdaTzM3V09rbTlQX3hoRmZzZmNvanpTYWhEUm9aZnFJUk1ZWVE2MXczS2NpbU1GbVR5TGJwY2xMOWxVVQ?oc=5"
+   "src": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHSDU1WXdvWDZ4dHh2aTJobUlPcHFlYVdtT3pYUWY2ZkRpV243eXlWNlNyejJmQjRDblowVk13ZlZGUHA0UHFQbzRVMElsbUNDNnV3?oc=5"
   },
   {
    "cat": "ai",
@@ -38,17 +52,31 @@
   },
   {
    "cat": "robo",
+   "title": "Nvidia CEO's daughter to visit LG factory for robotics talks",
+   "blurb": "",
+   "src": "The Korea Herald",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YcnhvN1JYWG1fakJtUGpaek1MZy1uZnB4Y211b0xSdWQ2LVBwSDQwRWQxY2dELUV0ZTM4Q3RhaXZqdVBrSUR4UzNHRmpGLXNMQWg2SEQ0VQ?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "New AI model detects hidden signs of solar eruptions hours before they emerge",
+   "blurb": "",
+   "src": "Phys.org",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MWDJWY1Q0SERRMWdDSHFucXFUdzhZd000aTU2d3pTd3FHemthQWZKdWNaVjF3dFVib1h1cEFwR3puVVNMdmpvSVN6MnZsNjdjd0RqOGh4TlFUUHJNdUdVYWl0RVpibU90MTVMWW1RV0xlWlRR?oc=5"
+  },
+  {
+   "cat": "robo",
    "title": "America Wants to Make Its Own Humanoid Robots. That Won’t Be Easy.",
    "blurb": "",
-   "src": "nytimes.com",
+   "src": "The New York Times",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BMWs1b2kzUklBS0RLWFFyQ0JsTUtCdFVQOVd3V1RaQ3E2c2tnaTJrQzJVRUlGQjUwZWVWaXF6cVlmV0NFMy1PdVNvMHZ2QW52VVk4cEJwXzBrcEdFdk1URnJrMmU2ZzRLVXVQeWY0UkxiSU5VM1JkaF9aZHI?oc=5"
   },
   {
    "cat": "ai",
-   "title": "This platform gives you ChatGPT, Gemini, Claude, and 17+ other AI models for life for $54.97",
+   "title": "Master These 5 Essential AI Terms and Stay Ahead of 90% of People",
    "blurb": "",
-   "src": "Mashable",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTm5PSHJsY3pnZGRRbXdHNERNMkxIeVRTVGlrVzktTTAwWVY5RHdvZkVNSkJMenBLdUdMdFlBQ1kxdUNLQmF0VkxkYUFQRlVRRkV6TzFJcTE5QkRCZG15ckFRaDJwbkdMZ3Exby1paHBfaU9SRlNTZlJKYUc5SURNNzJzekQtLThsUWswZFdqR2VZQQ?oc=5"
+   "src": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvVEVKSWlkblVpWjZMaXo0TDZIVDhSMzVaWEVocHpiNjV0ajdBY1NrbjRpYk9Oam9PazhFamRpRW1zYURTUkR0SDBldWpZRm9LSmRz?oc=5"
   },
   {
    "cat": "robo",
@@ -56,34 +84,6 @@
    "blurb": "",
    "src": "CNBC",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHowNUFfdlRvSktyMXpFaFVpS2pCUUpQZVp1N2QtejViZHJXMUJOSTc4Y2lxU2tSVWVkZUtpZ2RtZkt1TTZSWHNDNmg0bW9tQ3I1dGJiWkZBeUh6SklvckZvYWNqQm02VGlEM2JRaWMwVTkzVnlDa1NObnhLQ2xzdzVQcTh5ZGlVSzVfc9IBkgFBVV95cUxQb3NXTHJETk9mcWVwaTQ5aHBhX3RqVEplTzB4dWtfV2JTdzV6LUpkcFBaYjdXWkhrLW5XSnJjeE1aSUhwT2tnNGVNNXNfZ0ZvaTdYaXFXcGFVeFRlZVB5ZzN2bDA1dTM2NkJxaWpkdkM1bXlLM0FMWjFhVW9ZbS03TVNNejlIanNvalZHemNBdEhOdw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "People Are Turning to AI for Mental Health, California Wants It Banned",
-   "blurb": "",
-   "src": "Decrypt",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeEV1TE5mMUFFQVlWVnBKSUt4VmxJR1gtdUZ1TFd3Ylk5OXJ4a2tnNll0WndFNTY1TVo3UVNEN2dwUi1lRFJXdnhnUHJpWHhyb0U3WnRueHdob00zdEJaaVBDbnhqend6RGowMDV2LTdDdEcwci1zaXJhaHpuUzNIc2JSZFNzUQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Chinese humanoid robot maker Unitree powers up for stellar Shanghai debut",
-   "blurb": "",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSENjb1cza2hQbmdXeGo1MjBzZHNZYmV5aUVkWjF5Ump0LU5qdXZReXh6NTV2Z0RITE04ZTU2OHZRWjM1VTB2SHFlaFVwbGdVVlIzdUE3ZEkzWm5TY29INmVmVXBSS2l5dlZ4Znc1RF80N0pTdFVHWlUxUW50ZHpfTC1vb2NaZXJ3VTFMeGVHUVUteXF3UEs1SHZBMmZHcjJlTGR5SGNOMHo5YS1HOXNXM29zMU5mME1Ma3JMVzdpN0NkQQ?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Alibaba Earnings Preview: AI Model Downloads Surge, Passing Meta, Google",
-   "blurb": "",
-   "src": "Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb29mVGQ4UDNKMlNfcWZFczNadjFtU2U4aVBHQUxDNm9fVHpuV0U3NTR3cVhDTXVzYzljV21jSDZHSWdOaVpueWQxbmdST3pNVlAxdGJDc3FCY1k4N0Q1aklZR1RUZTNZRjFXUXRaUEd1MmFBQ3llbjViUFZoR1R4M3R0Q3IwN2FCUGJCYktWSVlDQUk1eE92Z2I5SXBmODR0QXN0bzVKWk9INVJYMS1iSWM3ak02TkxwNEdiUVl6Q1NrLTVacnZiVg?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Detroit Free Press. . The World Humanoid Robot Games in Beijing brought together more than 2,000 robots capable of playing sports and performing other tasks.",
-   "blurb": "",
-   "src": "facebook.com",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTzJlaVNtclZOcURnQ1dJVG1XQk16bjlwUEJyd2hnQ2VYMnM4NmRCRFpOUzFqcEJyZjBXWGF4d0ZMelJvek1XZG9xMm9lb1Bmd0F3cENxaTlDMlhIbmVVV2Izd1FTNVNtb3B0M3otemd6TG5IUHluNmktbjB4U3V3RFpHSTdQUkJPcVJPLVBuWGZBeks5ZllwVDMyQ1BBWTh3Uy1lOExuajFxSklzOHNnZmhsLVVfRGUzRy1IbjEyTUhtWU5Ob2RMMU1wNDU5QzZtRGY3bVdfM19sdzk4YXBv?oc=5"
   }
  ]
 }
