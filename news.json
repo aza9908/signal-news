@@ -1,6 +1,34 @@
 {
- "updated": "2026-08-18T15:33:39.928Z",
+ "updated": "2026-08-18T21:26:39.158Z",
  "items": [
+  {
+   "cat": "ai",
+   "title": "Can AI \"Understand\" a Fundamental Concept of Chemistry?",
+   "blurb": "",
+   "src": "USC Viterbi School of Engineering",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHhSMDI2YmxHcWFJTUsyNHNndzllb2d0RG5HMUEzSEVPcm5IMmV4ZGJua1lEZnZwa1VOUlpKOUx3QlM0Z0JmVHM0eGxFdmF4b1pwZ0Y5RTJoa0dmUEZlUlpXVU9kNHRRakk0ZGwzcUZONVBjUWtoWXpmY3JCS1drQi1STGlOMXpUZWpkSHVTV3ZycW1zLS1DblVmZGY?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Department of Homeland Security Seeking Humanoid Robots to Patrol Southern Border",
+   "blurb": "",
+   "src": "Futurism",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV1VKOEtwbU5Xd2NRU0FKNldfdDhSS0diQjh0bGdxbFVwVXVVVmplOVNDZ1RMR28tOHk5TC1PbllPMkRWMlU4ajRHVGN1LWlfekdheXo3VlM5QWRrcTN5ZVRHbmctODdhOVVmbDR1T08wb1lHUTdGSTkyOUlSZE0wemJSWHkyNzZYeFREZUJvQTV1RUJ3TGR1RFc5Y01iUmJmTThsNGd4ZnJwMDhUM2lvcTY2NU0?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "When AI art has no author: Study finds generated images often can’t be traced to training data",
+   "blurb": "",
+   "src": "MIT News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZTZpTDNuME1qYU1VZkkySkRzSURWQTN0R1Z6REJDYmhSR3NrMVB2UEpDc0tLanFUM3JwX1c1eWNxWjBEZGs3M3djbDNzQlVtTW1BbWhYanhuN3Rob3AyVjluUTdTdFVkTWdNb3FwU1FSMmI0WE1wRjFtbnl1MWhXSVJBLXdrWVBxeW4zTDZzWjFsZG9ZejJQM2pIYkh2Rmp1X3EteFJkbDZobTVFMG94dA?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "The Humanoid Robot Revolution Is Missing Some Parts",
+   "blurb": "",
+   "src": "CNET",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3AxcUFGNUF4TlpKUTd3eFA1VVlseUhKQXAyRGVseDJJUzQyY090MlJVelN3d1BlQnBXT0pjdW9zckNnY2VXaG9jbWk3Ykx3alNJaWV5TWtaYjFFRnFjaG9ZYms0Qjd4ajdITTl0TnZCekNZUW15d0EwWnR1blpUTGk0QkFTakZSdTNGdDB3?oc=5"
+  },
   {
    "cat": "ai",
    "title": "The Powerful Chinese AI Model Experts Warned About—and Waited for—Is Here",
@@ -17,6 +45,20 @@
   },
   {
    "cat": "ai",
+   "title": "GenBio Launches a “Virtual Cell” AI Model",
+   "blurb": "",
+   "src": "Lifespan Research Institute",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xR1hXbzJTOFFYX01INl9JS0dFUEp6NHB5NG1LeWp2bkdIRTZqZFpZLUtIVk5KczNLSTNleFI4V3Q3cE8wR0Ztek9QUWVhNDBoRFJ4elpHeEZBOVpBbkhDUzJ0VklRYmx5RG0yeQ?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "DW News. . Meet \"Superman\" - a new high-speed robot from China's Unitree. The reveal comes just days before the company makes history as the first general-purpose robotics firm to list on mainland China's stock market. #dwnews",
+   "blurb": "",
+   "src": "facebook.com",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYWtTMXlmR2lQOFd5MElqVUJBVjU5dWdhUDJZTjVPMktOU2FyRnREanVwM1g1UjdOZjNlX0p2NDVRYTNQVjFOMnlLbW43NzdjNU15U3N3M1ZaTnVPbG1YaEJhNWpTa25HdHV1RU53dHg4S1BxZ181VGZsN3hFN1hhRWxvRWFjMW1fdFRPYk9pcC1BZEdWQXBuUnhnUkdsN0JyVlB1dzUzQmlFVjhXVnBTUnBUcVZmX2RBdFpEdEpMcXE1X05ubXZ0V2xZdktnVzdfY2J2RHlydmJYNEFOS2xvYw?oc=5"
+  },
+  {
+   "cat": "ai",
    "title": "Apple Develops China-Specific AI Model As It Prepares Apple Intelligence Launch",
    "blurb": "",
    "src": "Hungarian Conservative",
@@ -26,15 +68,15 @@
    "cat": "robo",
    "title": "US$6.59B Market Opportunity for Sensors in Humanoid Robots by 2037",
    "blurb": "",
-   "src": "idtechex.com",
+   "src": "IDTechEx",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdWJ5RVJ3NDJSNGRRODVMRUJHV25ySHRJNDBRZV9SNThoVzctX0VDcGZxZ2xHWjJ1NUgtbC1ndEN1QURseWhhbFA1cHltckRUY0xDWFdnUVVvQ3hHWEo4a0ltN1NTUWZJNG9LTmtfSktXYmNnMm8xX2RzeTZJTXVoeE5wNkNadm8wY1ZncS1obXladmtIdVp6WkJ0dTFTaHZSb3ZUcEp0OWYyTi1NSENvMWhsd2laSTVN?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Google is buying all of Spirit Airlines’ data to feed its AI models",
+   "title": "Bridging the weather and climate divide with artificial intelligence",
    "blurb": "",
-   "src": "Channel 3000",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYkhFT1g1LVl5Vl9uTlh5NlJIZDJzMVVKQkxXUkszTWNkRFNjRTFaNWhsTk03eWw3QVlIMTY2NEdmblNNbVM0MUpqbXVqQ3pHNlVtNGRpY0E3OGd2TDgtcDNzN0pZVjhBQjlCVEJIcVRIb25CbGlFdDlEUGRwdGpOVWRpbzJwb3RLNURzNHhIak9kTV9idjdMMmFSdlctNzlGX0pCSTc1SHBMZjladkl2dy1hcnMyNFpuWE5xUkFfLWpRZ0szZzNKVTZlSkx6NmNXOEpYbHZ4MklZWDh0aE9GdlJ4REdBZW1DTkdn?oc=5"
+   "src": "Nature",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DbWFQZTZZSXFpZFVuS3NWU2xGaExLX294X0V0c25DUnBlemZNZXczSXVLRTJITkV5YnoyQzlYNlg1bnk0dHd2dHdxZldHSm8zNmlZM0I1YW9nM2JlWXdJ?oc=5"
   },
   {
    "cat": "robo",
@@ -42,48 +84,6 @@
    "blurb": "",
    "src": "Interesting Engineering",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzl0alI1eUZjVFJkYkhFbzVxMlBMX1BnYnJQZU1RQjY5MC1XRV9KaU1VNE40MjdxVmtZS21tYW8tZEZPbmt4Z0liOFN0cXpSZF9zU0NMOGFUYWRac0xiVU9aeE9wU2lSYmoxTlByaEo4a04tSWw1UGVIbUlLdXdnVVJlQ19KZEtua2o0?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "DoorDash AI inquiry turns model selection into a governance test",
-   "blurb": "",
-   "src": "JD Supra",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wVWs1WV9Mb1pKVmQ4ZUE5bTNyYmFwcGRCV1JFQ1VpUk03ZGtmZjZ0RVp1YXNtSEpldG80cnRrQTBGWHhmWGdva245OXBDZlZjei1lUDJ2RDZZQ3ZidGllRFdJem8wNkxDa0V6YWhaWk9OVFBUTEtLZVRGeTJOYXc?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "The Humanoid Robot Revolution Is Missing Some Parts",
-   "blurb": "",
-   "src": "CNET",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3AxcUFGNUF4TlpKUTd3eFA1VVlseUhKQXAyRGVseDJJUzQyY090MlJVelN3d1BlQnBXT0pjdW9zckNnY2VXaG9jbWk3Ykx3alNJaWV5TWtaYjFFRnFjaG9ZYms0Qjd4ajdITTl0TnZCekNZUW15d0EwWnR1blpUTGk0QkFTakZSdTNGdDB3?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Alibaba drops a laptop AI model days before Meta’s move",
-   "blurb": "",
-   "src": "thestreet.com",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObm9wVmJjbVJXQ0RvMDhxWXZMU0pwS0VGZmV1aVA3NzNVeG1QWTFQTDZVV3l6Q0J2bm40ejFiMS1EZGJBa3lOTUhCMDRVaV9YZnVkakt6emt4NzFTOUdhMTlKekl4eVdENDUtZFJXWHAyQ3RteFRoMTE1THZVdE1DQmMxSW55UDg?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Unitree unveils a robot it says can run faster than Usain Bolt ahead of its IPO",
-   "blurb": "",
-   "src": "Business Insider",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTV9FTm5Lb2ZqN3ZhWjR6ZGFLbUd6ekU2WVZXUWU3alZWR25pM0dVcS0xT0hnUWZrS0hyV3p6aWN2b2RyaGlpc1NSUmhSd2VqeFA3WkwtN05rdTJOSjI5ekp5Sk91SlZJSzNadW03ck5KM2kxSDB4ZUN4U2lyZ0xSVlZFYjczU3BjeG8xSW9KWTBmX1oyZi1LNw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "AI models get convenient amnesia about source material as they grow, MIT boffins find",
-   "blurb": "",
-   "src": "The Register",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVzhkUnJqV1F2eUdMeGtyZGtxengwZ2FoM3Y3VWRDR1ZkMXBKempJYjZnbG5CRzJ0QkZibF9jaDZHdGY0S2czXzFmSHFPd0pGY0pVRnhhMk13UWNKTmlkN3V1cFVmSjloNmI2djlwUmkxZG83bkZZcEduSVQ3bEc2ZXhSaGNEaFJNTVVfZHJPclpZVUJFaDE3RENZTlhiQkVwb2dFbXp6eWFkME1rdnpXZXhseTN6ZWZRZWZ3bFhpUkFGdzNsblhoNzhMOFljeGNfZThvWUhuNzQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Seeds | DIGIT Robotics Completes 100-Million-Yuan Pre-A Round of Financing",
-   "blurb": "",
-   "src": "Gasgoo",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMFJXTzdFa1hORjBjUlpzS2dzcVlBakV3cTgteG1mcjVCcm9peTB1TXBSWXNGRm9kWWNtajMweGI5Z0VrQ3lCMmkycW5iOHd3Q1dzcVRkVnRpOHBnMjNYSElKalRvRllaNmJkbXBRQXA0YVpjZTB6bnIwQy1SNVRzSjlCYXUzRjh2dWR2NVh5WFZFZWRzR2dYOFBjZVlQQW9tYnk3QjBYLWhKbDdnbXVtNDAzekNUMER6enpRR0dwYW9MX2RtTHVNbGc4c3cwQQ?oc=5"
   }
  ]
 }
