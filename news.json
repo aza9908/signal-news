@@ -1,5 +1,5 @@
 {
- "updated": "2026-08-18T21:26:39.158Z",
+ "updated": "2026-08-19T03:48:11.622Z",
  "items": [
   {
    "cat": "ai",
@@ -10,10 +10,38 @@
   },
   {
    "cat": "robo",
-   "title": "Department of Homeland Security Seeking Humanoid Robots to Patrol Southern Border",
+   "title": "Unitree soars in Shanghai debut, a milestone for China's humanoid robotics sector",
    "blurb": "",
-   "src": "Futurism",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV1VKOEtwbU5Xd2NRU0FKNldfdDhSS0diQjh0bGdxbFVwVXVVVmplOVNDZ1RMR28tOHk5TC1PbllPMkRWMlU4ajRHVGN1LWlfekdheXo3VlM5QWRrcTN5ZVRHbmctODdhOVVmbDR1T08wb1lHUTdGSTkyOUlSZE0wemJSWHkyNzZYeFREZUJvQTV1RUJ3TGR1RFc5Y01iUmJmTThsNGd4ZnJwMDhUM2lvcTY2NU0?oc=5"
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ0pzN014Mm10emZneHNXYjBENjZ0VXFKamZHVUNpQ3hkYjdmU05wRWR5VW96TFowS21LYU5hd3poMUJJWnR3VHJIYVJQM0U5QktkWS1hS19OWlNDbjdGcFhUbV93d2ZKa2ZzdzBWTmJJYV9yNk1VNGlqVERldF9zVWVQS2RrX3FxYTJ2QW9NZERpSXZycl91TGxFUG1ZZUw4bmJIS2YyWWhaTGlDY0h6TXh5WGVYb0VVV0V6TjJGTkd6UQ?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "South Korea's national AI model contest narrows to 3 teams",
+   "blurb": "",
+   "src": "upi.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeG9RZjJQbUUwcVdiZjFiaHhnMGI3VDZielVXVlZDRTNSNHB2emZkdU1PVndfZ2pjTlQ3ZUJHc2M3aWl4ZjNsQ3dEd1R3ZER6UmNZanZDMm1BOTZnb050ZXpMbGVPemFRdklBUlpTM0swV3l6TlZNb3Noazc1R1U4NUxmVUdrZ3FhMXVSVFFIUl9vWTZmQmJuX0ZZX1E4VmYwN0pGZNIBqgFBVV95cUxQQ0h2WnpHMjRVeUd1aUZoQ05Pb1YyaGViMHBmWVctRDRGd1p4enY4dWdONlRLM2I0aURmcEFXeHdNblItWlJkeDRNXzZCcTVXelRGeFpDYlNyeHJpX0NrOWVHcGdXSU91UHhCb3Y0ODFmYjU5VXh5TDZpaGZPc21kOHIxSHdlRXVsQldnaElNNWJUd1ZqSG03RzdZa28tLTdMbEllNURHeXNVdw?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Chinese robotics giant Unitree soars in stock market debut",
+   "blurb": "",
+   "src": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LYTVEOXBXWHBjaDFwT01UNVhCTk41WkxqUXFfeVhFcEd6NUJKaWN3dE5jM3pnbThJTDRzTTR3ekotSGlmQmFWb2xORVBtejRHZXBHNHpLc09YUQ?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "OpenAI pauses some AI training after autonomous cyberattack",
+   "blurb": "",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa3pkZThyZXNILUxPWmJlYXowR0F3clotOTNhOXlncUM4OTJrVWowYlF5ZzFTbXBDVlVFeVpIXzgtU1NfS2xnRW1kVVBzM2UtOGRRZ0R6a0ZuZGhxWkl2b1NxUG56bU1CNmhFQk1yT1R6Qk5QcE5IMGp4SlZlcThQRTNfNEZVSUxjcDBvTXJjRTFCUXJ3UG5wUkVYdUVOdlNRVVZJRdIBqgFBVV95cUxNaVczV25XbXRnN0wzZHpFWGctazgxQXk2bWpCUUxOSDdmcGw5R3VkSU5Zb0doRVVFbEFiaXpWNTl5V0lzWEd6Ny1HdFdrSTFENU5IMUZoZVUyY2R2ZkFtSERZNTJCT3FiXzJyeDlRR2oxWjhoS3BScnU4MUFjT0xlQ2ZZV1c3Zjh5N2pnSnF1U3dFN1FDS1FPbklsT1hYZlZZdy1kbDUxOHc4dw?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "China’s backflipping robot maker Unitree pops 542% in Shanghai debut",
+   "blurb": "",
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUkwtX3hYUHVJcU5sNkpFd01YM1JBSnlVRDVBYzZMLXlteVFzZVlJTTRFWXFpSkF5U09aUFpyVUpDOFo5MWRxSTROYzlaV0doMGR0SVFwcjlKS3FaWEI1aHdJa1JiZy01UkQ5ejA0Z1dFY0JVMjNOUUFaNnlqTDR2eERWdG82M20xQ1RUNDlhUnljNHNPUGFYbUln0gGfAUFVX3lxTE8wUFNpYWZ4N0tBX1RXNWFWZUVhRlpTRGZUUHV2RVp4emxfbUlOam0tTHhEOUlfN3gwR0V0UVJlMWtBOFd6Vl9rYWFsWm1WbzJMSm1jYlZrMlhLZ3BNM3NZajBndXlNSUlpaTV2ZTVQSWZSeUZxZUh5M0ZrbFFUdEUxMjEwLWlCTlN2MG1sRkFKeXkzUURPb21pcEJma3NqUQ?oc=5"
   },
   {
    "cat": "ai",
@@ -24,10 +52,24 @@
   },
   {
    "cat": "robo",
-   "title": "The Humanoid Robot Revolution Is Missing Some Parts",
+   "title": "Georgia Southern University unveils state-of-the-art humanoid robot to redefine engineering education and research",
    "blurb": "",
-   "src": "CNET",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3AxcUFGNUF4TlpKUTd3eFA1VVlseUhKQXAyRGVseDJJUzQyY090MlJVelN3d1BlQnBXT0pjdW9zckNnY2VXaG9jbWk3Ykx3alNJaWV5TWtaYjFFRnFjaG9ZYms0Qjd4ajdITTl0TnZCekNZUW15d0EwWnR1blpUTGk0QkFTakZSdTNGdDB3?oc=5"
+   "src": "Georgia Southern University",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMUxQelplaGZmak5LSWhOQk40eVJ3TDRZQXp1dGJUSDEzTTd3WFRaaHdsUEoyZ1JRaWxRbmxpUm1ORGlqdEtXMU5DSFh5VjdrdXdYM3R6QkZWZGktUEo4SGprSnZFRjdfRWxDcVZsWFM3ck5YZUt6alRzUHIzcGtNbUZDaHROT3RjQ29SVHkzd3dUTDh5X0o4RjAzcUxHekxJTlREM2pFOE04NDFxVk1vOGFKb1hLNldQLWJxNkxTSjBoRENmSW1menpTSnhRbmcyaXBIVHl5aWQ4VDlnR1Y0YS1NaXc5bnJ5cUktVUx3?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "OpenAI slows model training to bolster security after Hugging Face hack",
+   "blurb": "",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeDJTaTlYUTJwMk9Ea25zUWNwU0xPTERvVTU3OEdzWUhQcEt4YTZFR0ZZZ0l3MFd6SHNiRG5fMGtkRGNZYmpQR25KR2FXUmVvTFVOVm44Ql8wZ2ppMm9ZZ19NOFJJYzFnbXJmbDQ4ZW5vTHhVU2VGMExGNVZtaWhiVml1ODA0dUhKQ2pKaDN3XzkySFVibXI2T2FEREMxSTBLYlBWbnFlNkl3V0lfX0NoYVZOaTdpdw?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "Unitree Robotics Set to Debut After $904 Million Shanghai IPO",
+   "blurb": "",
+   "src": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYjFjRGp5cnZHSWJiVGF6UER3Q0ZoRkgxQzN4UTV1d1JWaHZtY19CTjBlN18zVmZuWEdfRDBuN2ZZT1pvVktyallKTGpOOGZpWFRiMHozNXpaYVZIUzFSeW5fT2VtS1lCNl9wRkZuZHdfYnlHSDZpNUdwaGpPelA4NnNHa2gxVUxnS042bzlSaXBydTk4Tnp1NzBlQVQteEI2Ri1TcUxZN2RvTDRXVXNTWA?oc=5"
   },
   {
    "cat": "ai",
@@ -38,52 +80,10 @@
   },
   {
    "cat": "robo",
-   "title": "Beyond marathons and backflips, China's robots face a commercial test",
+   "title": "Department of Homeland Security Seeking Humanoid Robots to Patrol Southern Border",
    "blurb": "",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdHAyQ2ZVdVl6c0hsZDNmd2hCREZLMmZXekw5Vy1hLUFSRGluV1ZsR3h4MG5ueDZBZkdnMm5hT2F1RmhuaDgzNENLQVBoME5SX1FmMzdyUW1FRHdBWWttWnZ4R0dIejJkblhjZFFmWld5UTFYZkNTcjU4T3k0ZFR4clFWTzZ0OUI0NGVpbU00TW9nTlAxcm1CSlI2UEoydnlvNHZRU0tlZk91bFg1c2FnbURVV2RiVm8?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "GenBio Launches a “Virtual Cell” AI Model",
-   "blurb": "",
-   "src": "Lifespan Research Institute",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xR1hXbzJTOFFYX01INl9JS0dFUEp6NHB5NG1LeWp2bkdIRTZqZFpZLUtIVk5KczNLSTNleFI4V3Q3cE8wR0Ztek9QUWVhNDBoRFJ4elpHeEZBOVpBbkhDUzJ0VklRYmx5RG0yeQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "DW News. . Meet \"Superman\" - a new high-speed robot from China's Unitree. The reveal comes just days before the company makes history as the first general-purpose robotics firm to list on mainland China's stock market. #dwnews",
-   "blurb": "",
-   "src": "facebook.com",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYWtTMXlmR2lQOFd5MElqVUJBVjU5dWdhUDJZTjVPMktOU2FyRnREanVwM1g1UjdOZjNlX0p2NDVRYTNQVjFOMnlLbW43NzdjNU15U3N3M1ZaTnVPbG1YaEJhNWpTa25HdHV1RU53dHg4S1BxZ181VGZsN3hFN1hhRWxvRWFjMW1fdFRPYk9pcC1BZEdWQXBuUnhnUkdsN0JyVlB1dzUzQmlFVjhXVnBTUnBUcVZmX2RBdFpEdEpMcXE1X05ubXZ0V2xZdktnVzdfY2J2RHlydmJYNEFOS2xvYw?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Apple Develops China-Specific AI Model As It Prepares Apple Intelligence Launch",
-   "blurb": "",
-   "src": "Hungarian Conservative",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZVdYT0d5YjFsUHJXQ2p6YlhVZDVfT0thUk5YQnlXSUdUM3Fia1V6NlVCb3VMdExXQ0RkVVgtcF9UQWw1VW1FamItVlB5bUJ4X1hWa0J1RHBoT2pPQTNULWtpTzZPdnpHWnAxTVNTbDMyeVBBVkl1Zi1nemx6MTRNd0poZTRtYzBNOS1HUVowU0ladlE?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "US$6.59B Market Opportunity for Sensors in Humanoid Robots by 2037",
-   "blurb": "",
-   "src": "IDTechEx",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdWJ5RVJ3NDJSNGRRODVMRUJHV25ySHRJNDBRZV9SNThoVzctX0VDcGZxZ2xHWjJ1NUgtbC1ndEN1QURseWhhbFA1cHltckRUY0xDWFdnUVVvQ3hHWEo4a0ltN1NTUWZJNG9LTmtfSktXYmNnMm8xX2RzeTZJTXVoeE5wNkNadm8wY1ZncS1obXladmtIdVp6WkJ0dTFTaHZSb3ZUcEp0OWYyTi1NSENvMWhsd2laSTVN?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Bridging the weather and climate divide with artificial intelligence",
-   "blurb": "",
-   "src": "Nature",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DbWFQZTZZSXFpZFVuS3NWU2xGaExLX294X0V0c25DUnBlemZNZXczSXVLRTJITkV5YnoyQzlYNlg1bnk0dHd2dHdxZldHSm8zNmlZM0I1YW9nM2JlWXdJ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Why humanoid robots may not replace industrial robots in factories",
-   "blurb": "",
-   "src": "Interesting Engineering",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzl0alI1eUZjVFJkYkhFbzVxMlBMX1BnYnJQZU1RQjY5MC1XRV9KaU1VNE40MjdxVmtZS21tYW8tZEZPbmt4Z0liOFN0cXpSZF9zU0NMOGFUYWRac0xiVU9aeE9wU2lSYmoxTlByaEo4a04tSWw1UGVIbUlLdXdnVVJlQ19KZEtua2o0?oc=5"
+   "src": "Futurism",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV1VKOEtwbU5Xd2NRU0FKNldfdDhSS0diQjh0bGdxbFVwVXVVVmplOVNDZ1RMR28tOHk5TC1PbllPMkRWMlU4ajRHVGN1LWlfekdheXo3VlM5QWRrcTN5ZVRHbmctODdhOVVmbDR1T08wb1lHUTdGSTkyOUlSZE0wemJSWHkyNzZYeFREZUJvQTV1RUJ3TGR1RFc5Y01iUmJmTThsNGd4ZnJwMDhUM2lvcTY2NU0?oc=5"
   }
  ]
 }
