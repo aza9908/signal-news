@@ -1,5 +1,5 @@
 {
- "updated": "2026-08-19T09:35:52.571Z",
+ "updated": "2026-08-19T15:33:18.721Z",
  "items": [
   {
    "cat": "ai",
@@ -17,6 +17,20 @@
   },
   {
    "cat": "ai",
+   "title": "News Content Hub - Japanese AI model developed for processing underwater acoustics",
+   "blurb": "",
+   "src": "rivieramm.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQnFUUlM1bFpXWHBaUVBHajhUbmM2MmNZYUFoT09rY3FkN21xSG1ZTTQ1WVdtaGE1Rmw1QWM5cGo3YTl2U0Ztb1ZyU000M09uR1RSUGNqbTRybGVPOGtmX2NFNEtTUzZPMnFNMDFVYVFVUzNwZ293bTBlUFptU2ZLLU8zM0lKcjFhaFRiRTZqY1h2RHcydFB0aVJUZks2bWU4YmJDRnVvbG1NWjNpRWV5ZUN3?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "From robot dogs to helpers, China puts robotics ambitions on display at world conference",
+   "blurb": "",
+   "src": "abcnews.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWG4wT2h3aVU2NDRZQ3k1Z0RSZk13TkRfMTFRdktyRHIzaVNJMzZTdjYwX3puZEhkTmhidFVYWlYtRG5famxCc3V5U3hZck1kVHBZbG12QkdSX2dKZThGSmNFNkZLY1lkcDBoTFdWdURrS0UtcGVBRkQ2LVhwZktRUEpqUkM3ZUhCX3FhcVR3X3I2QXpIektzSmhySjFCZHFnallxQ24yb1BLMGfSAbABQVVfeXFMT2FqcFVSQnFuQ1R6OExzQi1uX2U1bFBpYkF0TTVDY3VTbkExMkVDbjVEdHR4ZlZUajRPQjVOZGdVRXowWUV4NWxGVjBmVHo4Q0RQY3ZQb3V4OWpFVW82RWFDQ0dVZTl6UHhwQk1VTTZzazBpMEQxMWc3WHRPZUNRbU52aU5mZHpTYlRhX2N5V1hxVXZSZGFScGhPNWJMTXd0Y0xaV2xXb1FUZUZjNXUyaXU?oc=5"
+  },
+  {
+   "cat": "ai",
    "title": "Can AI \"Understand\" a Fundamental Concept of Chemistry?",
    "blurb": "",
    "src": "USC Viterbi School of Engineering",
@@ -24,10 +38,38 @@
   },
   {
    "cat": "robo",
-   "title": "Unitree surges in Shanghai debut, a milestone for China's humanoid robotics sector",
+   "title": "Chinese Humanoid Robot Leader Soars in Market Debut Despite U.S. Ban",
+   "blurb": "",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMktnNC1kMTFZTU5YWEI4RmxxZmRCMndOcV9vZVVqa2pjU2hmbkI0bFpYUVlGTDl2ZFNjTVpsam1jNHUzT2s1a3RNdWRobVdBMnpydDU1SVBJZGp6bGtRQThxSzJiNUMtN1YzVlBaTk9aWkZGajFzNEVHeUUzRnFuVExWZFhod1hYWXhydDB3a19ndVJ2Mm5lN19EN3Q?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "From Prompt Engineer to AI Product Manager: The New Job Titles AI Is Creating (and How to Prepare for Them)",
+   "blurb": "",
+   "src": "Santa Clara University",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yc3FlaXRIMVhaUnJBSXo1b0I3YlhYektMX1RlWXlCeUxFYUZGbHBTalNSWDB2MmtHdDJ1X0EwX0UxVlpfM2IycXZUWDdOVC1fcWM4ZWc0UjhWX0k2ZjI0UEJPMnRCaXlRSUhfMQ?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "China robot makers flock to Beijing show, seek path to mass adoption",
    "blurb": "",
    "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ0pzN014Mm10emZneHNXYjBENjZ0VXFKamZHVUNpQ3hkYjdmU05wRWR5VW96TFowS21LYU5hd3poMUJJWnR3VHJIYVJQM0U5QktkWS1hS19OWlNDbjdGcFhUbV93d2ZKa2ZzdzBWTmJJYV9yNk1VNGlqVERldF9zVWVQS2RrX3FxYTJ2QW9NZERpSXZycl91TGxFUG1ZZUw4bmJIS2YyWWhaTGlDY0h6TXh5WGVYb0VVV0V6TjJGTkd6UQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmdkcXpfS1k2UmVHdmxLOFQ2UWF1LXROM2d3Zk0wbVUtSC1YbkxaNEZHNl9adVEwakVNN1Z1dVotcVc2YjZhOHh3cDBJZllMX1FPTTd4d1FLbTRSQjNOdzViZHNaQ200Tmt1UUo4bjZYYWVaTFlxaTZTcHRjNzRQX1JnMVBiVmQ3YUQyQzJaZk82aGFMUzczNDdYQTg0OGdxcFNMSnd4SnB6MVlfWXZYQkJnN0tBZlU?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Former Chicago Fed data scientist champions 2 projects involving credit decisions & AI",
+   "blurb": "",
+   "src": "Auto Remarketing",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbi1WOHBIdGxaNkhaMDFGUk9vTFQtRjFNUG5YTHFBemN2emhzQjlodXVDaUw4dlVKSWtKcGhWMDdPRU5jSzVMbzBabzVDVkJWTnlpdzVhSGRHTjZtT25RMHRwWHozZmhGRVRqVzdZVTAxVE9IZF8zbXJKREVtSENYcWxkMF9yTkFoWHBnOFR2TlAySmd0TjdET3FVOGNBUVREbmlFaF9ZMjM2S01mLVcwdHVleXJXTWQ0SU5PV3pzby1jcjkyclVCa2Jfa0k?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "China’s Unitree soars in market debut as investors bet on humanoid robots",
+   "blurb": "",
+   "src": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0ZwVGtGQW5JT3l6eG40S05hY3piWGNSYTNadG9ka25WMUJmTWVvX0xXNTJxUTdONDc2Y2dPS1V4UWRXQm5lT3lSSDhjejBKQTJ4cWZKUllyMTI4N2Z5U041eTlyNGxkcVlhczVjV193NDlPMl9vTzhQZHE1b2R2T2YyYVo1RHlZaHNvMU1JR3cxSnp4dWs4VUd1ZEgzZTdyNnJoVWlpelZCbWpuZnN5SEk0TlI3MUnSAbwBQVVfeXFMTkZOOEJUUnJmTGZIUC1lRk01RHVab01LbnZubFRtWHplWWdkMDcwUGVybVFERFlzbC1KTGs0bXVSNVJuSGVKMUpkMFdtcjBsUGZOaVBMaDdFYzB1bWJUZHJMT2lxT0lSbmxjblVidHV6ZklJMmdpVEwtWGNwYWdCSWVFeHlVTXdfMHoxazdUU1dXZ3VaR2JVTjVFa1dfUTllXzVwVy1mckRwaTdYQzQ2QUk1cFZLRVZiQks2dFU?oc=5"
   },
   {
    "cat": "ai",
@@ -38,52 +80,10 @@
   },
   {
    "cat": "robo",
-   "title": "Shares in Chinese humanoid robot maker Unitree soar in its Shanghai trading debut",
+   "title": "Humanoid Robots Need a Supply Chain in North America",
    "blurb": "",
-   "src": "The Seattle Times",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR3hFRFhkcF9rMWpDTUZQS3IyOUYzd0JRVVRqTkdQdmlRcVVvRjEycThPQnBhTjFLb2NmR0ltWjFKX2RzRXVGaUk4MjFmNURrM2oya1kzcXgyQWI4M0wwUjIzQzFEVGdQaTRtTl9IVEdOQk5IaG12VzUzYlFaX1BKVzR6ZWRmdGJva250NmFkclhUeWU3YUJ3Q1Y0WC1DSG9INFFRYkhPUHU3eFVRd3hrUWtzaG8zVFk?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "OpenAI pauses some AI training after autonomous cyberattack",
-   "blurb": "",
-   "src": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa3pkZThyZXNILUxPWmJlYXowR0F3clotOTNhOXlncUM4OTJrVWowYlF5ZzFTbXBDVlVFeVpIXzgtU1NfS2xnRW1kVVBzM2UtOGRRZ0R6a0ZuZGhxWkl2b1NxUG56bU1CNmhFQk1yT1R6Qk5QcE5IMGp4SlZlcThQRTNfNEZVSUxjcDBvTXJjRTFCUXJ3UG5wUkVYdUVOdlNRVVZJRdIBqgFBVV95cUxNaVczV25XbXRnN0wzZHpFWGctazgxQXk2bWpCUUxOSDdmcGw5R3VkSU5Zb0doRVVFbEFiaXpWNTl5V0lzWEd6Ny1HdFdrSTFENU5IMUZoZVUyY2R2ZkFtSERZNTJCT3FiXzJyeDlRR2oxWjhoS3BScnU4MUFjT0xlQ2ZZV1c3Zjh5N2pnSnF1U3dFN1FDS1FPbklsT1hYZlZZdy1kbDUxOHc4dw?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Shares in Chinese humanoid robot maker Unitree soar in Shanghai trading debut",
-   "blurb": "",
-   "src": "Bozeman Daily Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcl81NGYzdHJFTlVLbF9JMDZ2WHU4RGtQTHpjRTVOV0ZlWFN0Q1FqS1d2d2ZISTVGSnNhYV94cU5WaDlQS2VnUC1ZTHJIVjA4YngxckNEcnZiSGVXUE1ZZVN6d1FiTWNnZ0NfMHlYSjVGZ0hQdUcwOUpVNXlCOFlnWXZzZVhnTnZtTFJNYnhWNFlzekoyNUNRckxuNjUwU2pUVGlDWE5IUEdNX1RQSklzRjBtUEdtVXB5QnQxQzBaMVRrZ0JwVnR3RTFPZS03VVVSbnMzekUwU2tpT2xMcWFpaFIxNFRmS01hUFV2ZHNpSjA2SnhXcG1YU0xKRXJPNVFlUWZ0Qm9mMEhIT0E?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "OpenAI slows model training to bolster security after Hugging Face hack",
-   "blurb": "",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeDJTaTlYUTJwMk9Ea25zUWNwU0xPTERvVTU3OEdzWUhQcEt4YTZFR0ZZZ0l3MFd6SHNiRG5fMGtkRGNZYmpQR25KR2FXUmVvTFVOVm44Ql8wZ2ppMm9ZZ19NOFJJYzFnbXJmbDQ4ZW5vTHhVU2VGMExGNVZtaWhiVml1ODA0dUhKQ2pKaDN3XzkySFVibXI2T2FEREMxSTBLYlBWbnFlNkl3V0lfX0NoYVZOaTdpdw?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "China’s backflipping robots leap to blockbuster stock market debut in latest sign of AI boom",
-   "blurb": "",
-   "src": "NBC News",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc01mMTVZOGREN1lkSVh5cmI0X2FYY0dXeXFzNnV5SnpSV3M2VFM1OExocG1JQld3U0FxcXB3djl3amFrMHBQTWlPeVVldV9DZjVFVnZ6c1RBOTkyRW1wYjJNVmZCWlZRYVhnWkF3eUFObHhSNDVkWjAxNXpVMmxqTExSekk4QlhTc1g2X3RBRElQTWdINE5ndXJtUHRwWVlNdHB2dl8waWItYllG?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "GenBio Launches a “Virtual Cell” AI Model",
-   "blurb": "",
-   "src": "Lifespan Research Institute",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xR1hXbzJTOFFYX01INl9JS0dFUEp6NHB5NG1LeWp2bkdIRTZqZFpZLUtIVk5KczNLSTNleFI4V3Q3cE8wR0Ztek9QUWVhNDBoRFJ4elpHeEZBOVpBbkhDUzJ0VklRYmx5RG0yeQ?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "Chinese Robot Maker Unitree Soars 500 Percent in Trading Debut",
-   "blurb": "",
-   "src": "nytimes.com",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMjYwRGNLa09aWFNHdDhLcklGMXgwU0hMUnBnNU0zenJqeTcxbTd2VXRhRUQzNUtIS05Ob3hLLVhoeUkwTFFMb3ZjYmgwNmMxTEF0WmJNYVNnekhQZ2tteTFPZFMyMmltaEZHT0h4eWNYYTl2N1RF?oc=5"
+   "src": "Advisor Perspectives",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYmNzMjBkWDMyZHJlMnhWVlNIME5sbTBxVWdoWUlBYy1IS21oVmR5dkNobHhDQ3FNTWNXMUFEMzMzS3d0aXJwOUFIZ0hjSFAxS3VNWXZLbWgyN3czSUNHeGZWSzRSci04WmpOZlRRNFdlRnhheEhNS1RMb0JibHdmWTVFOEQtcjZNWjhuUWx2aVJiV3RyamJJTEhaQnNqcXdNTU00cHFn?oc=5"
   }
  ]
 }
