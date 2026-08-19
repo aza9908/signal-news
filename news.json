@@ -1,12 +1,26 @@
 {
- "updated": "2026-08-19T15:33:18.721Z",
+ "updated": "2026-08-19T21:27:01.151Z",
  "items": [
   {
    "cat": "ai",
-   "title": "Pacing model development in an era of cyber-critical capabilities",
+   "title": "Stripe to buy OpenRouter as fintech expands deeper into AI",
    "blurb": "",
-   "src": "OpenAI",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SUZWVTY5Y0p5QUZ2RHR2TmhUTkJNTTFkYXBjYWpLTVBjRDRtZW5DX2pLN0xNUXZIS0N5THhkYUV0WmhhNTBzc0RCeWQwZ19PdXhKa3lyRmt4UnRTVVQzU2JoSWdXd1FDRWxQSm5LYWRCR0Y3cWtlNQ?oc=5"
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlFodUNsWkh6b2Y2dTVORE9hWGVPUVhVMWMyQ1RuQTI2OXhYeGRzRG8ydlYzVFYyLUxPQ3lscjh0Mm43U01pcWhKanp3RE5oUWtsenh2NUlocmVDY0Z4MFFlYnhWZV92QWpSZ25MX3FDd3pfZUIwSFdQaTRZQXhfLWRfTnlsT3hzS0JJYtIBkgFBVV95cUxNQ3BuTzVGUXR4akhfSG93ZW5CMGF6SjBqOFl0S3lRc1QyeW82X3FtVEpzdmd6VEFwZjNjUDlqd1N4UmJWUk11UVRoWWppNlVQN09vakdjd013VjNheW1MVUNpWWdmd29fa2tuT1lHdkJqQW8wWXNPczFJSUZOTkU1WHRkSDM0YVJzLTY0YVdZaTdtdw?oc=5"
+  },
+  {
+   "cat": "robo",
+   "title": "China robot makers seek to turn humanoid hype into useful work",
+   "blurb": "",
+   "src": "reuters.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmdkcXpfS1k2UmVHdmxLOFQ2UWF1LXROM2d3Zk0wbVUtSC1YbkxaNEZHNl9adVEwakVNN1Z1dVotcVc2YjZhOHh3cDBJZllMX1FPTTd4d1FLbTRSQjNOdzViZHNaQ200Tmt1UUo4bjZYYWVaTFlxaTZTcHRjNzRQX1JnMVBiVmQ3YUQyQzJaZk82aGFMUzczNDdYQTg0OGdxcFNMSnd4SnB6MVlfWXZYQkJnN0tBZlU?oc=5"
+  },
+  {
+   "cat": "ai",
+   "title": "Google is buying all of Spirit Airlines' data to feed its AI models",
+   "blurb": "",
+   "src": "wptz.com",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDRuSEIxUzNENmxsZ3BITUlMX21IY3hXVlVQMERGZW5pa2NQQS1UVjYxQ0dpa2lOU1k0NkVLbC1MUWFLYUNEdjlxR0JTUkRBcko4NkdJSFdaRWVZTjNMNVAtWTh0MkxIREpNNU5zZ0l2RkFtWERPdWsxX19DczloVlNzRTFTMU1s?oc=5"
   },
   {
    "cat": "robo",
@@ -17,24 +31,10 @@
   },
   {
    "cat": "ai",
-   "title": "News Content Hub - Japanese AI model developed for processing underwater acoustics",
+   "title": "Intuidy’s AI bet isn’t on smarter models; it’s that your business’ next breakthrough is already in your data",
    "blurb": "",
-   "src": "rivieramm.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQnFUUlM1bFpXWHBaUVBHajhUbmM2MmNZYUFoT09rY3FkN21xSG1ZTTQ1WVdtaGE1Rmw1QWM5cGo3YTl2U0Ztb1ZyU000M09uR1RSUGNqbTRybGVPOGtmX2NFNEtTUzZPMnFNMDFVYVFVUzNwZ293bTBlUFptU2ZLLU8zM0lKcjFhaFRiRTZqY1h2RHcydFB0aVJUZks2bWU4YmJDRnVvbG1NWjNpRWV5ZUN3?oc=5"
-  },
-  {
-   "cat": "robo",
-   "title": "From robot dogs to helpers, China puts robotics ambitions on display at world conference",
-   "blurb": "",
-   "src": "abcnews.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWG4wT2h3aVU2NDRZQ3k1Z0RSZk13TkRfMTFRdktyRHIzaVNJMzZTdjYwX3puZEhkTmhidFVYWlYtRG5famxCc3V5U3hZck1kVHBZbG12QkdSX2dKZThGSmNFNkZLY1lkcDBoTFdWdURrS0UtcGVBRkQ2LVhwZktRUEpqUkM3ZUhCX3FhcVR3X3I2QXpIektzSmhySjFCZHFnallxQ24yb1BLMGfSAbABQVVfeXFMT2FqcFVSQnFuQ1R6OExzQi1uX2U1bFBpYkF0TTVDY3VTbkExMkVDbjVEdHR4ZlZUajRPQjVOZGdVRXowWUV4NWxGVjBmVHo4Q0RQY3ZQb3V4OWpFVW82RWFDQ0dVZTl6UHhwQk1VTTZzazBpMEQxMWc3WHRPZUNRbU52aU5mZHpTYlRhX2N5V1hxVXZSZGFScGhPNWJMTXd0Y0xaV2xXb1FUZUZjNXUyaXU?oc=5"
-  },
-  {
-   "cat": "ai",
-   "title": "Can AI \"Understand\" a Fundamental Concept of Chemistry?",
-   "blurb": "",
-   "src": "USC Viterbi School of Engineering",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHhSMDI2YmxHcWFJTUsyNHNndzllb2d0RG5HMUEzSEVPcm5IMmV4ZGJua1lEZnZwa1VOUlpKOUx3QlM0Z0JmVHM0eGxFdmF4b1pwZ0Y5RTJoa0dmUEZlUlpXVU9kNHRRakk0ZGwzcUZONVBjUWtoWXpmY3JCS1drQi1STGlOMXpUZWpkSHVTV3ZycW1zLS1DblVmZGY?oc=5"
+   "src": "Startland News",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWSEhva09GMzMxNVRONlZySm92VnNlSWRpTEdZX01Zb2hmazRBM3JHNU9LM0xZRUdkVjFwNkowckpuR1o4TnFfY245OXVVcmFUTV9sWDZHcDZSdjA?oc=5"
   },
   {
    "cat": "robo",
@@ -45,45 +45,45 @@
   },
   {
    "cat": "ai",
-   "title": "From Prompt Engineer to AI Product Manager: The New Job Titles AI Is Creating (and How to Prepare for Them)",
+   "title": "From Open Models to Open AI Infrastructure",
    "blurb": "",
-   "src": "Santa Clara University",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yc3FlaXRIMVhaUnJBSXo1b0I3YlhYektMX1RlWXlCeUxFYUZGbHBTalNSWDB2MmtHdDJ1X0EwX0UxVlpfM2IycXZUWDdOVC1fcWM4ZWc0UjhWX0k2ZjI0UEJPMnRCaXlRSUhfMQ?oc=5"
+   "src": "cacm.acm.org",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIS0VMeWdPS0tfWHQybDZ2TjJzUU5TSFZFQ3hBTFVONlc5V1NrbzNVOFdUQWFPOXVCdWNIMXR0NFB4dDM4aFFuSnE1OGdnNFUyUXU0Q1VsV09idTl2Rnc5TXdWbHR6ajhvX1YxQWtqMnpfZ2h2SlVKamZXdGNUdw?oc=5"
   },
   {
    "cat": "robo",
-   "title": "China robot makers flock to Beijing show, seek path to mass adoption",
+   "title": "What does Unitree Robotics’ IPO mean for the humanoid industry?",
    "blurb": "",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmdkcXpfS1k2UmVHdmxLOFQ2UWF1LXROM2d3Zk0wbVUtSC1YbkxaNEZHNl9adVEwakVNN1Z1dVotcVc2YjZhOHh3cDBJZllMX1FPTTd4d1FLbTRSQjNOdzViZHNaQ200Tmt1UUo4bjZYYWVaTFlxaTZTcHRjNzRQX1JnMVBiVmQ3YUQyQzJaZk82aGFMUzczNDdYQTg0OGdxcFNMSnd4SnB6MVlfWXZYQkJnN0tBZlU?oc=5"
+   "src": "therobotreport.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWm5CSE9QUjY5d2FHWXlMQTZYMlFNVzRVa25JZzhQZWhia0VROEtwNm8zT2JVOHhJeDhWT0FXQW9GMUVDakR1R2xfdGVYa3JZdXZidXFUcGx5UHJCeG1maXU2S1BGSEREdkg0cm5adlU4UjhCTHpfLXZaZ3Zra2JTT0tYeVdzekRsVmV5R1FBRVczYTA?oc=5"
   },
   {
    "cat": "ai",
-   "title": "Former Chicago Fed data scientist champions 2 projects involving credit decisions & AI",
+   "title": "Pacing model development in an era of cyber-critical capabilities",
    "blurb": "",
-   "src": "Auto Remarketing",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbi1WOHBIdGxaNkhaMDFGUk9vTFQtRjFNUG5YTHFBemN2emhzQjlodXVDaUw4dlVKSWtKcGhWMDdPRU5jSzVMbzBabzVDVkJWTnlpdzVhSGRHTjZtT25RMHRwWHozZmhGRVRqVzdZVTAxVE9IZF8zbXJKREVtSENYcWxkMF9yTkFoWHBnOFR2TlAySmd0TjdET3FVOGNBUVREbmlFaF9ZMjM2S01mLVcwdHVleXJXTWQ0SU5PV3pzby1jcjkyclVCa2Jfa0k?oc=5"
+   "src": "OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SUZWVTY5Y0p5QUZ2RHR2TmhUTkJNTTFkYXBjYWpLTVBjRDRtZW5DX2pLN0xNUXZIS0N5THhkYUV0WmhhNTBzc0RCeWQwZ19PdXhKa3lyRmt4UnRTVVQzU2JoSWdXd1FDRWxQSm5LYWRCR0Y3cWtlNQ?oc=5"
   },
   {
    "cat": "robo",
-   "title": "China’s Unitree soars in market debut as investors bet on humanoid robots",
+   "title": "Humanoid robots with hefty price tag steal the show at China conference after US ban",
    "blurb": "",
-   "src": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0ZwVGtGQW5JT3l6eG40S05hY3piWGNSYTNadG9ka25WMUJmTWVvX0xXNTJxUTdONDc2Y2dPS1V4UWRXQm5lT3lSSDhjejBKQTJ4cWZKUllyMTI4N2Z5U041eTlyNGxkcVlhczVjV193NDlPMl9vTzhQZHE1b2R2T2YyYVo1RHlZaHNvMU1JR3cxSnp4dWs4VUd1ZEgzZTdyNnJoVWlpelZCbWpuZnN5SEk0TlI3MUnSAbwBQVVfeXFMTkZOOEJUUnJmTGZIUC1lRk01RHVab01LbnZubFRtWHplWWdkMDcwUGVybVFERFlzbC1KTGs0bXVSNVJuSGVKMUpkMFdtcjBsUGZOaVBMaDdFYzB1bWJUZHJMT2lxT0lSbmxjblVidHV6ZklJMmdpVEwtWGNwYWdCSWVFeHlVTXdfMHoxazdUU1dXZ3VaR2JVTjVFa1dfUTllXzVwVy1mckRwaTdYQzQ2QUk1cFZLRVZiQks2dFU?oc=5"
+   "src": "the-independent.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMnZHbjlhbFFBdzBIYWREeEJsQ2o5U2ZKOHdtUWNXZE9zMjlibHVycU9nVTMyVTdFVVg2eDZ0dUZZZUNROHVTUzFLZ3h3dDE1aHBMTUdfd01NOXI0XzFuemRsVWhyclFIYmxqc0VFOG5tZ2g5VXlGWHlEc3NXRUdNUzhLOVpEWHdZa3Z1N1M5cW5OQWhq?oc=5"
   },
   {
    "cat": "ai",
-   "title": "South Korea's national AI model contest narrows to 3 teams",
+   "title": "Mayo Clinic AI model helps clinicians detect heart obstruction using routine ultrasound images | Newswise",
    "blurb": "",
-   "src": "upi.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeG9RZjJQbUUwcVdiZjFiaHhnMGI3VDZielVXVlZDRTNSNHB2emZkdU1PVndfZ2pjTlQ3ZUJHc2M3aWl4ZjNsQ3dEd1R3ZER6UmNZanZDMm1BOTZnb050ZXpMbGVPemFRdklBUlpTM0swV3l6TlZNb3Noazc1R1U4NUxmVUdrZ3FhMXVSVFFIUl9vWTZmQmJuX0ZZX1E4VmYwN0pGZNIBqgFBVV95cUxQQ0h2WnpHMjRVeUd1aUZoQ05Pb1YyaGViMHBmWVctRDRGd1p4enY4dWdONlRLM2I0aURmcEFXeHdNblItWlJkeDRNXzZCcTVXelRGeFpDYlNyeHJpX0NrOWVHcGdXSU91UHhCb3Y0ODFmYjU5VXh5TDZpaGZPc21kOHIxSHdlRXVsQldnaElNNWJUd1ZqSG03RzdZa28tLTdMbEllNURHeXNVdw?oc=5"
+   "src": "Newswise",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzgwMXhzbGotY3BqMEtKR2xPRFdpdjRYMWR6OFVkTGVYci11UGpRblV0QzBZbFdRWmVYamdSS2NFUWFXV09QNEgzMU5TWDV3LUVsTnRWSjlveFRCY3lHWW5aYXRwQktGR2owMFFrWnVDRWJzMDkxbmVGMmpMX0txWWtrNHRhbXdwenBsYlNuakFwZG1wU1A0VjRPVzhsYWEwRGQwbjAwTUk3RjFFOWlmY3VqdkMtNV9iVFB1cUJOVVF4NlEwLW530gHHAUFVX3lxTFBDODAxeHNsai1jcGowS0pHbE9EV2l2NFgxZHo4VWRMZVhyLXVQalFuVXRDMFlsV1FaZVhqZ1JLY0VRYVdXT1A0SDMxTlNYNXctRWxOdFZKOW94VEJjeUdZblphdHBCS0ZHajAwUWtadUNFYnMwOTFuZUYyakxfS3FZa2s0dGFtd3B6cGxiU25qQXBkbXBTUDRWNE9XOGxhYTBEZDBuMDBNSTdGMUU5aWZjdWp2Qy01X2JUUHVxQk5VUXg2UTAtbnc?oc=5"
   },
   {
    "cat": "robo",
-   "title": "Humanoid Robots Need a Supply Chain in North America",
+   "title": "Humanoid robots don’t deserve their superhuman valuations",
    "blurb": "",
-   "src": "Advisor Perspectives",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYmNzMjBkWDMyZHJlMnhWVlNIME5sbTBxVWdoWUlBYy1IS21oVmR5dkNobHhDQ3FNTWNXMUFEMzMzS3d0aXJwOUFIZ0hjSFAxS3VNWXZLbWgyN3czSUNHeGZWSzRSci04WmpOZlRRNFdlRnhheEhNS1RMb0JibHdmWTVFOEQtcjZNWjhuUWx2aVJiV3RyamJJTEhaQnNqcXdNTU00cHFn?oc=5"
+   "src": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUE0wc3ZmVHpZV055VE02VjM1aDhMclpaR1p2WGZYWHpIZnFJbnQ0MTZJdjVqU1FDYXk0Q0swSWZGbVVzTnowSi04cGl6NmUtckJrcXlWU3I2bVA3c3ZfSENpdDZtcnRZeFZOeFVHNXpEWlMtdEhMLVFuODZNd2tTNmxyS2w?oc=5"
   }
  ]
 }
