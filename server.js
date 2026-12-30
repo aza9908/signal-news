@@ -19,9 +19,16 @@ const MIME = {
 
 http
   .createServer((req, res) => {
-    const urlPath = decodeURIComponent(req.url.split("?")[0]);
+    let urlPath;
+    try {
+      urlPath = decodeURIComponent(req.url.split("?")[0]);
+    } catch {
+      // Malformed escapes such as "/%" must not take the whole server down
+      res.writeHead(400, { "Content-Type": "text/plain" });
+      return res.end("Bad request");
+    }
     let filePath = path.normalize(path.join(ROOT, urlPath === "/" ? "index.html" : urlPath));
-    if (!filePath.startsWith(ROOT)) {
+    if (!filePath.startsWith(ROOT + path.sep)) {
       res.writeHead(403);
       return res.end("Forbidden");
     }
